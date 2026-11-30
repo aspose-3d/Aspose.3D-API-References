@@ -24,6 +24,7 @@ Aspose.3D's supports animation hierarchy, each animation can be composed by seve
 
 | Method | Description |
 | --- | --- |
+| [applyTo(double time)](#applyTo-double-) | Evaluate all bind points at the specified time position and write the resulting values back to their bound properties, then recurse into [getSubAnimations](../../com.aspose.threed/animationnode\#getSubAnimations). |
 | [createBindPoint(A3DObject obj, String propName)](#createBindPoint-com.aspose.threed.A3DObject-java.lang.String-) | Creates a BindPoint based on the property data type. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [findBindPoint(A3DObject target, String name)](#findBindPoint-com.aspose.threed.A3DObject-java.lang.String-) | Finds the bind point by target and name. |
@@ -68,6 +69,26 @@ public AnimationNode()
 
 
 Initializes a new instance of the [AnimationNode](../../com.aspose.threed/animationnode) class.
+
+### applyTo(double time) {#applyTo-double-}
+```
+public void applyTo(double time)
+```
+
+
+Evaluate all bind points at the specified time position and write the resulting values back to their bound properties, then recurse into [getSubAnimations](../../com.aspose.threed/animationnode\#getSubAnimations).
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| time | double | The time position in seconds to evaluate. **Remarks:** The evaluated values are written into the scene graph, so the pose remains applied until the next evaluation overwrites it. **Example:**
+
+```
+Scene scene = Scene.fromFile("animated.fbx");
+  AnimationNode animNode = scene.getAnimationClips().get(0).getAnimations().get(0);
+  // apply the animation pose at 1.5s to the scene graph
+  animNode.applyTo(1.5);
+``` |
 
 ### createBindPoint(A3DObject obj, String propName) {#createBindPoint-com.aspose.threed.A3DObject-java.lang.String-}
 ```
@@ -351,7 +372,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

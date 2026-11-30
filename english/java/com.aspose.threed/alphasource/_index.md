@@ -3,7 +3,7 @@ title: AlphaSource
 second_title: Aspose.3D for Java API Reference
 description: Defines whether the texture contains the alpha channel.
 type: docs
-weight: 263
+weight: 271
 url: /java/com.aspose.threed/alphasource/
 ---
 
@@ -233,7 +233,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

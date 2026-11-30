@@ -3,14 +3,14 @@ title: VertexElementTangent
 second_title: Aspose.3D for Java API Reference
 description: Defines tangent vectors for specified components.
 type: docs
-weight: 218
+weight: 226
 url: /java/com.aspose.threed/vertexelementtangent/
 ---
 
 **Inheritance:**
-java.lang.Object, [com.aspose.threed.VertexElement](../../com.aspose.threed/vertexelement), [com.aspose.threed.VertexElementVector4](../../com.aspose.threed/vertexelementvector4)
+java.lang.Object, [com.aspose.threed.VertexElement](../../com.aspose.threed/vertexelement), [com.aspose.threed.VertexElementFVector](../../com.aspose.threed/vertexelementfvector)
 ```
-public class VertexElementTangent extends VertexElementVector4
+public class VertexElementTangent extends VertexElementFVector
 ```
 
 Defines tangent vectors for specified components.
@@ -26,7 +26,7 @@ Defines tangent vectors for specified components.
 | [clear()](#clear--) | Removes all elements from the direct and the index arrays. |
 | [clone(boolean withData)](#clone-boolean-) | Deep clone the vertex element |
 | [clone(boolean withDirect, boolean withIndice)](#clone-boolean-boolean-) |  |
-| [copyTo(VertexElementVector4 target)](#copyTo-com.aspose.threed.VertexElementVector4-) | Copies data to specified element |
+| [copyTo(VertexElementFVector target)](#copyTo-com.aspose.threed.VertexElementFVector-) | Copies data to specified element |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getData()](#getData--) | Gets the vertex data |
@@ -38,7 +38,9 @@ Defines tangent vectors for specified components.
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setData(Vector4[] data)](#setData-com.aspose.threed.Vector4---) | Load data |
+| [setData(FVector2[] data)](#setData-com.aspose.threed.FVector2---) | Load data |
+| [setData(FVector3[] data)](#setData-com.aspose.threed.FVector3---) | Load data |
+| [setData(FVector4[] data)](#setData-com.aspose.threed.FVector4---) | Load data |
 | [setIndices(int[] data)](#setIndices-int---) | Load indices |
 | [setMappingMode(MappingMode value)](#setMappingMode-com.aspose.threed.MappingMode-) | Sets how the element is mapped. |
 | [setName(String value)](#setName-java.lang.String-) | Sets the name. |
@@ -94,9 +96,9 @@ public VertexElement clone(boolean withDirect, boolean withIndice)
 
 **Returns:**
 [VertexElement](../../com.aspose.threed/vertexelement)
-### copyTo(VertexElementVector4 target) {#copyTo-com.aspose.threed.VertexElementVector4-}
+### copyTo(VertexElementFVector target) {#copyTo-com.aspose.threed.VertexElementFVector-}
 ```
-public void copyTo(VertexElementVector4 target)
+public void copyTo(VertexElementFVector target)
 ```
 
 
@@ -105,7 +107,7 @@ Copies data to specified element
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| target | [VertexElementVector4](../../com.aspose.threed/vertexelementvector4) | Target. |
+| target | [VertexElementFVector](../../com.aspose.threed/vertexelementfvector) | Target. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -134,14 +136,14 @@ public final native Class<?> getClass()
 java.lang.Class<?>
 ### getData() {#getData--}
 ```
-public List<Vector4> getData()
+public List<FVector4> getData()
 ```
 
 
 Gets the vertex data
 
 **Returns:**
-java.util.List<com.aspose.threed.Vector4> - the vertex data
+java.util.List<com.aspose.threed.FVector4> - the vertex data
 ### getIndices() {#getIndices--}
 ```
 public List<Integer> getIndices()
@@ -218,9 +220,9 @@ public final native void notifyAll()
 
 
 
-### setData(Vector4[] data) {#setData-com.aspose.threed.Vector4---}
+### setData(FVector2[] data) {#setData-com.aspose.threed.FVector2---}
 ```
-public void setData(Vector4[] data)
+public void setData(FVector2[] data)
 ```
 
 
@@ -229,7 +231,33 @@ Load data
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| data | [Vector4\[\]](../../com.aspose.threed/vector4) |  |
+| data | [FVector2\[\]](../../com.aspose.threed/fvector2) |  |
+
+### setData(FVector3[] data) {#setData-com.aspose.threed.FVector3---}
+```
+public void setData(FVector3[] data)
+```
+
+
+Load data
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| data | [FVector3\[\]](../../com.aspose.threed/fvector3) |  |
+
+### setData(FVector4[] data) {#setData-com.aspose.threed.FVector4---}
+```
+public void setData(FVector4[] data)
+```
+
+
+Load data
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| data | [FVector4\[\]](../../com.aspose.threed/fvector4) |  |
 
 ### setIndices(int[] data) {#setIndices-int---}
 ```
@@ -303,7 +331,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

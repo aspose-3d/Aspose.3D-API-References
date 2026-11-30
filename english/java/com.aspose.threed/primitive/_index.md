@@ -3,7 +3,7 @@ title: Primitive
 second_title: Aspose.3D for Java API Reference
 description: Base class for all primitives
 type: docs
-weight: 137
+weight: 141
 url: /java/com.aspose.threed/primitive/
 ---
 
@@ -396,7 +396,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

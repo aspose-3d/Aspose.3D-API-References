@@ -3,7 +3,7 @@ title: MemoryStream
 second_title: Aspose.3D for Java API Reference
 description: Created by lexchou on 6/13/2017.
 type: docs
-weight: 101
+weight: 105
 url: /java/com.aspose.threed/memorystream/
 ---
 
@@ -24,6 +24,7 @@ Created by lexchou on 6/13/2017.
 | [MemoryStream()](#MemoryStream--) |  |
 | [MemoryStream(int capacity)](#MemoryStream-int-) |  |
 | [MemoryStream(byte[] data)](#MemoryStream-byte---) |  |
+| [MemoryStream(byte[] data, int offset, int count)](#MemoryStream-byte---int-int-) | Mirrors System.IO.MemoryStream(byte[], int, int): the stream exposes exactly the [offset, offset + count) range of the given array as its content. |
 ## Fields
 
 | Field | Description |
@@ -37,6 +38,7 @@ Created by lexchou on 6/13/2017.
 | --- | --- |
 | [close()](#close--) |  |
 | [copyTo(Stream stream)](#copyTo-com.aspose.threed.Stream-) |  |
+| [copyTo(Stream output, int bufferSize)](#copyTo-com.aspose.threed.Stream-int-) |  |
 | [copyTo(OutputStream stream)](#copyTo-java.io.OutputStream-) |  |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [flush()](#flush--) |  |
@@ -95,6 +97,21 @@ public MemoryStream(byte[] data)
 | --- | --- | --- |
 | data | byte[] |  |
 
+### MemoryStream(byte[] data, int offset, int count) {#MemoryStream-byte---int-int-}
+```
+public MemoryStream(byte[] data, int offset, int count)
+```
+
+
+Mirrors System.IO.MemoryStream(byte[], int, int): the stream exposes exactly the [offset, offset + count) range of the given array as its content.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| data | byte[] |  |
+| offset | int |  |
+| count | int |  |
+
 ### SEEK_CURRENT {#SEEK-CURRENT}
 ```
 public static final int SEEK_CURRENT
@@ -133,6 +150,20 @@ public void copyTo(Stream stream)
 | Parameter | Type | Description |
 | --- | --- | --- |
 | stream | [Stream](../../com.aspose.threed/stream) |  |
+
+### copyTo(Stream output, int bufferSize) {#copyTo-com.aspose.threed.Stream-int-}
+```
+public void copyTo(Stream output, int bufferSize)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| output | [Stream](../../com.aspose.threed/stream) |  |
+| bufferSize | int |  |
 
 ### copyTo(OutputStream stream) {#copyTo-java.io.OutputStream-}
 ```
@@ -385,7 +416,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

@@ -3,7 +3,7 @@ title: ShaderMaterial
 second_title: Aspose.3D for Java API Reference
 description: A shader material allows to describe the material by external rendering engine or shader language.
 type: docs
-weight: 164
+weight: 168
 url: /java/com.aspose.threed/shadermaterial/
 ---
 
@@ -357,7 +357,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

@@ -3,7 +3,7 @@ title: Version
 second_title: Aspose.3D for Java API Reference
 description: Created by lexchou on 4/17/2017.
 type: docs
-weight: 204
+weight: 211
 url: /java/com.aspose.threed/version/
 ---
 
@@ -188,7 +188,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

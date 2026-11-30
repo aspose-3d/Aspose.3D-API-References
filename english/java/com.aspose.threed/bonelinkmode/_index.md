@@ -3,7 +3,7 @@ title: BoneLinkMode
 second_title: Aspose.3D for Java API Reference
 description: A bones link mode refers to the way in which a bone is connected or linked to its parent bone within a hierarchical structure.
 type: docs
-weight: 267
+weight: 275
 url: /java/com.aspose.threed/bonelinkmode/
 ---
 
@@ -233,7 +233,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

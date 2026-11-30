@@ -3,7 +3,7 @@ title: FontFile
 second_title: Aspose.3D for Java API Reference
 description: Font file contains definitions for glyphs this is used to create text profile.
 type: docs
-weight: 68
+weight: 70
 url: /java/com.aspose.threed/fontfile/
 ---
 
@@ -267,7 +267,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

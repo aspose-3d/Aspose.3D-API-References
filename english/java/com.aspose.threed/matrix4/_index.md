@@ -3,7 +3,7 @@ title: Matrix4
 second_title: Aspose.3D for Java API Reference
 description: 4x4 matrix implementation.
 type: docs
-weight: 100
+weight: 104
 url: /java/com.aspose.threed/matrix4/
 ---
 
@@ -32,6 +32,7 @@ Matrix4 mat = Matrix4.rotateFromEuler(90, 0, 0);
 | [Matrix4(Vector4 r0, Vector4 r1, Vector4 r2, Vector4 r3)](#Matrix4-com.aspose.threed.Vector4-com.aspose.threed.Vector4-com.aspose.threed.Vector4-com.aspose.threed.Vector4-) | Constructs matrix from 4 rows. |
 | [Matrix4(double m00, double m01, double m02, double m03, double m10, double m11, double m12, double m13, double m20, double m21, double m22, double m23, double m30, double m31, double m32, double m33)](#Matrix4-double-double-double-double-double-double-double-double-double-double-double-double-double-double-double-double-) | Initializes a new instance of the [Matrix4](../../com.aspose.threed/matrix4) struct. |
 | [Matrix4(FMatrix4 m)](#Matrix4-com.aspose.threed.FMatrix4-) | Construct [Matrix4](../../com.aspose.threed/matrix4) from an [FMatrix4](../../com.aspose.threed/fmatrix4) instance |
+| [Matrix4(float[] m)](#Matrix4-float---) | Initializes a new instance of the [Matrix4](../../com.aspose.threed/matrix4) struct. |
 | [Matrix4(double[] m)](#Matrix4-double---) | Initializes a new instance of the [Matrix4](../../com.aspose.threed/matrix4) struct. |
 | [Matrix4()](#Matrix4--) |  |
 ## Fields
@@ -68,6 +69,8 @@ Matrix4 mat = Matrix4.rotateFromEuler(90, 0, 0);
 | [getIdentity()](#getIdentity--) | Gets the identity matrix. |
 | [hashCode()](#hashCode--) |  |
 | [inverse()](#inverse--) | Inverses this instance. |
+| [mul(Matrix4 lhs, FVector3 v)](#mul-com.aspose.threed.Matrix4-com.aspose.threed.FVector3-) | Multiply the matrix and vector3 |
+| [mul(Matrix4 lhs, FVector4 v)](#mul-com.aspose.threed.Matrix4-com.aspose.threed.FVector4-) | Multiply the matrix and vector4 |
 | [mul(Matrix4 lhs, Matrix4 rhs)](#mul-com.aspose.threed.Matrix4-com.aspose.threed.Matrix4-) | Multiply the two matrices |
 | [mul(Matrix4 lhs, Vector3 v)](#mul-com.aspose.threed.Matrix4-com.aspose.threed.Vector3-) | Multiply the matrix and vector3 |
 | [mul(Matrix4 lhs, Vector4 v)](#mul-com.aspose.threed.Matrix4-com.aspose.threed.Vector4-) | Multiply the matrix and vector4 |
@@ -157,6 +160,19 @@ Construct [Matrix4](../../com.aspose.threed/matrix4) from an [FMatrix4](../../co
 | Parameter | Type | Description |
 | --- | --- | --- |
 | m | [FMatrix4](../../com.aspose.threed/fmatrix4) |  |
+
+### Matrix4(float[] m) {#Matrix4-float---}
+```
+public Matrix4(float[] m)
+```
+
+
+Initializes a new instance of the [Matrix4](../../com.aspose.threed/matrix4) struct.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| m | float[] | M. |
 
 ### Matrix4(double[] m) {#Matrix4-double---}
 ```
@@ -439,6 +455,38 @@ Matrix4 t = Matrix4.translate(0, 10, 9);
      Matrix4 mat = t.inverse();
      System.out.printf("Inversed Matrix: %s", mat);
 ```
+### mul(Matrix4 lhs, FVector3 v) {#mul-com.aspose.threed.Matrix4-com.aspose.threed.FVector3-}
+```
+public static FVector3 mul(Matrix4 lhs, FVector3 v)
+```
+
+
+Multiply the matrix and vector3
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| lhs | [Matrix4](../../com.aspose.threed/matrix4) | Lhs. |
+| v | [FVector3](../../com.aspose.threed/fvector3) | V. |
+
+**Returns:**
+[FVector3](../../com.aspose.threed/fvector3) - Result matrix
+### mul(Matrix4 lhs, FVector4 v) {#mul-com.aspose.threed.Matrix4-com.aspose.threed.FVector4-}
+```
+public static FVector4 mul(Matrix4 lhs, FVector4 v)
+```
+
+
+Multiply the matrix and vector4
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| lhs | [Matrix4](../../com.aspose.threed/matrix4) | Lhs. |
+| v | [FVector4](../../com.aspose.threed/fvector4) | V. |
+
+**Returns:**
+[FVector4](../../com.aspose.threed/fvector4) - Result matrix
 ### mul(Matrix4 lhs, Matrix4 rhs) {#mul-com.aspose.threed.Matrix4-com.aspose.threed.Matrix4-}
 ```
 public static Matrix4 mul(Matrix4 lhs, Matrix4 rhs)
@@ -786,7 +834,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

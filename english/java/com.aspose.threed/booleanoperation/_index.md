@@ -3,7 +3,7 @@ title: BooleanOperation
 second_title: Aspose.3D for Java API Reference
 description: Meshs Boolean operation
 type: docs
-weight: 268
+weight: 276
 url: /java/com.aspose.threed/booleanoperation/
 ---
 
@@ -233,7 +233,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

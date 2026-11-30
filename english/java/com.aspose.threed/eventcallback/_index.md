@@ -3,7 +3,7 @@ title: EventCallback
 second_title: Aspose.3D for Java API Reference
 description: Created by lexchou on 4/24/2017.
 type: docs
-weight: 237
+weight: 245
 url: /java/com.aspose.threed/eventcallback/
 ---
 ```

@@ -3,7 +3,7 @@ title: PixelMapping
 second_title: Aspose.3D for Java API Reference
 description: 
 type: docs
-weight: 127
+weight: 132
 url: /java/com.aspose.threed/pixelmapping/
 ---
 
@@ -152,7 +152,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

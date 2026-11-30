@@ -3,7 +3,7 @@ title: NurbsSurface
 second_title: Aspose.3D for Java API Reference
 description: is a surface represented by NURBSNon-uniform rational basis spline  A  is defined by two  and .
 type: docs
-weight: 114
+weight: 119
 url: /java/com.aspose.threed/nurbssurface/
 ---
 
@@ -613,7 +613,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

@@ -3,7 +3,7 @@ title: Profile
 second_title: Aspose.3D for Java API Reference
 description: 2D Profile in xy plane
 type: docs
-weight: 138
+weight: 142
 url: /java/com.aspose.threed/profile/
 ---
 
@@ -325,7 +325,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

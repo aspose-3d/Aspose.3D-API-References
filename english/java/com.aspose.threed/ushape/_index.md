@@ -3,7 +3,7 @@ title: UShape
 second_title: Aspose.3D for Java API Reference
 description: IFC compatible U-shape defined by parameters.
 type: docs
-weight: 199
+weight: 203
 url: /java/com.aspose.threed/ushape/
 ---
 
@@ -488,7 +488,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

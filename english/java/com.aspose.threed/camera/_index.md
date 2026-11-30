@@ -44,7 +44,7 @@ The camera describes the eye point of the viewer looking at the scene.
 | [getFieldOfViewX()](#getFieldOfViewX--) | Gets the camera's horizontal field of view in degrees, this property is used only when ApertureMode is [ApertureMode.HORIZ\_AND\_VERT](../../com.aspose.threed/aperturemode\#HORIZ-AND-VERT) |
 | [getFieldOfViewY()](#getFieldOfViewY--) | Gets the camera's vertical field of view in degrees, this property is used only when ApertureMode is [ApertureMode.HORIZ\_AND\_VERT](../../com.aspose.threed/aperturemode\#HORIZ-AND-VERT) |
 | [getHeight()](#getHeight--) | Gets the view plane's height measured in inches |
-| [getLookAt()](#getLookAt--) | Gets the the interested position that the camera is looking at. |
+| [getLookAt()](#getLookAt--) | Gets the the interested position that the camera is looking at, in world space. |
 | [getMagnification()](#getMagnification--) | Gets the magnification used in orthographic camera |
 | [getName()](#getName--) | Gets the name. |
 | [getNearPlane()](#getNearPlane--) | Gets the frustum's near plane distance. |
@@ -57,7 +57,7 @@ The camera describes the eye point of the viewer looking at the scene.
 | [getRotationMode()](#getRotationMode--) | Gets the frustum's orientation mode This property only works when the [getTarget](../../com.aspose.threed/frustum\#getTarget) is null. |
 | [getScene()](#getScene--) | Gets the scene that this object belongs to |
 | [getTarget()](#getTarget--) | Gets the target that the camera is looking at. |
-| [getUp()](#getUp--) | Gets the up direction of the camera |
+| [getUp()](#getUp--) | Gets the up direction of the camera, in world space |
 | [getWidth()](#getWidth--) | Gets the view plane's width measured in inches |
 | [hashCode()](#hashCode--) |  |
 | [moveForward(double distance)](#moveForward-double-) | Move camera forward towards its direction or target. |
@@ -75,7 +75,7 @@ The camera describes the eye point of the viewer looking at the scene.
 | [setFieldOfViewX(double value)](#setFieldOfViewX-double-) | Sets the camera's horizontal field of view in degrees, this property is used only when ApertureMode is [ApertureMode.HORIZ\_AND\_VERT](../../com.aspose.threed/aperturemode\#HORIZ-AND-VERT) |
 | [setFieldOfViewY(double value)](#setFieldOfViewY-double-) | Sets the camera's vertical field of view in degrees, this property is used only when ApertureMode is [ApertureMode.HORIZ\_AND\_VERT](../../com.aspose.threed/aperturemode\#HORIZ-AND-VERT) |
 | [setHeight(double value)](#setHeight-double-) | Sets the view plane's height measured in inches |
-| [setLookAt(Vector3 value)](#setLookAt-com.aspose.threed.Vector3-) | Sets the the interested position that the camera is looking at. |
+| [setLookAt(Vector3 value)](#setLookAt-com.aspose.threed.Vector3-) | Sets the the interested position that the camera is looking at, in world space. |
 | [setMagnification(Vector2 value)](#setMagnification-com.aspose.threed.Vector2-) | Sets the magnification used in orthographic camera |
 | [setName(String value)](#setName-java.lang.String-) | Sets the name. |
 | [setNearPlane(double value)](#setNearPlane-double-) | Sets the frustum's near plane distance. |
@@ -85,7 +85,7 @@ The camera describes the eye point of the viewer looking at the scene.
 | [setProperty(String property, Object value)](#setProperty-java.lang.String-java.lang.Object-) | Sets the value of specified property |
 | [setRotationMode(RotationMode value)](#setRotationMode-com.aspose.threed.RotationMode-) | Sets the frustum's orientation mode This property only works when the [getTarget](../../com.aspose.threed/frustum\#getTarget) is null. |
 | [setTarget(Node value)](#setTarget-com.aspose.threed.Node-) | Sets the target that the camera is looking at. |
-| [setUp(Vector3 value)](#setUp-com.aspose.threed.Vector3-) | Sets the up direction of the camera |
+| [setUp(Vector3 value)](#setUp-com.aspose.threed.Vector3-) | Sets the up direction of the camera, in world space |
 | [setWidth(double value)](#setWidth-double-) | Sets the view plane's width measured in inches |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
@@ -232,10 +232,10 @@ public Vector3 getDirection()
 ```
 
 
-Gets the direction that the camera is looking at. Changes on this property will also affects the [getLookAt](../../com.aspose.threed/frustum\#getLookAt) and [getTarget](../../com.aspose.threed/frustum\#getTarget).
+Gets the direction that the camera is looking at. This vector is normalized on set, and is in the parent node's local space - the node's global rotation is applied on top of it when the camera is rendered, so for a camera node without rotation this is the same as the world-space view direction. In [RotationMode.FIXED\_DIRECTION](../../com.aspose.threed/rotationmode\#FIXED-DIRECTION) mode the direction is kept as-is and the [getLookAt](../../com.aspose.threed/frustum\#getLookAt) is recalculated from it when the camera moves. In [RotationMode.FIXED\_TARGET](../../com.aspose.threed/rotationmode\#FIXED-TARGET) mode the direction is recalculated from the [getLookAt](../../com.aspose.threed/frustum\#getLookAt) target instead. Changes on this property will also affects the [getLookAt](../../com.aspose.threed/frustum\#getLookAt) and [getTarget](../../com.aspose.threed/frustum\#getTarget).
 
 **Returns:**
-[Vector3](../../com.aspose.threed/vector3) - the direction that the camera is looking at. Changes on this property will also affects the [getLookAt](../../com.aspose.threed/frustum\#getLookAt) and [getTarget](../../com.aspose.threed/frustum\#getTarget).
+[Vector3](../../com.aspose.threed/vector3) - the direction that the camera is looking at. This vector is normalized on set, and is in the parent node's local space - the node's global rotation is applied on top of it when the camera is rendered, so for a camera node without rotation this is the same as the world-space view direction. In [RotationMode.FIXED\_DIRECTION](../../com.aspose.threed/rotationmode\#FIXED-DIRECTION) mode the direction is kept as-is and the [getLookAt](../../com.aspose.threed/frustum\#getLookAt) is recalculated from it when the camera moves. In [RotationMode.FIXED\_TARGET](../../com.aspose.threed/rotationmode\#FIXED-TARGET) mode the direction is recalculated from the [getLookAt](../../com.aspose.threed/frustum\#getLookAt) target instead. Changes on this property will also affects the [getLookAt](../../com.aspose.threed/frustum\#getLookAt) and [getTarget](../../com.aspose.threed/frustum\#getTarget).
 ### getEntityRendererKey() {#getEntityRendererKey--}
 ```
 public EntityRendererKey getEntityRendererKey()
@@ -312,10 +312,10 @@ public Vector3 getLookAt()
 ```
 
 
-Gets the the interested position that the camera is looking at.
+Gets the the interested position that the camera is looking at, in world space. In [RotationMode.FIXED\_TARGET](../../com.aspose.threed/rotationmode\#FIXED-TARGET) mode this returns the actual look-at target, and setting it recalculates the [getDirection](../../com.aspose.threed/frustum\#getDirection) to look at this point. In [RotationMode.FIXED\_DIRECTION](../../com.aspose.threed/rotationmode\#FIXED-DIRECTION) mode the getter returns a point one unit ahead of the camera along the current [getDirection](../../com.aspose.threed/frustum\#getDirection), and setting it recalculates the [getDirection](../../com.aspose.threed/frustum\#getDirection).
 
 **Returns:**
-[Vector3](../../com.aspose.threed/vector3) - the the interested position that the camera is looking at.
+[Vector3](../../com.aspose.threed/vector3) - the the interested position that the camera is looking at, in world space. In [RotationMode.FIXED\_TARGET](../../com.aspose.threed/rotationmode\#FIXED-TARGET) mode this returns the actual look-at target, and setting it recalculates the [getDirection](../../com.aspose.threed/frustum\#getDirection) to look at this point. In [RotationMode.FIXED\_DIRECTION](../../com.aspose.threed/rotationmode\#FIXED-DIRECTION) mode the getter returns a point one unit ahead of the camera along the current [getDirection](../../com.aspose.threed/frustum\#getDirection), and setting it recalculates the [getDirection](../../com.aspose.threed/frustum\#getDirection).
 ### getMagnification() {#getMagnification--}
 ```
 public Vector2 getMagnification()
@@ -447,10 +447,10 @@ public Vector3 getUp()
 ```
 
 
-Gets the up direction of the camera
+Gets the up direction of the camera, in world space
 
 **Returns:**
-[Vector3](../../com.aspose.threed/vector3) - the up direction of the camera
+[Vector3](../../com.aspose.threed/vector3) - the up direction of the camera, in world space
 ### getWidth() {#getWidth--}
 ```
 public double getWidth()
@@ -575,7 +575,7 @@ public void setDirection(Vector3 value)
 ```
 
 
-Sets the direction that the camera is looking at. Changes on this property will also affects the [getLookAt](../../com.aspose.threed/frustum\#getLookAt) and [getTarget](../../com.aspose.threed/frustum\#getTarget).
+Sets the direction that the camera is looking at. This vector is normalized on set, and is in the parent node's local space - the node's global rotation is applied on top of it when the camera is rendered, so for a camera node without rotation this is the same as the world-space view direction. In [RotationMode.FIXED\_DIRECTION](../../com.aspose.threed/rotationmode\#FIXED-DIRECTION) mode the direction is kept as-is and the [getLookAt](../../com.aspose.threed/frustum\#getLookAt) is recalculated from it when the camera moves. In [RotationMode.FIXED\_TARGET](../../com.aspose.threed/rotationmode\#FIXED-TARGET) mode the direction is recalculated from the [getLookAt](../../com.aspose.threed/frustum\#getLookAt) target instead. Changes on this property will also affects the [getLookAt](../../com.aspose.threed/frustum\#getLookAt) and [getTarget](../../com.aspose.threed/frustum\#getTarget).
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -666,7 +666,7 @@ public void setLookAt(Vector3 value)
 ```
 
 
-Sets the the interested position that the camera is looking at.
+Sets the the interested position that the camera is looking at, in world space. In [RotationMode.FIXED\_TARGET](../../com.aspose.threed/rotationmode\#FIXED-TARGET) mode this returns the actual look-at target, and setting it recalculates the [getDirection](../../com.aspose.threed/frustum\#getDirection) to look at this point. In [RotationMode.FIXED\_DIRECTION](../../com.aspose.threed/rotationmode\#FIXED-DIRECTION) mode the getter returns a point one unit ahead of the camera along the current [getDirection](../../com.aspose.threed/frustum\#getDirection), and setting it recalculates the [getDirection](../../com.aspose.threed/frustum\#getDirection).
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -797,7 +797,7 @@ public void setUp(Vector3 value)
 ```
 
 
-Sets the up direction of the camera
+Sets the up direction of the camera, in world space
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -837,7 +837,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

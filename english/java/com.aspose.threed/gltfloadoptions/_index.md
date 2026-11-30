@@ -3,7 +3,7 @@ title: GltfLoadOptions
 second_title: Aspose.3D for Java API Reference
 description: Load options for glTF format
 type: docs
-weight: 73
+weight: 76
 url: /java/com.aspose.threed/gltfloadoptions/
 ---
 
@@ -374,7 +374,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

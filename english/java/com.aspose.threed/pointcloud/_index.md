@@ -1,9 +1,9 @@
 ---
 title: PointCloud
 second_title: Aspose.3D for Java API Reference
-description: The point cloud contains no topology information but only the control points and the vertex elements.
+description: 
 type: docs
-weight: 132
+weight: 137
 url: /java/com.aspose.threed/pointcloud/
 ---
 
@@ -12,8 +12,6 @@ java.lang.Object, [com.aspose.threed.A3DObject](../../com.aspose.threed/a3dobjec
 ```
 public class PointCloud extends Geometry
 ```
-
-The point cloud contains no topology information but only the control points and the vertex elements.
 ## Constructors
 
 | Constructor | Description |
@@ -632,7 +630,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

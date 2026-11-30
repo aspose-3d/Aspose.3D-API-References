@@ -3,14 +3,14 @@ title: VertexElementHole
 second_title: Aspose.3D for Java API Reference
 description: Defines if specified polygon is hole
 type: docs
-weight: 211
+weight: 219
 url: /java/com.aspose.threed/vertexelementhole/
 ---
 
 **Inheritance:**
-java.lang.Object, [com.aspose.threed.VertexElement](../../com.aspose.threed/vertexelement), com.aspose.threed.VertexElementTemplate
+java.lang.Object, [com.aspose.threed.VertexElement](../../com.aspose.threed/vertexelement), [com.aspose.threed.VertexElementBoolsTemplate](../../com.aspose.threed/vertexelementboolstemplate)
 ```
-public class VertexElementHole extends VertexElementTemplate<Boolean>
+public class VertexElementHole extends VertexElementBoolsTemplate
 ```
 
 Defines if specified polygon is hole
@@ -26,7 +26,7 @@ Defines if specified polygon is hole
 | [clear()](#clear--) | Removes all elements from the direct and the index arrays. |
 | [clone(boolean withData)](#clone-boolean-) | Deep clone the vertex element |
 | [clone(boolean withDirect, boolean withIndice)](#clone-boolean-boolean-) |  |
-| [copyTo(VertexElementTemplate<T> target)](#copyTo-com.aspose.threed.VertexElementTemplate-T--) | Copies data to specified element |
+| [copyTo(VertexElementBoolsTemplate target)](#copyTo-com.aspose.threed.VertexElementBoolsTemplate-) | Copies data to specified element |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getData()](#getData--) | Gets the vertex data |
@@ -38,7 +38,7 @@ Defines if specified polygon is hole
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setData(T[] data)](#setData-T---) | Load data |
+| [setData(boolean[] data)](#setData-boolean---) | Load data |
 | [setIndices(int[] data)](#setIndices-int---) | Load indices |
 | [setMappingMode(MappingMode value)](#setMappingMode-com.aspose.threed.MappingMode-) | Sets how the element is mapped. |
 | [setName(String value)](#setName-java.lang.String-) | Sets the name. |
@@ -94,9 +94,9 @@ public VertexElement clone(boolean withDirect, boolean withIndice)
 
 **Returns:**
 [VertexElement](../../com.aspose.threed/vertexelement)
-### copyTo(VertexElementTemplate<T> target) {#copyTo-com.aspose.threed.VertexElementTemplate-T--}
+### copyTo(VertexElementBoolsTemplate target) {#copyTo-com.aspose.threed.VertexElementBoolsTemplate-}
 ```
-public void copyTo(VertexElementTemplate<T> target)
+public void copyTo(VertexElementBoolsTemplate target)
 ```
 
 
@@ -105,7 +105,7 @@ Copies data to specified element
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| target | [VertexElementTemplate](../../com.aspose.threed/vertexelementtemplate) | Target. |
+| target | [VertexElementBoolsTemplate](../../com.aspose.threed/vertexelementboolstemplate) | Target. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -134,14 +134,14 @@ public final native Class<?> getClass()
 java.lang.Class<?>
 ### getData() {#getData--}
 ```
-public List<T> getData()
+public List<Boolean> getData()
 ```
 
 
 Gets the vertex data
 
 **Returns:**
-java.util.List<T> - the vertex data
+java.util.List<java.lang.Boolean> - the vertex data
 ### getIndices() {#getIndices--}
 ```
 public List<Integer> getIndices()
@@ -218,9 +218,9 @@ public final native void notifyAll()
 
 
 
-### setData(T[] data) {#setData-T---}
+### setData(boolean[] data) {#setData-boolean---}
 ```
-public void setData(T[] data)
+public void setData(boolean[] data)
 ```
 
 
@@ -229,7 +229,7 @@ Load data
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| data | T[] |  |
+| data | boolean[] |  |
 
 ### setIndices(int[] data) {#setIndices-int---}
 ```
@@ -303,7 +303,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

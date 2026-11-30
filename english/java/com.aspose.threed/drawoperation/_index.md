@@ -3,7 +3,7 @@ title: DrawOperation
 second_title: Aspose.3D for Java API Reference
 description: The primitive types to render
 type: docs
-weight: 277
+weight: 285
 url: /java/com.aspose.threed/drawoperation/
 ---
 
@@ -260,7 +260,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

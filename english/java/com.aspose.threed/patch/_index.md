@@ -3,7 +3,7 @@ title: Patch
 second_title: Aspose.3D for Java API Reference
 description: A  is a parametric modeling surface similar to  its also defined by two   the  and .
 type: docs
-weight: 119
+weight: 124
 url: /java/com.aspose.threed/patch/
 ---
 
@@ -596,7 +596,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

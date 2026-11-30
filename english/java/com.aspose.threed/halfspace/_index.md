@@ -3,7 +3,7 @@ title: HalfSpace
 second_title: Aspose.3D for Java API Reference
 description: represents a infinity space which is split by a plane this can be used with
 type: docs
-weight: 77
+weight: 80
 url: /java/com.aspose.threed/halfspace/
 ---
 
@@ -392,7 +392,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

@@ -3,7 +3,7 @@ title: FMatrix4
 second_title: Aspose.3D for Java API Reference
 description: Matrix 4x4 with all component in float type
 type: docs
-weight: 58
+weight: 60
 url: /java/com.aspose.threed/fmatrix4/
 ---
 
@@ -59,6 +59,7 @@ Matrix 4x4 with all component in float type
 | [hashCode()](#hashCode--) |  |
 | [inverse()](#inverse--) | Calculate the inverse matrix of current instance. |
 | [mul(FMatrix4 left, FMatrix4 right)](#mul-com.aspose.threed.FMatrix4-com.aspose.threed.FMatrix4-) | Concatenate the two matrices |
+| [mul(FMatrix4 lhs, FVector3 v)](#mul-com.aspose.threed.FMatrix4-com.aspose.threed.FVector3-) | Multiply the matrix and vector3 |
 | [mul(FMatrix4 lhs, float v)](#mul-com.aspose.threed.FMatrix4-float-) | Multiply the matrix and double value |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -382,6 +383,22 @@ Concatenate the two matrices
 
 **Returns:**
 [FMatrix4](../../com.aspose.threed/fmatrix4) - The concatenated matrix.
+### mul(FMatrix4 lhs, FVector3 v) {#mul-com.aspose.threed.FMatrix4-com.aspose.threed.FVector3-}
+```
+public static FVector3 mul(FMatrix4 lhs, FVector3 v)
+```
+
+
+Multiply the matrix and vector3
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| lhs | [FMatrix4](../../com.aspose.threed/fmatrix4) | Lhs. |
+| v | [FVector3](../../com.aspose.threed/fvector3) | V. |
+
+**Returns:**
+[FVector3](../../com.aspose.threed/fvector3) - Result matrix
 ### mul(FMatrix4 lhs, float v) {#mul-com.aspose.threed.FMatrix4-float-}
 ```
 public static FMatrix4 mul(FMatrix4 lhs, float v)
@@ -444,7 +461,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

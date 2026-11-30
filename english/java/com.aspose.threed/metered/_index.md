@@ -3,7 +3,7 @@ title: Metered
 second_title: Aspose.3D for Java API Reference
 description: Provides methods to set metered key.
 type: docs
-weight: 103
+weight: 108
 url: /java/com.aspose.threed/metered/
 ---
 
@@ -28,6 +28,7 @@ Provides methods to set metered key.
 | [getConsumptionCredit()](#getConsumptionCredit--) | Gets consumption credit |
 | [getConsumptionQuantity()](#getConsumptionQuantity--) | Gets consumption file size |
 | [hashCode()](#hashCode--) |  |
+| [isMeteredLicensed()](#isMeteredLicensed--) | Check whether metered is licensed |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [setMeteredKey(String publicKey, String privateKey)](#setMeteredKey-java.lang.String-java.lang.String-) | Sets metered public and private key. |
@@ -70,24 +71,24 @@ public final native Class<?> getClass()
 java.lang.Class<?>
 ### getConsumptionCredit() {#getConsumptionCredit--}
 ```
-public static double getConsumptionCredit()
+public static BigDecimal getConsumptionCredit()
 ```
 
 
 Gets consumption credit
 
 **Returns:**
-double - consumption quantity
+java.math.BigDecimal - consumption quantity
 ### getConsumptionQuantity() {#getConsumptionQuantity--}
 ```
-public static double getConsumptionQuantity()
+public static BigDecimal getConsumptionQuantity()
 ```
 
 
 Gets consumption file size
 
 **Returns:**
-double - consumption quantity
+java.math.BigDecimal
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -98,6 +99,16 @@ public native int hashCode()
 
 **Returns:**
 int
+### isMeteredLicensed() {#isMeteredLicensed--}
+```
+public static boolean isMeteredLicensed()
+```
+
+
+Check whether metered is licensed
+
+**Returns:**
+boolean - True or false
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -125,8 +136,8 @@ Sets metered public and private key. If you purchase metered license, when start
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| publicKey | java.lang.String | public key |
-| privateKey | java.lang.String | private key |
+| publicKey | java.lang.String |  |
+| privateKey | java.lang.String |  |
 
 ### toString() {#toString--}
 ```
@@ -148,7 +159,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

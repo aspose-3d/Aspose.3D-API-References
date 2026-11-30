@@ -3,7 +3,7 @@ title: XLoadOptions
 second_title: Aspose.3D for Java API Reference
 description: The Load options for DirectX X files.
 type: docs
-weight: 233
+weight: 240
 url: /java/com.aspose.threed/xloadoptions/
 ---
 
@@ -379,7 +379,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

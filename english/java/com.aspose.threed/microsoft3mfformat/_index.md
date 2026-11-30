@@ -3,7 +3,7 @@ title: Microsoft3MFFormat
 second_title: Aspose.3D for Java API Reference
 description: File format instance for Microsoft 3MF with 3MF related utilities.
 type: docs
-weight: 104
+weight: 109
 url: /java/com.aspose.threed/microsoft3mfformat/
 ---
 
@@ -53,18 +53,22 @@ File format instance for Microsoft 3MF with 3MF related utilities.
 | [PCD_BINARY](#PCD-BINARY) | PCL Point Cloud Data file in Binary mode |
 | [PDF](#PDF) | Adobe's Portable Document Format |
 | [PLY](#PLY) | Polygon File Format or Stanford Triangle Format |
+| [PRC](#PRC) | Adobe's PRC File |
 | [RVM_BINARY](#RVM-BINARY) | AVEVA Plant Design Management System Model in binary format |
 | [RVM_TEXT](#RVM-TEXT) | AVEVA Plant Design Management System Model in text format |
+| [SIEMENSJT10](#SIEMENSJT10) | Siemens JT File Version 10 |
 | [SIEMENSJT8](#SIEMENSJT8) | Siemens JT File Version 8 |
 | [SIEMENSJT9](#SIEMENSJT9) | Siemens JT File Version 9 |
 | [STLASCII](#STLASCII) | ASCII STL file format |
 | [STL_BINARY](#STL-BINARY) | Binary STL file format |
 | [UNIVERSAL3D](#UNIVERSAL3D) | Universal3D file format |
+| [URDF](#URDF) | Unified Robot Description Format |
 | [USD](#USD) | Universal Scene Description |
 | [USDA](#USDA) | Universal Scene Description in ASCII format. |
 | [USDZ](#USDZ) | Compressed Universal Scene Description |
 | [VRML](#VRML) | The Virtual Reality Modeling Language |
 | [WAVEFRONTOBJ](#WAVEFRONTOBJ) | Wavefront's Obj file format |
+| [XT](#XT) | Parasolid XT transmit file |
 | [XYZ](#XYZ) | Xyz point cloud file |
 | [X_BINARY](#X-BINARY) | DirectX X File in binary format |
 | [X_TEXT](#X-TEXT) | DirectX X File in binary format |
@@ -380,6 +384,14 @@ public static final PlyFormat PLY
 
 Polygon File Format or Stanford Triangle Format
 
+### PRC {#PRC}
+```
+public static final FileFormat PRC
+```
+
+
+Adobe's PRC File
+
 ### RVM_BINARY {#RVM-BINARY}
 ```
 public static final RvmFormat RVM_BINARY
@@ -395,6 +407,14 @@ public static final RvmFormat RVM_TEXT
 
 
 AVEVA Plant Design Management System Model in text format
+
+### SIEMENSJT10 {#SIEMENSJT10}
+```
+public static final FileFormat SIEMENSJT10
+```
+
+
+Siemens JT File Version 10
 
 ### SIEMENSJT8 {#SIEMENSJT8}
 ```
@@ -436,6 +456,14 @@ public static final FileFormat UNIVERSAL3D
 
 Universal3D file format
 
+### URDF {#URDF}
+```
+public static final FileFormat URDF
+```
+
+
+Unified Robot Description Format
+
 ### USD {#USD}
 ```
 public static final FileFormat USD
@@ -475,6 +503,14 @@ public static final FileFormat WAVEFRONTOBJ
 
 
 Wavefront's Obj file format
+
+### XT {#XT}
+```
+public static final FileFormat XT
+```
+
+
+Parasolid XT transmit file
 
 ### XYZ {#XYZ}
 ```
@@ -834,7 +870,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

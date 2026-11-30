@@ -3,7 +3,7 @@ title: DracoSaveOptions
 second_title: Aspose.3D for Java API Reference
 description: Save options for Google draco files
 type: docs
-weight: 47
+weight: 48
 url: /java/com.aspose.threed/dracosaveoptions/
 ---
 
@@ -549,7 +549,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

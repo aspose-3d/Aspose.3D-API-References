@@ -25,12 +25,14 @@ A [BindPoint](../../com.aspose.threed/bindpoint) is usually created on an object
 | --- | --- |
 | [addChannel(String name, Class<?> type, Object value)](#addChannel-java.lang.String-java.lang.Class----java.lang.Object-) | Adds the specified channel property. |
 | [addChannel(String name, Object value)](#addChannel-java.lang.String-java.lang.Object-) | Adds the specified channel property. |
+| [applyTo(double time)](#applyTo-double-) | Evaluate all channels of this bind point at the specified time position and write the assembled value back to the bound property. |
 | [bindKeyframeSequence(String channelName, KeyframeSequence sequence)](#bindKeyframeSequence-java.lang.String-com.aspose.threed.KeyframeSequence-) | Bind the keyframe sequence to specified channel |
 | [createKeyframeSequence(String name)](#createKeyframeSequence-java.lang.String-) | Creates a new curve and connects it to the first channel of the curve mapping |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [findProperty(String propertyName)](#findProperty-java.lang.String-) | Finds the property. |
 | [get(String channelName)](#get-java.lang.String-) | Gets channel by given name |
 | [getChannel(String channelName)](#getChannel-java.lang.String-) | Gets channel by given name |
+| [getChannels()](#getChannels--) | Gets all internal channels |
 | [getChannelsCount()](#getChannelsCount--) | Gets the total number of property channels defined in this animation curve mapping. |
 | [getClass()](#getClass--) |  |
 | [getKeyframeSequence(String channelName)](#getKeyframeSequence-java.lang.String-) | Gets the first keyframe sequence in specified channel |
@@ -98,6 +100,26 @@ Adds the specified channel property.
 
 **Returns:**
 boolean - true, if channel was added, false otherwise.
+### applyTo(double time) {#applyTo-double-}
+```
+public void applyTo(double time)
+```
+
+
+Evaluate all channels of this bind point at the specified time position and write the assembled value back to the bound property.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| time | double | The time position in seconds to evaluate. **Remarks:** The value is assembled from the property's current value overwritten by the evaluated channels, so components without keyframe sequences keep their original values. For quaternion properties the assembled quaternion is normalized before writing. **Example:**
+
+```
+Scene scene = Scene.fromFile("animated.fbx");
+  AnimationClip clip = scene.getAnimationClips().get(0);
+  // apply the animation pose at 1.5s to the scene graph
+  clip.applyTo(1.5);
+``` |
+
 ### bindKeyframeSequence(String channelName, KeyframeSequence sequence) {#bindKeyframeSequence-java.lang.String-com.aspose.threed.KeyframeSequence-}
 ```
 public void bindKeyframeSequence(String channelName, KeyframeSequence sequence)
@@ -187,6 +209,16 @@ Gets channel by given name
 
 **Returns:**
 [AnimationChannel](../../com.aspose.threed/animationchannel) - Channel with the name
+### getChannels() {#getChannels--}
+```
+public Collection<AnimationChannel> getChannels()
+```
+
+
+Gets all internal channels
+
+**Returns:**
+java.util.Collection<com.aspose.threed.AnimationChannel> - all internal channels
 ### getChannelsCount() {#getChannelsCount--}
 ```
 public int getChannelsCount()
@@ -391,7 +423,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

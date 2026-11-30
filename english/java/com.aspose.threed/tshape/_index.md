@@ -3,7 +3,7 @@ title: TShape
 second_title: Aspose.3D for Java API Reference
 description: IFC compatible T-shape defined by parameters.
 type: docs
-weight: 182
+weight: 186
 url: /java/com.aspose.threed/tshape/
 ---
 
@@ -513,7 +513,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

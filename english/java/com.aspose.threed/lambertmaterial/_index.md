@@ -3,7 +3,7 @@ title: LambertMaterial
 second_title: Aspose.3D for Java API Reference
 description: Material for lambert shading model
 type: docs
-weight: 92
+weight: 96
 url: /java/com.aspose.threed/lambertmaterial/
 ---
 
@@ -481,7 +481,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

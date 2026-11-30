@@ -3,7 +3,7 @@ title: TextureFilter
 second_title: Aspose.3D for Java API Reference
 description: Filter options during texture sampling.
 type: docs
-weight: 305
+weight: 315
 url: /java/com.aspose.threed/texturefilter/
 ---
 
@@ -242,7 +242,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

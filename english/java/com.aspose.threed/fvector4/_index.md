@@ -3,7 +3,7 @@ title: FVector4
 second_title: Aspose.3D for Java API Reference
 description: A float vector with four components.
 type: docs
-weight: 61
+weight: 63
 url: /java/com.aspose.threed/fvector4/
 ---
 
@@ -11,9 +11,9 @@ url: /java/com.aspose.threed/fvector4/
 java.lang.Object
 
 **All Implemented Interfaces:**
-com.aspose.threed.Struct, java.io.Serializable
+java.lang.Comparable, com.aspose.threed.Struct, java.io.Serializable
 ```
-public final class FVector4 implements Struct<FVector4>, Serializable
+public final class FVector4 implements Comparable<FVector4>, Struct<FVector4>, Serializable
 ```
 
 A float vector with four components.
@@ -22,6 +22,7 @@ A float vector with four components.
 | Constructor | Description |
 | --- | --- |
 | [FVector4(float x, float y, float z, float w)](#FVector4-float-float-float-float-) | Initializes a new instance of the [FVector4](../../com.aspose.threed/fvector4). |
+| [FVector4(FVector3 xyz, float w)](#FVector4-com.aspose.threed.FVector3-float-) | Initializes a new instance of the [FVector4](../../com.aspose.threed/fvector4). |
 | [FVector4(float x, float y, float z)](#FVector4-float-float-float-) | Initializes a new instance of the [FVector4](../../com.aspose.threed/fvector4). |
 | [FVector4(Color color)](#FVector4-java.awt.Color-) | Initializes a new instance of the [FVector4](../../com.aspose.threed/fvector4). |
 | [FVector4(Vector4 vec)](#FVector4-com.aspose.threed.Vector4-) | Initializes a new instance of the [FVector4](../../com.aspose.threed/fvector4). |
@@ -42,12 +43,15 @@ A float vector with four components.
 | --- | --- |
 | [add(FVector4 lhs, FVector4 rhs)](#add-com.aspose.threed.FVector4-com.aspose.threed.FVector4-) | Operator overloading for + |
 | [clone()](#clone--) |  |
+| [compareTo(FVector4 other)](#compareTo-com.aspose.threed.FVector4-) | Compare current vector to another instance. |
 | [copyFrom(FVector4 src)](#copyFrom-com.aspose.threed.FVector4-) |  |
 | [create(FVector4 v)](#create-com.aspose.threed.FVector4-) | Explicit conversion operator to cast Vector4 to FVector4 |
 | [equals(Object obj)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) |  |
 | [mul(FVector4 lhs, FVector4 rhs)](#mul-com.aspose.threed.FVector4-com.aspose.threed.FVector4-) | Operator overloading for \* |
+| [mul(FVector4 lhs, float rhs)](#mul-com.aspose.threed.FVector4-float-) | Operator overloading for \* |
+| [mul(float lhs, FVector4 rhs)](#mul-float-com.aspose.threed.FVector4-) | Operator overloading for \* |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [sub(FVector4 lhs, FVector4 rhs)](#sub-com.aspose.threed.FVector4-com.aspose.threed.FVector4-) | Operator overloading for - (minus) |
@@ -69,6 +73,20 @@ Initializes a new instance of the [FVector4](../../com.aspose.threed/fvector4).
 | x | float | X component |
 | y | float | Y component |
 | z | float | Z component |
+| w | float | W component |
+
+### FVector4(FVector3 xyz, float w) {#FVector4-com.aspose.threed.FVector3-float-}
+```
+public FVector4(FVector3 xyz, float w)
+```
+
+
+Initializes a new instance of the [FVector4](../../com.aspose.threed/fvector4).
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| xyz | [FVector3](../../com.aspose.threed/fvector3) | XYZ component |
 | w | float | W component |
 
 ### FVector4(float x, float y, float z) {#FVector4-float-float-float-}
@@ -203,6 +221,21 @@ Clone current instance
 
 **Returns:**
 [FVector4](../../com.aspose.threed/fvector4)
+### compareTo(FVector4 other) {#compareTo-com.aspose.threed.FVector4-}
+```
+public int compareTo(FVector4 other)
+```
+
+
+Compare current vector to another instance.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| other | [FVector4](../../com.aspose.threed/fvector4) |  |
+
+**Returns:**
+int
 ### copyFrom(FVector4 src) {#copyFrom-com.aspose.threed.FVector4-}
 ```
 public void copyFrom(FVector4 src)
@@ -282,6 +315,38 @@ Operator overloading for \*
 
 **Returns:**
 [FVector4](../../com.aspose.threed/fvector4) - Result vector
+### mul(FVector4 lhs, float rhs) {#mul-com.aspose.threed.FVector4-float-}
+```
+public static FVector4 mul(FVector4 lhs, float rhs)
+```
+
+
+Operator overloading for \*
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| lhs | [FVector4](../../com.aspose.threed/fvector4) | The left vector |
+| rhs | float | The right vector |
+
+**Returns:**
+[FVector4](../../com.aspose.threed/fvector4) - Result vector
+### mul(float lhs, FVector4 rhs) {#mul-float-com.aspose.threed.FVector4-}
+```
+public static FVector4 mul(float lhs, FVector4 rhs)
+```
+
+
+Operator overloading for \*
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| lhs | float | The left vector |
+| rhs | [FVector4](../../com.aspose.threed/fvector4) | The right vector |
+
+**Returns:**
+[FVector4](../../com.aspose.threed/fvector4) - Result vector
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -334,7 +399,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

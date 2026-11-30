@@ -3,7 +3,7 @@ title: Mesh
 second_title: Aspose.3D for Java API Reference
 description: A mesh is made of many n-sided polygons.
 type: docs
-weight: 102
+weight: 106
 url: /java/com.aspose.threed/mesh/
 ---
 
@@ -305,7 +305,7 @@ public void createPolygon(int[] indices)
 ```
 
 
-Creates a new polygon with all vertices defined in `indices`. To create polygon vertex by vertex, please use [PolygonBuilder](../../com.aspose.threed/polygonbuilder).
+Creates a new polygon with all vertices defined in `indices`. To create polygon vertex by vertex, please use [Entities\_PolygonBuilder](../../com.aspose.threed/entities\_polygonbuilder).
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -324,7 +324,7 @@ public void createPolygon(int[] indices, int offset, int length)
 ```
 
 
-Creates a new polygon with all vertices defined in `indices`. To create polygon vertex by vertex, please use [PolygonBuilder](../../com.aspose.threed/polygonbuilder).
+Creates a new polygon with all vertices defined in `indices`. To create polygon vertex by vertex, please use [Entities\_PolygonBuilder](../../com.aspose.threed/entities\_polygonbuilder).
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -991,7 +991,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

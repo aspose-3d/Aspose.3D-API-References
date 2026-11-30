@@ -3,7 +3,7 @@ title: LinearExtrusion
 second_title: Aspose.3D for Java API Reference
 description: Linear extrusion takes a 2D shape as input and extends the shape in the 3rd dimension.
 type: docs
-weight: 96
+weight: 100
 url: /java/com.aspose.threed/linearextrusion/
 ---
 
@@ -563,7 +563,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

@@ -3,7 +3,7 @@ title: MulticastEvent
 second_title: Aspose.3D for Java API Reference
 description: Created by lexchou on 4/24/2017.
 type: docs
-weight: 109
+weight: 114
 url: /java/com.aspose.threed/multicastevent/
 ---
 
@@ -169,7 +169,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

@@ -3,7 +3,7 @@ title: Quaternion
 second_title: Aspose.3D for Java API Reference
 description: Quaternion is usually used to perform rotation in computer graphics.
 type: docs
-weight: 143
+weight: 147
 url: /java/com.aspose.threed/quaternion/
 ---
 
@@ -38,14 +38,14 @@ Quaternion is usually used to perform rotation in computer graphics.
 | --- | --- |
 | [add(Quaternion lhs, Quaternion rhs)](#add-com.aspose.threed.Quaternion-com.aspose.threed.Quaternion-) | Operator overloading for + |
 | [clone()](#clone--) |  |
-| [concat(Quaternion rhs)](#concat-com.aspose.threed.Quaternion-) | Concatenate two quaternions |
+| [concat(Quaternion rhs)](#concat-com.aspose.threed.Quaternion-) | Compose this rotation with another rotation, the rotation of `rhs` is applied first, then this rotation |
 | [conjugate()](#conjugate--) | Returns a conjugate quaternion of current quaternion |
 | [copyFrom(Quaternion src)](#copyFrom-com.aspose.threed.Quaternion-) |  |
 | [div(Quaternion lhs, double rhs)](#div-com.aspose.threed.Quaternion-double-) | Operator overloading for / |
 | [dot(Quaternion q)](#dot-com.aspose.threed.Quaternion-) | Dots product |
 | [equals(Object obj)](#equals-java.lang.Object-) | Check if two quaternions equals |
 | [eulerAngles()](#eulerAngles--) | Converts quaternion to rotation represented by Euler angles All components are in radian |
-| [fromAngleAxis(double a, Vector3 axis)](#fromAngleAxis-double-com.aspose.threed.Vector3-) | Creates a quaternion around given axis and rotate in clockwise |
+| [fromAngleAxis(double a, Vector3 axis)](#fromAngleAxis-double-com.aspose.threed.Vector3-) | Creates a quaternion that rotates around the given axis |
 | [fromEulerAngle(Vector3 eulerAngle)](#fromEulerAngle-com.aspose.threed.Vector3-) | Creates quaternion from given Euler angle |
 | [fromEulerAngle(double pitch, double yaw, double roll)](#fromEulerAngle-double-double-double-) | Creates quaternion from given Euler angle |
 | [fromRotation(Vector3 orig, Vector3 dest)](#fromRotation-com.aspose.threed.Vector3-com.aspose.threed.Vector3-) | Creates a quaternion that rotate from original to destination direction |
@@ -54,7 +54,9 @@ Quaternion is usually used to perform rotation in computer graphics.
 | [hashCode()](#hashCode--) | Gets the hash code of Quaternion |
 | [interpolate(float t, Quaternion from, Quaternion to)](#interpolate-float-com.aspose.threed.Quaternion-com.aspose.threed.Quaternion-) | Populates this quaternion with the interpolated value between the given quaternion arguments for a t between from and to. |
 | [inverse()](#inverse--) | Returns a inverse quaternion of current quaternion |
-| [mul(Quaternion lhs, Quaternion rhs)](#mul-com.aspose.threed.Quaternion-com.aspose.threed.Quaternion-) | Operator overloading for \* |
+| [mul(Quaternion q, FVector3 v)](#mul-com.aspose.threed.Quaternion-com.aspose.threed.FVector3-) | Operator overloading for \* |
+| [mul(Quaternion q, FVector4 v)](#mul-com.aspose.threed.Quaternion-com.aspose.threed.FVector4-) | Operator overloading for \* |
+| [mul(Quaternion lhs, Quaternion rhs)](#mul-com.aspose.threed.Quaternion-com.aspose.threed.Quaternion-) | Compose two rotations, the rotation of `rhs` is applied first, then the rotation of `lhs` This is the standard quaternion multiplication (Hamilton product), so  (lhs \* rhs) \* v  is equivalent to  lhs \* (rhs \* v)  |
 | [mul(Quaternion q, Vector3 v)](#mul-com.aspose.threed.Quaternion-com.aspose.threed.Vector3-) | Operator overloading for \* |
 | [mul(Quaternion q, Vector4 v)](#mul-com.aspose.threed.Quaternion-com.aspose.threed.Vector4-) | Operator overloading for \* |
 | [mul(Quaternion lhs, double rhs)](#mul-com.aspose.threed.Quaternion-double-) | Operator overloading for \* |
@@ -166,15 +168,15 @@ public Quaternion concat(Quaternion rhs)
 ```
 
 
-Concatenate two quaternions
+Compose this rotation with another rotation, the rotation of `rhs` is applied first, then this rotation
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| rhs | [Quaternion](../../com.aspose.threed/quaternion) |  |
+| rhs | [Quaternion](../../com.aspose.threed/quaternion) | The rotation that will be applied first |
 
 **Returns:**
-[Quaternion](../../com.aspose.threed/quaternion)
+[Quaternion](../../com.aspose.threed/quaternion) - The composed rotation, identical to applying the operator \* between two quaternions
 ### conjugate() {#conjugate--}
 ```
 public Quaternion conjugate()
@@ -260,13 +262,13 @@ public static Quaternion fromAngleAxis(double a, Vector3 axis)
 ```
 
 
-Creates a quaternion around given axis and rotate in clockwise
+Creates a quaternion that rotates around the given axis
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| a | double | Clockwise rotation in radian |
-| axis | [Vector3](../../com.aspose.threed/vector3) | Axis |
+| a | double | Rotation angle in radian, counter-clockwise around the axis following the right-hand rule |
+| axis | [Vector3](../../com.aspose.threed/vector3) | The rotation axis |
 
 **Returns:**
 [Quaternion](../../com.aspose.threed/quaternion) - Created quaternion
@@ -375,9 +377,9 @@ Returns a inverse quaternion of current quaternion
 
 **Returns:**
 [Quaternion](../../com.aspose.threed/quaternion) - Inverse quaternion.
-### mul(Quaternion lhs, Quaternion rhs) {#mul-com.aspose.threed.Quaternion-com.aspose.threed.Quaternion-}
+### mul(Quaternion q, FVector3 v) {#mul-com.aspose.threed.Quaternion-com.aspose.threed.FVector3-}
 ```
-public static Quaternion mul(Quaternion lhs, Quaternion rhs)
+public static FVector3 mul(Quaternion q, FVector3 v)
 ```
 
 
@@ -386,11 +388,43 @@ Operator overloading for \*
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
+| q | [Quaternion](../../com.aspose.threed/quaternion) | The rotation quaternion |
+| v | [FVector3](../../com.aspose.threed/fvector3) | Vector to rotate |
+
+**Returns:**
+[FVector3](../../com.aspose.threed/fvector3) - Rotated vector
+### mul(Quaternion q, FVector4 v) {#mul-com.aspose.threed.Quaternion-com.aspose.threed.FVector4-}
+```
+public static FVector4 mul(Quaternion q, FVector4 v)
+```
+
+
+Operator overloading for \*
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| q | [Quaternion](../../com.aspose.threed/quaternion) | The rotation quaternion |
+| v | [FVector4](../../com.aspose.threed/fvector4) | Vector to rotate |
+
+**Returns:**
+[FVector4](../../com.aspose.threed/fvector4) - Rotated vector
+### mul(Quaternion lhs, Quaternion rhs) {#mul-com.aspose.threed.Quaternion-com.aspose.threed.Quaternion-}
+```
+public static Quaternion mul(Quaternion lhs, Quaternion rhs)
+```
+
+
+Compose two rotations, the rotation of `rhs` is applied first, then the rotation of `lhs` This is the standard quaternion multiplication (Hamilton product), so  (lhs \* rhs) \* v  is equivalent to  lhs \* (rhs \* v) 
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
 | lhs | [Quaternion](../../com.aspose.threed/quaternion) | Left quaternion |
 | rhs | [Quaternion](../../com.aspose.threed/quaternion) | Right quaternion |
 
 **Returns:**
-[Quaternion](../../com.aspose.threed/quaternion) - Result quaternion
+[Quaternion](../../com.aspose.threed/quaternion) - The composed rotation, same as [concat](../../com.aspose.threed/quaternion\#concat)
 ### mul(Quaternion q, Vector3 v) {#mul-com.aspose.threed.Quaternion-com.aspose.threed.Vector3-}
 ```
 public static Vector3 mul(Quaternion q, Vector3 v)
@@ -589,7 +623,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

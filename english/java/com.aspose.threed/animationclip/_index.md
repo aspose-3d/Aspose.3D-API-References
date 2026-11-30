@@ -24,6 +24,7 @@ The Animation clip is a collection of animations. The scene can have one or more
 
 | Method | Description |
 | --- | --- |
+| [applyTo(double time)](#applyTo-double-) | Evaluate the whole clip at the specified absolute time position and write the resulting pose to all bound properties of the scene graph. |
 | [createAnimationNode(String nodeName)](#createAnimationNode-java.lang.String-) | A shorthand function to create and register the animation node on current clip. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [findProperty(String propertyName)](#findProperty-java.lang.String-) | Finds the property. |
@@ -70,6 +71,26 @@ Initializes a new instance of the [AnimationClip](../../com.aspose.threed/animat
 | Parameter | Type | Description |
 | --- | --- | --- |
 | name | java.lang.String | Name |
+
+### applyTo(double time) {#applyTo-double-}
+```
+public void applyTo(double time)
+```
+
+
+Evaluate the whole clip at the specified absolute time position and write the resulting pose to all bound properties of the scene graph.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| time | double | The absolute time position in seconds to evaluate. **Remarks:** The time is an absolute position in seconds matching the key frame times (which is independent from [getStart](../../com.aspose.threed/animationclip\#getStart)/[getStop](../../com.aspose.threed/animationclip\#getStop) that only describe the intended playback window). The evaluated values are written into the scene graph, so the pose remains applied until the next evaluation overwrites it. **Example:**
+
+```
+Scene scene = Scene.fromFile("animated.fbx");
+  AnimationClip clip = scene.getAnimationClips().get(0);
+  // apply the animation pose at 1.5s to the scene graph
+  clip.applyTo(1.5);
+``` |
 
 ### createAnimationNode(String nodeName) {#createAnimationNode-java.lang.String-}
 ```
@@ -353,7 +374,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

@@ -3,7 +3,7 @@ title: JtLoadOptions
 second_title: Aspose.3D for Java API Reference
 description: Load options for Siemens JT
 type: docs
-weight: 88
+weight: 91
 url: /java/com.aspose.threed/jtloadoptions/
 ---
 
@@ -30,8 +30,10 @@ Load options for Siemens JT
 | [getFileName()](#getFileName--) | The file name of the exporting/importing scene. |
 | [getFileSystem()](#getFileSystem--) | Allow user to handle how to manage the external dependencies during load/save. |
 | [getFileSystemFactory()](#getFileSystemFactory--) | Gets the factory class for FileSystem. |
+| [getLevelOfDetail()](#getLevelOfDetail--) | Specifies which level-of-detail (LOD) meshes to import. |
 | [getLoadPMI()](#getLoadPMI--) | Load PMI information from JT file if possible, the data will be saved as property "PMI" of [Scene.getAssetInfo](../../com.aspose.threed/scene\#getAssetInfo). |
 | [getLoadProperties()](#getLoadProperties--) | Load properties from JT's property table as Aspose.3D properties. |
+| [getLoadXtBRep()](#getLoadXtBRep--) | Controls how Parasolid XT B-Rep segments (segment types 17 and 30) are loaded. |
 | [getLookupPaths()](#getLookupPaths--) | Some files like OBJ depends on external file, the lookup paths will allows Aspose.3D to look for external file to load. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -40,8 +42,10 @@ Load options for Siemens JT
 | [setFileName(String value)](#setFileName-java.lang.String-) | The file name of the exporting/importing scene. |
 | [setFileSystem(FileSystem value)](#setFileSystem-com.aspose.threed.FileSystem-) | Allow user to handle how to manage the external dependencies during load/save. |
 | [setFileSystemFactory(FileSystemFactory value)](#setFileSystemFactory-com.aspose.threed.FileSystemFactory-) | Sets the factory class for FileSystem. |
+| [setLevelOfDetail(JtLoadLevelOfDetail value)](#setLevelOfDetail-com.aspose.threed.JtLoadLevelOfDetail-) | Specifies which level-of-detail (LOD) meshes to import. |
 | [setLoadPMI(boolean value)](#setLoadPMI-boolean-) | Load PMI information from JT file if possible, the data will be saved as property "PMI" of [Scene.getAssetInfo](../../com.aspose.threed/scene\#getAssetInfo). |
 | [setLoadProperties(boolean value)](#setLoadProperties-boolean-) | Load properties from JT's property table as Aspose.3D properties. |
+| [setLoadXtBRep(JtLoadXtBRep value)](#setLoadXtBRep-com.aspose.threed.JtLoadXtBRep-) | Controls how Parasolid XT B-Rep segments (segment types 17 and 30) are loaded. |
 | [setLookupPaths(ArrayList<String> value)](#setLookupPaths-java.util.ArrayList-java.lang.String--) | Some files like OBJ depends on external file, the lookup paths will allows Aspose.3D to look for external file to load. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
@@ -173,6 +177,16 @@ IOConfig.setFileSystemFactory(new FileSystemFactory() {
              scene.Save("output.obj", opt);
              //the material file output.mtl will not be written to any places because we've configured a dummy file system as default implementation.
 ```
+### getLevelOfDetail() {#getLevelOfDetail--}
+```
+public JtLoadLevelOfDetail getLevelOfDetail()
+```
+
+
+Specifies which level-of-detail (LOD) meshes to import. JT files typically store several LODs per shape (finest to coarsest); use this to load just one. Default is [JtLoadLevelOfDetail.HIGH](../../com.aspose.threed/jtloadlevelofdetail\#HIGH) (load only the finest available LOD). Use [JtLoadLevelOfDetail.ALL](../../com.aspose.threed/jtloadlevelofdetail\#ALL) to import every LOD.
+
+**Returns:**
+[JtLoadLevelOfDetail](../../com.aspose.threed/jtloadlevelofdetail) - Specifies which level-of-detail (LOD) meshes to import. JT files typically store several LODs per shape (finest to coarsest); use this to load just one. Default is [JtLoadLevelOfDetail.HIGH](../../com.aspose.threed/jtloadlevelofdetail\#HIGH) (load only the finest available LOD). Use [JtLoadLevelOfDetail.ALL](../../com.aspose.threed/jtloadlevelofdetail\#ALL) to import every LOD.
 ### getLoadPMI() {#getLoadPMI--}
 ```
 public boolean getLoadPMI()
@@ -193,6 +207,16 @@ Load properties from JT's property table as Aspose.3D properties. Default value 
 
 **Returns:**
 boolean - Load properties from JT's property table as Aspose.3D properties. Default value is false.
+### getLoadXtBRep() {#getLoadXtBRep--}
+```
+public JtLoadXtBRep getLoadXtBRep()
+```
+
+
+Controls how Parasolid XT B-Rep segments (segment types 17 and 30) are loaded. JT files normally store both a tessellated representation and the precise XT B-Rep for the same part; the default [JtLoadXtBRep.AUTO](../../com.aspose.threed/jtloadxtbrep\#AUTO) tessellates the B-rep only when the part has no tessellated geometry. Set [JtLoadXtBRep.ALWAYS](../../com.aspose.threed/jtloadxtbrep\#ALWAYS) to load the B-rep bodies as well, or [JtLoadXtBRep.NEVER](../../com.aspose.threed/jtloadxtbrep\#NEVER) to skip them entirely.
+
+**Returns:**
+[JtLoadXtBRep](../../com.aspose.threed/jtloadxtbrep) - Controls how Parasolid XT B-Rep segments (segment types 17 and 30) are loaded. JT files normally store both a tessellated representation and the precise XT B-Rep for the same part; the default [JtLoadXtBRep.AUTO](../../com.aspose.threed/jtloadxtbrep\#AUTO) tessellates the B-rep only when the part has no tessellated geometry. Set [JtLoadXtBRep.ALWAYS](../../com.aspose.threed/jtloadxtbrep\#ALWAYS) to load the B-rep bodies as well, or [JtLoadXtBRep.NEVER](../../com.aspose.threed/jtloadxtbrep\#NEVER) to skip them entirely.
 ### getLookupPaths() {#getLookupPaths--}
 ```
 public ArrayList<String> getLookupPaths()
@@ -332,6 +356,19 @@ IOConfig.setFileSystemFactory(new FileSystemFactory() {
              //the material file output.mtl will not be written to any places because we've configured a dummy file system as default implementation.
 ``` |
 
+### setLevelOfDetail(JtLoadLevelOfDetail value) {#setLevelOfDetail-com.aspose.threed.JtLoadLevelOfDetail-}
+```
+public void setLevelOfDetail(JtLoadLevelOfDetail value)
+```
+
+
+Specifies which level-of-detail (LOD) meshes to import. JT files typically store several LODs per shape (finest to coarsest); use this to load just one. Default is [JtLoadLevelOfDetail.HIGH](../../com.aspose.threed/jtloadlevelofdetail\#HIGH) (load only the finest available LOD). Use [JtLoadLevelOfDetail.ALL](../../com.aspose.threed/jtloadlevelofdetail\#ALL) to import every LOD.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [JtLoadLevelOfDetail](../../com.aspose.threed/jtloadlevelofdetail) | New value |
+
 ### setLoadPMI(boolean value) {#setLoadPMI-boolean-}
 ```
 public void setLoadPMI(boolean value)
@@ -357,6 +394,19 @@ Load properties from JT's property table as Aspose.3D properties. Default value 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | boolean | New value |
+
+### setLoadXtBRep(JtLoadXtBRep value) {#setLoadXtBRep-com.aspose.threed.JtLoadXtBRep-}
+```
+public void setLoadXtBRep(JtLoadXtBRep value)
+```
+
+
+Controls how Parasolid XT B-Rep segments (segment types 17 and 30) are loaded. JT files normally store both a tessellated representation and the precise XT B-Rep for the same part; the default [JtLoadXtBRep.AUTO](../../com.aspose.threed/jtloadxtbrep\#AUTO) tessellates the B-rep only when the part has no tessellated geometry. Set [JtLoadXtBRep.ALWAYS](../../com.aspose.threed/jtloadxtbrep\#ALWAYS) to load the B-rep bodies as well, or [JtLoadXtBRep.NEVER](../../com.aspose.threed/jtloadxtbrep\#NEVER) to skip them entirely.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [JtLoadXtBRep](../../com.aspose.threed/jtloadxtbrep) | New value |
 
 ### setLookupPaths(ArrayList<String> value) {#setLookupPaths-java.util.ArrayList-java.lang.String--}
 ```
@@ -399,7 +449,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

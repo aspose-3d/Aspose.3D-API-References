@@ -3,7 +3,7 @@ title: FileStream
 second_title: Aspose.3D for Java API Reference
 description: Created by lexchou on 6/16/2017.
 type: docs
-weight: 66
+weight: 68
 url: /java/com.aspose.threed/filestream/
 ---
 
@@ -40,6 +40,7 @@ Created by lexchou on 6/16/2017.
 | --- | --- |
 | [close()](#close--) |  |
 | [copyTo(Stream output)](#copyTo-com.aspose.threed.Stream-) |  |
+| [copyTo(Stream output, int bufferSize)](#copyTo-com.aspose.threed.Stream-int-) |  |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [flush()](#flush--) |  |
 | [getClass()](#getClass--) |  |
@@ -177,6 +178,20 @@ public void copyTo(Stream output)
 | Parameter | Type | Description |
 | --- | --- | --- |
 | output | [Stream](../../com.aspose.threed/stream) |  |
+
+### copyTo(Stream output, int bufferSize) {#copyTo-com.aspose.threed.Stream-int-}
+```
+public void copyTo(Stream output, int bufferSize)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| output | [Stream](../../com.aspose.threed/stream) |  |
+| bufferSize | int |  |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -373,7 +388,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

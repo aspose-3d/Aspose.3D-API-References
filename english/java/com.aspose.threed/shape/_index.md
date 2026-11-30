@@ -3,7 +3,7 @@ title: Shape
 second_title: Aspose.3D for Java API Reference
 description: The shape describes the deformation on a set of control points which is similar to the cluster deformer in Maya.
 type: docs
-weight: 171
+weight: 175
 url: /java/com.aspose.threed/shape/
 ---
 
@@ -601,7 +601,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

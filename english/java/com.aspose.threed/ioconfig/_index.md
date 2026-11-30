@@ -3,7 +3,7 @@ title: IOConfig
 second_title: Aspose.3D for Java API Reference
 description: IO config for serialization/deserialization.
 type: docs
-weight: 81
+weight: 84
 url: /java/com.aspose.threed/ioconfig/
 ---
 
@@ -336,7 +336,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

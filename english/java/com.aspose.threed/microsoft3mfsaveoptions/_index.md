@@ -3,7 +3,7 @@ title: Microsoft3MFSaveOptions
 second_title: Aspose.3D for Java API Reference
 description: Save options for Microsoft 3MF file.
 type: docs
-weight: 105
+weight: 110
 url: /java/com.aspose.threed/microsoft3mfsaveoptions/
 ---
 
@@ -424,7 +424,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

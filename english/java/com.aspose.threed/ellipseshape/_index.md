@@ -3,7 +3,7 @@ title: EllipseShape
 second_title: Aspose.3D for Java API Reference
 description: IFC compatible ellipse shape that defined by parameters.
 type: docs
-weight: 50
+weight: 51
 url: /java/com.aspose.threed/ellipseshape/
 ---
 
@@ -386,7 +386,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

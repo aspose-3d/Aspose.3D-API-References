@@ -3,7 +3,7 @@ title: Watermark
 second_title: Aspose.3D for Java API Reference
 description: Utility to encode/decode blind watermark  to/from a mesh.
 type: docs
-weight: 230
+weight: 237
 url: /java/com.aspose.threed/watermark/
 ---
 
@@ -209,7 +209,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

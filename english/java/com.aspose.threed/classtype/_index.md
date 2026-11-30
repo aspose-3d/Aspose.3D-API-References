@@ -24,14 +24,14 @@ Class definition in metadata
 | Method | Description |
 | --- | --- |
 | [addProperty(StructuralMetadata.Property property)](#addProperty-com.aspose.threed.StructuralMetadata.Property-) | Add a specified property to this class |
-| [addProperty(String name, StructuralMetadata.EnumType type, boolean array)](#addProperty-java.lang.String-com.aspose.threed.StructuralMetadata.EnumType-boolean-) |  |
-| [addProperty(String name, StructuralMetadata.EnumType type, boolean array, Integer count)](#addProperty-java.lang.String-com.aspose.threed.StructuralMetadata.EnumType-boolean-java.lang.Integer-) |  |
+| [addProperty(String name, StructuralMetadata.EnumType type, boolean array)](#addProperty-java.lang.String-com.aspose.threed.StructuralMetadata.EnumType-boolean-) | Add a new property for the metadata's class |
+| [addProperty(String name, StructuralMetadata.EnumType type, boolean array, Integer count)](#addProperty-java.lang.String-com.aspose.threed.StructuralMetadata.EnumType-boolean-java.lang.Integer-) | Add a new property for the metadata's class |
 | [addProperty(String name, Class<?> type)](#addProperty-java.lang.String-java.lang.Class----) | Add a new property with specified type |
-| [addProperty(String name, String displayName, String description, StructuralMetadata.EnumType type, boolean array)](#addProperty-java.lang.String-java.lang.String-java.lang.String-com.aspose.threed.StructuralMetadata.EnumType-boolean-) |  |
-| [addProperty(String name, String displayName, String description, StructuralMetadata.EnumType type, boolean array, Integer count)](#addProperty-java.lang.String-java.lang.String-java.lang.String-com.aspose.threed.StructuralMetadata.EnumType-boolean-java.lang.Integer-) |  |
-| [addProperty(String name, String displayName, String description, Class<?> type)](#addProperty-java.lang.String-java.lang.String-java.lang.String-java.lang.Class----) |  |
-| [addProperty(String name, String displayName, String description, Class<?> type, boolean normalized)](#addProperty-java.lang.String-java.lang.String-java.lang.String-java.lang.Class----boolean-) |  |
-| [addProperty(String name, String displayName, String description, Class<?> type, boolean normalized, Integer count)](#addProperty-java.lang.String-java.lang.String-java.lang.String-java.lang.Class----boolean-java.lang.Integer-) |  |
+| [addProperty(String name, String displayName, String description, StructuralMetadata.EnumType type, boolean array)](#addProperty-java.lang.String-java.lang.String-java.lang.String-com.aspose.threed.StructuralMetadata.EnumType-boolean-) | Add a new property for the metadata's class |
+| [addProperty(String name, String displayName, String description, StructuralMetadata.EnumType type, boolean array, Integer count)](#addProperty-java.lang.String-java.lang.String-java.lang.String-com.aspose.threed.StructuralMetadata.EnumType-boolean-java.lang.Integer-) | Add a new property for the metadata's class |
+| [addProperty(String name, String displayName, String description, Class<?> type)](#addProperty-java.lang.String-java.lang.String-java.lang.String-java.lang.Class----) | Add a new property for the metadata's class |
+| [addProperty(String name, String displayName, String description, Class<?> type, boolean normalized)](#addProperty-java.lang.String-java.lang.String-java.lang.String-java.lang.Class----boolean-) | Add a new property for the metadata's class |
+| [addProperty(String name, String displayName, String description, Class<?> type, boolean normalized, Integer count)](#addProperty-java.lang.String-java.lang.String-java.lang.String-java.lang.Class----boolean-java.lang.Integer-) | Add a new property for the metadata's class |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getDescription()](#getDescription--) | The description of the class |
@@ -82,35 +82,35 @@ public StructuralMetadata.Property addProperty(String name, StructuralMetadata.E
 ```
 
 
-
+Add a new property for the metadata's class
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String |  |
-| type | [EnumType](../../com.aspose.threed/enumtype) |  |
-| array | boolean |  |
+| name | java.lang.String | Property's name |
+| type | [EnumType](../../com.aspose.threed/enumtype) | Property's data type, only for enum type. |
+| array | boolean | Is the property array |
 
 **Returns:**
-[Property](../../com.aspose.threed/property)
+[Property](../../com.aspose.threed/property) - A new instance of the property
 ### addProperty(String name, StructuralMetadata.EnumType type, boolean array, Integer count) {#addProperty-java.lang.String-com.aspose.threed.StructuralMetadata.EnumType-boolean-java.lang.Integer-}
 ```
 public StructuralMetadata.Property addProperty(String name, StructuralMetadata.EnumType type, boolean array, Integer count)
 ```
 
 
-
+Add a new property for the metadata's class
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String |  |
-| type | [EnumType](../../com.aspose.threed/enumtype) |  |
-| array | boolean |  |
-| count | java.lang.Integer |  |
+| name | java.lang.String | Property's name |
+| type | [EnumType](../../com.aspose.threed/enumtype) | Property's data type, only for enum type. |
+| array | boolean | Is the property array |
+| count | java.lang.Integer | Count of the data for fixed-size array |
 
 **Returns:**
-[Property](../../com.aspose.threed/property)
+[Property](../../com.aspose.threed/property) - A new instance of the property
 ### addProperty(String name, Class<?> type) {#addProperty-java.lang.String-java.lang.Class----}
 ```
 public StructuralMetadata.Property addProperty(String name, Class<?> type)
@@ -133,96 +133,96 @@ public StructuralMetadata.Property addProperty(String name, String displayName, 
 ```
 
 
-
+Add a new property for the metadata's class
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String |  |
-| displayName | java.lang.String |  |
-| description | java.lang.String |  |
-| type | [EnumType](../../com.aspose.threed/enumtype) |  |
-| array | boolean |  |
+| name | java.lang.String | Property's name |
+| displayName | java.lang.String | Property's display name |
+| description | java.lang.String | Description of the property |
+| type | [EnumType](../../com.aspose.threed/enumtype) | Property's data type |
+| array | boolean | Is the property array |
 
 **Returns:**
-[Property](../../com.aspose.threed/property)
+[Property](../../com.aspose.threed/property) - A new instance of the property
 ### addProperty(String name, String displayName, String description, StructuralMetadata.EnumType type, boolean array, Integer count) {#addProperty-java.lang.String-java.lang.String-java.lang.String-com.aspose.threed.StructuralMetadata.EnumType-boolean-java.lang.Integer-}
 ```
 public StructuralMetadata.Property addProperty(String name, String displayName, String description, StructuralMetadata.EnumType type, boolean array, Integer count)
 ```
 
 
-
+Add a new property for the metadata's class
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String |  |
-| displayName | java.lang.String |  |
-| description | java.lang.String |  |
-| type | [EnumType](../../com.aspose.threed/enumtype) |  |
-| array | boolean |  |
-| count | java.lang.Integer |  |
+| name | java.lang.String | Property's name |
+| displayName | java.lang.String | Property's display name |
+| description | java.lang.String | Description of the property |
+| type | [EnumType](../../com.aspose.threed/enumtype) | Property's data type |
+| array | boolean | Is the property array |
+| count | java.lang.Integer | Count of the data for fixed-size array |
 
 **Returns:**
-[Property](../../com.aspose.threed/property)
+[Property](../../com.aspose.threed/property) - A new instance of the property
 ### addProperty(String name, String displayName, String description, Class<?> type) {#addProperty-java.lang.String-java.lang.String-java.lang.String-java.lang.Class----}
 ```
 public StructuralMetadata.Property addProperty(String name, String displayName, String description, Class<?> type)
 ```
 
 
-
+Add a new property for the metadata's class
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String |  |
-| displayName | java.lang.String |  |
-| description | java.lang.String |  |
-| type | java.lang.Class<?> |  |
+| name | java.lang.String | Property's name |
+| displayName | java.lang.String | Property's display name |
+| description | java.lang.String | Description of the property |
+| type | java.lang.Class<?> | Property's data type |
 
 **Returns:**
-[Property](../../com.aspose.threed/property)
+[Property](../../com.aspose.threed/property) - A new instance of the property
 ### addProperty(String name, String displayName, String description, Class<?> type, boolean normalized) {#addProperty-java.lang.String-java.lang.String-java.lang.String-java.lang.Class----boolean-}
 ```
 public StructuralMetadata.Property addProperty(String name, String displayName, String description, Class<?> type, boolean normalized)
 ```
 
 
-
+Add a new property for the metadata's class
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String |  |
-| displayName | java.lang.String |  |
-| description | java.lang.String |  |
-| type | java.lang.Class<?> |  |
-| normalized | boolean |  |
+| name | java.lang.String | Property's name |
+| displayName | java.lang.String | Property's display name |
+| description | java.lang.String | Description of the property |
+| type | java.lang.Class<?> | Property's data type |
+| normalized | boolean | Is the data stored in normalized format |
 
 **Returns:**
-[Property](../../com.aspose.threed/property)
+[Property](../../com.aspose.threed/property) - A new instance of the property
 ### addProperty(String name, String displayName, String description, Class<?> type, boolean normalized, Integer count) {#addProperty-java.lang.String-java.lang.String-java.lang.String-java.lang.Class----boolean-java.lang.Integer-}
 ```
 public StructuralMetadata.Property addProperty(String name, String displayName, String description, Class<?> type, boolean normalized, Integer count)
 ```
 
 
-
+Add a new property for the metadata's class
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String |  |
-| displayName | java.lang.String |  |
-| description | java.lang.String |  |
-| type | java.lang.Class<?> |  |
-| normalized | boolean |  |
-| count | java.lang.Integer |  |
+| name | java.lang.String | Property's name |
+| displayName | java.lang.String | Property's display name |
+| description | java.lang.String | Description of the property |
+| type | java.lang.Class<?> | Property's data type |
+| normalized | boolean | Is the data stored in normalized format |
+| count | java.lang.Integer | Count of the data for fixed-size array |
 
 **Returns:**
-[Property](../../com.aspose.threed/property)
+[Property](../../com.aspose.threed/property) - A new instance of the property
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -360,7 +360,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

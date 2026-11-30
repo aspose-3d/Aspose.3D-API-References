@@ -3,7 +3,7 @@ title: WrapMode
 second_title: Aspose.3D for Java API Reference
 description: Textures wrap mode.
 type: docs
-weight: 310
+weight: 320
 url: /java/com.aspose.threed/wrapmode/
 ---
 
@@ -251,7 +251,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

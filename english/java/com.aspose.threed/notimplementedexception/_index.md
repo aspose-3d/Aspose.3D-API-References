@@ -3,7 +3,7 @@ title: NotImplementedException
 second_title: Aspose.3D for Java API Reference
 description: Created by lexchou on 6/26/2017.
 type: docs
-weight: 111
+weight: 116
 url: /java/com.aspose.threed/notimplementedexception/
 ---
 
@@ -256,7 +256,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

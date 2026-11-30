@@ -3,7 +3,7 @@ title: KeyframeSequence
 second_title: Aspose.3D for Java API Reference
 description: The sequence of key-frames it describes the transformation of a sampled value over time.
 type: docs
-weight: 90
+weight: 94
 url: /java/com.aspose.threed/keyframesequence/
 ---
 
@@ -30,6 +30,7 @@ The sequence of key-frames, it describes the transformation of a sampled value o
 | [add(double time, float value)](#add-double-float-) | Create a new key frame with specified value |
 | [add(double time, float value, Interpolation interpolation)](#add-double-float-com.aspose.threed.Interpolation-) | Create a new key frame with specified value |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
+| [evaluate(double time)](#evaluate-double-) | Evaluate the value at the specified time position, measured in seconds. |
 | [findProperty(String propertyName)](#findProperty-java.lang.String-) | Finds the property. |
 | [getBindPoint()](#getBindPoint--) | Gets the property bind point which owns this curve |
 | [getClass()](#getClass--) |  |
@@ -117,6 +118,21 @@ public boolean equals(Object arg0)
 
 **Returns:**
 boolean
+### evaluate(double time) {#evaluate-double-}
+```
+public float evaluate(double time)
+```
+
+
+Evaluate the value at the specified time position, measured in seconds. Values between two key frames are interpolated using the key frame's [KeyFrame.getInterpolation](../../com.aspose.threed/keyframe\#getInterpolation) algorithm (Constant/Linear/cubic Bezier with optional tangent weights/TCB/Cardinal spline). Values before the first key frame or after the last key frame are calculated by [getPreBehavior](../../com.aspose.threed/keyframesequence\#getPreBehavior)/[getPostBehavior](../../com.aspose.threed/keyframesequence\#getPostBehavior) extrapolation respectively.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| time | double | The time position in seconds to evaluate. |
+
+**Returns:**
+float - Interpolated value at the given time point.
 ### findProperty(String propertyName) {#findProperty-java.lang.String-}
 ```
 public Property findProperty(String propertyName)
@@ -338,7 +354,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

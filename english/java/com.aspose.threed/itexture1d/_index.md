@@ -3,7 +3,7 @@ title: ITexture1D
 second_title: Aspose.3D for Java API Reference
 description: 1D texture
 type: docs
-weight: 252
+weight: 260
 url: /java/com.aspose.threed/itexture1d/
 ---
 

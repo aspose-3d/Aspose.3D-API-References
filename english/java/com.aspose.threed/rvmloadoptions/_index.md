@@ -3,7 +3,7 @@ title: RvmLoadOptions
 second_title: Aspose.3D for Java API Reference
 description: Load options for AVEVA Plant Design Management Systems RVM file.
 type: docs
-weight: 157
+weight: 161
 url: /java/com.aspose.threed/rvmloadoptions/
 ---
 
@@ -599,7 +599,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

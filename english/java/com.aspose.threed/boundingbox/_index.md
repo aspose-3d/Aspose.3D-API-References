@@ -28,6 +28,7 @@ var sphere = new Sphere();
 | Constructor | Description |
 | --- | --- |
 | [BoundingBox(Vector3 minimum, Vector3 maximum)](#BoundingBox-com.aspose.threed.Vector3-com.aspose.threed.Vector3-) | Initialize a finite bounding box with given minimum and maximum corner |
+| [BoundingBox(FVector3 minimum, FVector3 maximum)](#BoundingBox-com.aspose.threed.FVector3-com.aspose.threed.FVector3-) | Initialize a finite bounding box with given minimum and maximum corner |
 | [BoundingBox(double minX, double minY, double minZ, double maxX, double maxY, double maxZ)](#BoundingBox-double-double-double-double-double-double-) | Initialize a finite bounding box with given minimum and maximum corner |
 | [BoundingBox()](#BoundingBox--) |  |
 ## Methods
@@ -50,6 +51,7 @@ var sphere = new Sphere();
 | [getSize()](#getSize--) | The size of the bounding box |
 | [hashCode()](#hashCode--) | Returns the hash code for this instance |
 | [merge(BoundingBox bb)](#merge-com.aspose.threed.BoundingBox-) | Merges the new box into the current bounding box. |
+| [merge(FVector3 pt)](#merge-com.aspose.threed.FVector3-) | Merge current bounding box with given point |
 | [merge(Vector3 pt)](#merge-com.aspose.threed.Vector3-) | Merge current bounding box with given point |
 | [merge(Vector4 pt)](#merge-com.aspose.threed.Vector4-) | Merge current bounding box with given point |
 | [merge(double x, double y, double z)](#merge-double-double-double-) | Merge current bounding box with given point |
@@ -75,6 +77,27 @@ Initialize a finite bounding box with given minimum and maximum corner
 | --- | --- | --- |
 | minimum | [Vector3](../../com.aspose.threed/vector3) | The minimum corner |
 | maximum | [Vector3](../../com.aspose.threed/vector3) | The maximum corner **Example:** The following code shows how to construct a bounding box from minimum and maximum corners.
+
+```
+var minimum = new Vector3(0, 0, 0);
+  var maximum = new Vector3(10, 10, 10);
+  var boundingBox = new BoundingBox(minimum, maximum);
+  System.out.println("Bounding box = " + boundingBox);
+``` |
+
+### BoundingBox(FVector3 minimum, FVector3 maximum) {#BoundingBox-com.aspose.threed.FVector3-com.aspose.threed.FVector3-}
+```
+public BoundingBox(FVector3 minimum, FVector3 maximum)
+```
+
+
+Initialize a finite bounding box with given minimum and maximum corner
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| minimum | [FVector3](../../com.aspose.threed/fvector3) | The minimum corner |
+| maximum | [FVector3](../../com.aspose.threed/fvector3) | The maximum corner **Example:** The following code shows how to construct a bounding box from minimum and maximum corners.
 
 ```
 var minimum = new Vector3(0, 0, 0);
@@ -310,6 +333,25 @@ Merges the new box into the current bounding box.
 | --- | --- | --- |
 | bb | [BoundingBox](../../com.aspose.threed/boundingbox) | The bounding box to merge |
 
+### merge(FVector3 pt) {#merge-com.aspose.threed.FVector3-}
+```
+public void merge(FVector3 pt)
+```
+
+
+Merge current bounding box with given point
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| pt | [FVector3](../../com.aspose.threed/fvector3) | The point to be merged into the bounding box **Example:** The following code shows how to merge a point to bounding box.
+
+```
+var boundingBox = BoundingBox.getNull();
+  boundingBox.Merge(new Vector3(1, 10, -1));
+  System.out.println("Bounding box = " + boundingBox);
+``` |
+
 ### merge(Vector3 pt) {#merge-com.aspose.threed.Vector3-}
 ```
 public void merge(Vector3 pt)
@@ -452,7 +494,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

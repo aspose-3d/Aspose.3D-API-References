@@ -3,7 +3,7 @@ title: NurbsCurve
 second_title: Aspose.3D for Java API Reference
 description: NURBS curve is a curve represented by NURBSNon-uniform rational basis spline  A NURBS curve is defined by its  a set of weighted  and a  The w component in control point is used as control points weight whatever it is a  or
 type: docs
-weight: 112
+weight: 117
 url: /java/com.aspose.threed/nurbscurve/
 ---
 
@@ -570,7 +570,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

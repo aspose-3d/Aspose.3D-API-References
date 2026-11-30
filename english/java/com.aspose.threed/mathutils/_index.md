@@ -1,9 +1,9 @@
 ---
 title: MathUtils
 second_title: Aspose.3D for Java API Reference
-description: A set of useful mathematical utilities.
+description: 
 type: docs
-weight: 99
+weight: 103
 url: /java/com.aspose.threed/mathutils/
 ---
 
@@ -12,16 +12,14 @@ java.lang.Object
 ```
 public class MathUtils
 ```
-
-A set of useful mathematical utilities.
 ## Methods
 
 | Method | Description |
 | --- | --- |
-| [calcNormal(Vector3[] points)](#calcNormal-com.aspose.threed.Vector3---) |  |
+| [calcNormal(Vector3[] points)](#calcNormal-com.aspose.threed.Vector3---) | Calculate the normal of polygon defined by given points |
 | [clamp(double val, double min, double max)](#clamp-double-double-double-) | Clamp value to range [min, max] |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [findIntersection(Vector2 p0, Vector2 d0, Vector2 p1, Vector2 d1, Vector2[] results)](#findIntersection-com.aspose.threed.Vector2-com.aspose.threed.Vector2-com.aspose.threed.Vector2-com.aspose.threed.Vector2-com.aspose.threed.Vector2---) |  |
+| [findIntersection(Vector2 p0, Vector2 d0, Vector2 p1, Vector2 d1, Vector2[] results)](#findIntersection-com.aspose.threed.Vector2-com.aspose.threed.Vector2-com.aspose.threed.Vector2-com.aspose.threed.Vector2-com.aspose.threed.Vector2---) | Find intersection point of two line |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -46,7 +44,7 @@ public static Vector3 calcNormal(Vector3[] points)
 ```
 
 
-
+Calculate the normal of polygon defined by given points
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -101,19 +99,19 @@ public static int findIntersection(Vector2 p0, Vector2 d0, Vector2 p1, Vector2 d
 ```
 
 
-
+Find intersection point of two line
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| p0 | [Vector2](../../com.aspose.threed/vector2) |  |
-| d0 | [Vector2](../../com.aspose.threed/vector2) |  |
-| p1 | [Vector2](../../com.aspose.threed/vector2) |  |
-| d1 | [Vector2](../../com.aspose.threed/vector2) |  |
-| results | [Vector2\[\]](../../com.aspose.threed/vector2) |  |
+| p0 | [Vector2](../../com.aspose.threed/vector2) | Origin point of first line |
+| d0 | [Vector2](../../com.aspose.threed/vector2) | Direction of first line |
+| p1 | [Vector2](../../com.aspose.threed/vector2) | Origin point of second line |
+| d1 | [Vector2](../../com.aspose.threed/vector2) | Direction of second line |
+| results | [Vector2\[\]](../../com.aspose.threed/vector2) | Array with length 2 to store the intersection points |
 
 **Returns:**
-int
+int - 0 no intersection, 1 have intersection, 2 overlapped lines
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -360,7 +358,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

@@ -3,7 +3,7 @@ title: Geometry
 second_title: Aspose.3D for Java API Reference
 description: The base class of all renderable geometric objects like    and etc..
 type: docs
-weight: 71
+weight: 73
 url: /java/com.aspose.threed/geometry/
 ---
 
@@ -571,7 +571,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

@@ -3,7 +3,7 @@ title: FVector2
 second_title: Aspose.3D for Java API Reference
 description: A float vector with two components.
 type: docs
-weight: 59
+weight: 61
 url: /java/com.aspose.threed/fvector2/
 ---
 
@@ -11,9 +11,9 @@ url: /java/com.aspose.threed/fvector2/
 java.lang.Object
 
 **All Implemented Interfaces:**
-com.aspose.threed.Struct, java.io.Serializable
+java.lang.Comparable, com.aspose.threed.Struct, java.io.Serializable
 ```
-public final class FVector2 implements Struct<FVector2>, Serializable
+public final class FVector2 implements Comparable<FVector2>, Struct<FVector2>, Serializable
 ```
 
 A float vector with two components.
@@ -22,6 +22,7 @@ A float vector with two components.
 | Constructor | Description |
 | --- | --- |
 | [FVector2(float x, float y)](#FVector2-float-float-) | Initializes a new instance of the [FVector2](../../com.aspose.threed/fvector2). |
+| [FVector2(FVector3 vec)](#FVector2-com.aspose.threed.FVector3-) | Initializes a new instance of the [FVector2](../../com.aspose.threed/fvector2). |
 | [FVector2(Vector2 vec)](#FVector2-com.aspose.threed.Vector2-) | Initializes a new instance of the [FVector2](../../com.aspose.threed/fvector2). |
 | [FVector2()](#FVector2--) |  |
 ## Fields
@@ -36,6 +37,7 @@ A float vector with two components.
 | --- | --- |
 | [add(FVector2 a, FVector2 b)](#add-com.aspose.threed.FVector2-com.aspose.threed.FVector2-) | \+ Operator overloading |
 | [clone()](#clone--) |  |
+| [compareTo(FVector2 other)](#compareTo-com.aspose.threed.FVector2-) | Compare current vector to another instance. |
 | [copyFrom(FVector2 src)](#copyFrom-com.aspose.threed.FVector2-) |  |
 | [create(FVector2 v)](#create-com.aspose.threed.FVector2-) | Explicit conversion operator to cast FVector2 to Vector2 |
 | [equals(FVector2 rhs)](#equals-com.aspose.threed.FVector2-) | Check if two vectors are equal |
@@ -65,6 +67,19 @@ Initializes a new instance of the [FVector2](../../com.aspose.threed/fvector2).
 | --- | --- | --- |
 | x | float | X component of the vector |
 | y | float | Y component of the vector |
+
+### FVector2(FVector3 vec) {#FVector2-com.aspose.threed.FVector3-}
+```
+public FVector2(FVector3 vec)
+```
+
+
+Initializes a new instance of the [FVector2](../../com.aspose.threed/fvector2).
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| vec | [FVector3](../../com.aspose.threed/fvector3) | Vector2 in double type |
 
 ### FVector2(Vector2 vec) {#FVector2-com.aspose.threed.Vector2-}
 ```
@@ -127,6 +142,21 @@ Clone current instance
 
 **Returns:**
 [FVector2](../../com.aspose.threed/fvector2)
+### compareTo(FVector2 other) {#compareTo-com.aspose.threed.FVector2-}
+```
+public int compareTo(FVector2 other)
+```
+
+
+Compare current vector to another instance.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| other | [FVector2](../../com.aspose.threed/fvector2) |  |
+
+**Returns:**
+int
 ### copyFrom(FVector2 src) {#copyFrom-com.aspose.threed.FVector2-}
 ```
 public void copyFrom(FVector2 src)
@@ -305,7 +335,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

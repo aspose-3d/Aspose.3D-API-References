@@ -3,7 +3,7 @@ title: Transform
 second_title: Aspose.3D for Java API Reference
 description: A transform contains information that allow access to objects translate/scale/rotation or transform matrix at minimum cost  This is used by local transform.
 type: docs
-weight: 190
+weight: 194
 url: /java/com.aspose.threed/transform/
 ---
 
@@ -868,7 +868,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

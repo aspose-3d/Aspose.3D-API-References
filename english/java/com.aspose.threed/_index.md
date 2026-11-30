@@ -49,12 +49,14 @@ url: /java/com.aspose.threed/
 | [Discreet3dsLoadOptions](../com.aspose.threed/discreet3dsloadoptions) | Load options for 3DS file. |
 | [Discreet3dsSaveOptions](../com.aspose.threed/discreet3dssaveoptions) | Save options for 3DS file. |
 | [Dish](../com.aspose.threed/dish) | Parameterized dish. |
+| [DracoCompression](../com.aspose.threed/dracocompression) | Draco compression settings for the glTF 2.0 exporter, meshes are compressed with the KHR\_draco\_mesh\_compression extension. |
 | [DracoFormat](../com.aspose.threed/dracoformat) | Google Draco format **Example:** The following code shows how to encode and decode a Mesh to/from byte array: |
 | [DracoSaveOptions](../com.aspose.threed/dracosaveoptions) | Save options for Google draco files |
 | [DriverException](../com.aspose.threed/driverexception) | The exception raised by internal rendering drivers. |
 | [Ellipse](../com.aspose.threed/ellipse) | An [Ellipse](../com.aspose.threed/ellipse) defines a set of points that form the shape of ellipse. |
 | [EllipseShape](../com.aspose.threed/ellipseshape) | IFC compatible ellipse shape that defined by parameters. |
 | [EndPoint](../com.aspose.threed/endpoint) | The end point to trim the curve, can be a parameter value or a Cartesian point. |
+| [Entities_PolygonBuilder](../com.aspose.threed/entities_polygonbuilder) | A helper class to build polygon for [Mesh](../com.aspose.threed/mesh) **Example:** |
 | [Entity](../com.aspose.threed/entity) | The base class of all entities. |
 | [EntityRenderer](../com.aspose.threed/entityrenderer) | Subclass this to implement rendering for different kind of entities. |
 | [EntityRendererFeatures](../com.aspose.threed/entityrendererfeatures) | The extra features that the entity renderer will provide |
@@ -76,6 +78,7 @@ url: /java/com.aspose.threed/
 | [GLSLSource](../com.aspose.threed/glslsource) | The source code of shaders in GLSL |
 | [Geometry](../com.aspose.threed/geometry) | The base class of all renderable geometric objects (like [Mesh](../com.aspose.threed/mesh), [NurbsSurface](../com.aspose.threed/nurbssurface), [Patch](../com.aspose.threed/patch) and etc.). |
 | [GlobalTransform](../com.aspose.threed/globaltransform) | Global transform is similar to [Transform](../com.aspose.threed/transform) but it's immutable while it represents the final evaluated transformation. |
+| [GltfCompression](../com.aspose.threed/gltfcompression) | Base class of the mesh compression settings used when exporting a glTF 2.0 file, assign a derived instance to [GltfSaveOptions.\#getCompression](../com.aspose.threed/gltfsaveoptions\#getCompression) to enable compression, a null reference means no compression. |
 | [GltfLoadOptions](../com.aspose.threed/gltfloadoptions) | Load options for glTF format |
 | [GltfSaveOptions](../com.aspose.threed/gltfsaveoptions) | Save options for glTF format. |
 | [Group](../com.aspose.threed/group) | A [Group](../com.aspose.threed/group) represents the logical relationships of [Node](../com.aspose.threed/node). |
@@ -92,6 +95,7 @@ url: /java/com.aspose.threed/
 | [Int2D](../com.aspose.threed/int2d) | Created by lexchou on 5/17/2017. |
 | [JavaXImageCodec](../com.aspose.threed/javaximagecodec) |  |
 | [JtLoadOptions](../com.aspose.threed/jtloadoptions) | Load options for Siemens JT |
+| [JtSaveOptions](../com.aspose.threed/jtsaveoptions) | Save options for Siemens JT (JT 10 export). |
 | [KeyFrame](../com.aspose.threed/keyframe) | A key frame is mainly defined by a time and a value, for some interpolation types, tangent/tension/bias/continuity is also used by calculating the final sampled value. |
 | [KeyframeSequence](../com.aspose.threed/keyframesequence) | The sequence of key-frames, it describes the transformation of a sampled value over time. |
 | [LShape](../com.aspose.threed/lshape) | IFC compatible L-shape profile that defined by parameters. |
@@ -102,10 +106,11 @@ url: /java/com.aspose.threed/
 | [LinearExtrusion](../com.aspose.threed/linearextrusion) | Linear extrusion takes a 2D shape as input and extends the shape in the 3rd dimension. |
 | [LoadOptions](../com.aspose.threed/loadoptions) | The base class to configure options in file loading for different types |
 | [Material](../com.aspose.threed/material) | Material defines the parameters necessary for visual appearance of geometry. |
-| [MathUtils](../com.aspose.threed/mathutils) | A set of useful mathematical utilities. |
+| [MathUtils](../com.aspose.threed/mathutils) |  |
 | [Matrix4](../com.aspose.threed/matrix4) | 4x4 matrix implementation. |
 | [MemoryStream](../com.aspose.threed/memorystream) | Created by lexchou on 6/13/2017. |
 | [Mesh](../com.aspose.threed/mesh) | A mesh is made of many n-sided polygons. |
+| [MeshoptCompression](../com.aspose.threed/meshoptcompression) | Meshopt compression settings for the glTF 2.0 exporter, mesh buffer views are compressed with the EXT\_meshopt\_compression (or KHR\_meshopt\_compression) extension. |
 | [Metered](../com.aspose.threed/metered) | Provides methods to set metered key. |
 | [Microsoft3MFFormat](../com.aspose.threed/microsoft3mfformat) | File format instance for Microsoft 3MF with 3MF related utilities. |
 | [Microsoft3MFSaveOptions](../com.aspose.threed/microsoft3mfsaveoptions) | Save options for Microsoft 3MF file. |
@@ -135,8 +140,7 @@ url: /java/com.aspose.threed/
 | [PlyFormat](../com.aspose.threed/plyformat) | The PLY format. |
 | [PlyLoadOptions](../com.aspose.threed/plyloadoptions) | Load options for PLY files |
 | [PlySaveOptions](../com.aspose.threed/plysaveoptions) | Save options for exporting scene as PLY file. |
-| [PointCloud](../com.aspose.threed/pointcloud) | The point cloud contains no topology information but only the control points and the vertex elements. |
-| [PolygonBuilder](../com.aspose.threed/polygonbuilder) | A helper class to build polygon for [Mesh](../com.aspose.threed/mesh) **Example:** |
+| [PointCloud](../com.aspose.threed/pointcloud) |  |
 | [PolygonModifier](../com.aspose.threed/polygonmodifier) | Utilities to modify polygons |
 | [Pose](../com.aspose.threed/pose) | The pose is used to store transformation matrix when the geometry is skinned. |
 | [PostProcessing](../com.aspose.threed/postprocessing) | The post-processing effects |
@@ -202,23 +206,27 @@ url: /java/com.aspose.threed/
 | [TransformBuilder](../com.aspose.threed/transformbuilder) | The [TransformBuilder](../com.aspose.threed/transformbuilder) is used to build transform matrix by a chain of transformations. |
 | [TransformedCurve](../com.aspose.threed/transformedcurve) | A [TransformedCurve](../com.aspose.threed/transformedcurve) gives a curve a placement by using a transformation matrix. |
 | [TrapeziumShape](../com.aspose.threed/trapeziumshape) | IFC compatible Trapezium shape defined by parameters. |
-| [TriMesh](../com.aspose.threed/trimesh) | A TriMesh contains raw data that can be used by GPU directly. |
+| [TriMesh](../com.aspose.threed/trimesh) |  |
 | [TrialException](../com.aspose.threed/trialexception) | This is raised in Scene.Open/Scene.Save when no licenses are applied. |
 | [TrimmedCurve](../com.aspose.threed/trimmedcurve) | A bounded curve that trimmed the basis curve at both ends. |
 | [U3dLoadOptions](../com.aspose.threed/u3dloadoptions) | Load options for universal 3d |
 | [U3dSaveOptions](../com.aspose.threed/u3dsaveoptions) | Save options for universal 3d |
 | [UShape](../com.aspose.threed/ushape) | IFC compatible U-shape defined by parameters. |
+| [UrdfLoadOptions](../com.aspose.threed/urdfloadoptions) | Load options for URDF (Unified Robot Description Format) files. |
+| [UrdfSaveOptions](../com.aspose.threed/urdfsaveoptions) | Save options for URDF (Unified Robot Description Format) files. |
 | [UsdSaveOptions](../com.aspose.threed/usdsaveoptions) | Save options for USD/USDZ formats. |
+| [Utilities_Vertex](../com.aspose.threed/utilities_vertex) | Vertex reference, used to access the raw vertex in [TriMesh](../com.aspose.threed/trimesh). |
 | [Vector2](../com.aspose.threed/vector2) | A vector with two components. |
 | [Vector3](../com.aspose.threed/vector3) | A vector with three components. |
 | [Vector4](../com.aspose.threed/vector4) | A vector with four components. |
 | [Version](../com.aspose.threed/version) | Created by lexchou on 4/17/2017. |
-| [Vertex](../com.aspose.threed/vertex) | Vertex reference, used to access the raw vertex in [TriMesh](../com.aspose.threed/trimesh). |
 | [VertexDeclaration](../com.aspose.threed/vertexdeclaration) | The declaration of a custom defined vertex's structure |
 | [VertexElement](../com.aspose.threed/vertexelement) | Base class of vertex elements. |
 | [VertexElementBinormal](../com.aspose.threed/vertexelementbinormal) | Defines the binormal vectors for specified components. |
+| [VertexElementBoolsTemplate](../com.aspose.threed/vertexelementboolstemplate) | A helper class for defining concrete [VertexElement](../com.aspose.threed/vertexelement) implementations. |
 | [VertexElementDoublesTemplate](../com.aspose.threed/vertexelementdoublestemplate) | A helper class for defining concrete [VertexElement](../com.aspose.threed/vertexelement) implementations. |
 | [VertexElementEdgeCrease](../com.aspose.threed/vertexelementedgecrease) | Defines the edge crease for specified components |
+| [VertexElementFVector](../com.aspose.threed/vertexelementfvector) | A helper class for defining concrete [VertexElement](../com.aspose.threed/vertexelement) implementations. |
 | [VertexElementHole](../com.aspose.threed/vertexelementhole) | Defines if specified polygon is hole |
 | [VertexElementIntsTemplate](../com.aspose.threed/vertexelementintstemplate) | A helper class for defining concrete [VertexElement](../com.aspose.threed/vertexelement) implementations. |
 | [VertexElementMaterial](../com.aspose.threed/vertexelementmaterial) | Defines material index for specified components. |
@@ -230,7 +238,6 @@ url: /java/com.aspose.threed/
 | [VertexElementTemplate<T>](../com.aspose.threed/vertexelementtemplate) | A helper class for defining concrete [VertexElement](../com.aspose.threed/vertexelement) implementations. |
 | [VertexElementUV](../com.aspose.threed/vertexelementuv) | Defines the UV coordinates for specified components. |
 | [VertexElementUserData](../com.aspose.threed/vertexelementuserdata) | Defines custom user data for specified components. |
-| [VertexElementVector4](../com.aspose.threed/vertexelementvector4) | A helper class for defining concrete [VertexElement](../com.aspose.threed/vertexelement) implementations. |
 | [VertexElementVertexColor](../com.aspose.threed/vertexelementvertexcolor) | Defines the vertex color for specified components |
 | [VertexElementVertexCrease](../com.aspose.threed/vertexelementvertexcrease) | Defines the vertex crease for specified components |
 | [VertexElementVisibility](../com.aspose.threed/vertexelementvisibility) | Defines if specified components is visible |
@@ -242,6 +249,7 @@ url: /java/com.aspose.threed/
 | [WeightedMode](../com.aspose.threed/weightedmode) | Weighted mode. |
 | [WindowHandle](../com.aspose.threed/windowhandle) | Encapsulated window handle for different platforms. |
 | [XLoadOptions](../com.aspose.threed/xloadoptions) | The Load options for DirectX X files. |
+| [XtLoadOptions](../com.aspose.threed/xtloadoptions) | Load options for Parasolid XT transmit files. |
 | [ZShape](../com.aspose.threed/zshape) | IFC compatible Z-shape profile defined by parameters. |
 
 ## Interfaces
@@ -302,6 +310,8 @@ url: /java/com.aspose.threed/
 | [GltfEmbeddedImageFormat](../com.aspose.threed/gltfembeddedimageformat) | How glTF exporter will embed the textures during the exporting. |
 | [IndexDataType](../com.aspose.threed/indexdatatype) | The data type of the elements in [IIndexBuffer](../com.aspose.threed/iindexbuffer) |
 | [Interpolation](../com.aspose.threed/interpolation) | The key frame's interpolation type. |
+| [JtLoadLevelOfDetail](../com.aspose.threed/jtloadlevelofdetail) | Controls which level-of-detail (LOD) meshes are loaded from a JT file. |
+| [JtLoadXtBRep](../com.aspose.threed/jtloadxtbrep) | Controls how Parasolid XT B-Rep bodies embedded in a JT file are loaded. |
 | [LightType](../com.aspose.threed/lighttype) | Light types. |
 | [MappingMode](../com.aspose.threed/mappingmode) | Determines how the element is mapped to a surface. |
 | [NurbsType](../com.aspose.threed/nurbstype) | NURBS types. |

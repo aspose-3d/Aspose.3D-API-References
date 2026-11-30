@@ -3,7 +3,7 @@ title: Group
 second_title: Aspose.3D for Java API Reference
 description: A  represents the logical relationships of .
 type: docs
-weight: 75
+weight: 78
 url: /java/com.aspose.threed/group/
 ---
 
@@ -273,7 +273,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

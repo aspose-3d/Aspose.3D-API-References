@@ -3,7 +3,7 @@ title: Pyramid
 second_title: Aspose.3D for Java API Reference
 description: Parameterized pyramid.
 type: docs
-weight: 142
+weight: 146
 url: /java/com.aspose.threed/pyramid/
 ---
 
@@ -541,7 +541,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

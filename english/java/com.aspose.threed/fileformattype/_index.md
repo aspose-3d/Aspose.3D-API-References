@@ -3,7 +3,7 @@ title: FileFormatType
 second_title: Aspose.3D for Java API Reference
 description: File format type
 type: docs
-weight: 65
+weight: 67
 url: /java/com.aspose.threed/fileformattype/
 ---
 
@@ -35,14 +35,17 @@ File format type
 | [PCD](#PCD) | Point Cloud Data used by Point Cloud Library |
 | [PDF](#PDF) | Portable Document Format |
 | [PLY](#PLY) | Polygon File Format or Stanford Triangle Format |
+| [PRC](#PRC) | Adobe's PRC Format |
 | [RVM](#RVM) | AVEVA Plant Design Management System Model. |
 | [SIEMENSJT](#SIEMENSJT) | Siemens PLM Software NX's JT File |
 | [STL](#STL) | STL file format type |
 | [UNIVERSAL3D](#UNIVERSAL3D) | Universal 3D file format type |
+| [URDF](#URDF) | Unified Robot Description Format |
 | [USD](#USD) | Universal Scene Description |
 | [VRML](#VRML) | The Virtual Reality Modeling Language |
 | [WAVEFRONTOBJ](#WAVEFRONTOBJ) | Wavefront OBJ format type |
 | [X](#X) | DirectX's X File |
+| [XT](#XT) | Parasolid XT transmit file in text or binary form |
 | [XYZ](#XYZ) | Xyz point cloud file |
 | [ZIP](#ZIP) | Zip archive that contains other 3d file format. |
 ## Methods
@@ -195,6 +198,14 @@ public static final FileFormatType PLY
 
 Polygon File Format or Stanford Triangle Format
 
+### PRC {#PRC}
+```
+public static final FileFormatType PRC
+```
+
+
+Adobe's PRC Format
+
 ### RVM {#RVM}
 ```
 public static final FileFormatType RVM
@@ -227,6 +238,14 @@ public static final FileFormatType UNIVERSAL3D
 
 Universal 3D file format type
 
+### URDF {#URDF}
+```
+public static final FileFormatType URDF
+```
+
+
+Unified Robot Description Format
+
 ### USD {#USD}
 ```
 public static final FileFormatType USD
@@ -258,6 +277,14 @@ public static final FileFormatType X
 
 
 DirectX's X File
+
+### XT {#XT}
+```
+public static final FileFormatType XT
+```
+
+
+Parasolid XT transmit file in text or binary form
 
 ### XYZ {#XYZ}
 ```
@@ -356,7 +383,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

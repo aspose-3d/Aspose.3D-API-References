@@ -3,7 +3,7 @@ title: Vector4
 second_title: Aspose.3D for Java API Reference
 description: A vector with four components.
 type: docs
-weight: 203
+weight: 210
 url: /java/com.aspose.threed/vector4/
 ---
 
@@ -46,6 +46,7 @@ A vector with four components.
 | [create(Vector4 v)](#create-com.aspose.threed.Vector4-) | Explicit conversion operator to cast Vector4 to FVector4 |
 | [equals(Object obj)](#equals-java.lang.Object-) | Check if two vectors are equal |
 | [getClass()](#getClass--) |  |
+| [getLength()](#getLength--) | Gets the length of this vector. |
 | [hashCode()](#hashCode--) | Gets the hash code of this vector |
 | [mul(Vector4 lhs, Vector4 rhs)](#mul-com.aspose.threed.Vector4-com.aspose.threed.Vector4-) | Operator overloading for \* |
 | [mul(Vector4 lhs, double rhs)](#mul-com.aspose.threed.Vector4-double-) | Operator overloading for \* |
@@ -261,6 +262,16 @@ public final native Class<?> getClass()
 
 **Returns:**
 java.lang.Class<?>
+### getLength() {#getLength--}
+```
+public double getLength()
+```
+
+
+Gets the length of this vector.
+
+**Returns:**
+double - the length of this vector.
 ### hashCode() {#hashCode--}
 ```
 public int hashCode()
@@ -386,7 +397,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

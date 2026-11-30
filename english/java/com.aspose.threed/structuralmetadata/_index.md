@@ -3,7 +3,7 @@ title: StructuralMetadata
 second_title: Aspose.3D for Java API Reference
 description: This class provides support for EXT_structural_metadata only used in glTF.
 type: docs
-weight: 180
+weight: 184
 url: /java/com.aspose.threed/structuralmetadata/
 ---
 
@@ -221,7 +221,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

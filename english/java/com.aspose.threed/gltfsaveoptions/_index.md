@@ -3,7 +3,7 @@ title: GltfSaveOptions
 second_title: Aspose.3D for Java API Reference
 description: Save options for glTF format.
 type: docs
-weight: 74
+weight: 77
 url: /java/com.aspose.threed/gltfsaveoptions/
 ---
 
@@ -28,6 +28,7 @@ Save options for glTF format.
 | [getApplyUnitScale()](#getApplyUnitScale--) | Apply [AssetInfo.getUnitScaleFactor](../../com.aspose.threed/assetinfo\#getUnitScaleFactor) to the mesh. |
 | [getBufferFile()](#getBufferFile--) | The file name of the external buffer file used to store binary data. |
 | [getClass()](#getClass--) |  |
+| [getCompression()](#getCompression--) | Gets the compression settings applied to mesh data when exporting a glTF 2.0 file, assign a [DracoCompression](../../com.aspose.threed/dracocompression) or [MeshoptCompression](../../com.aspose.threed/meshoptcompression) instance to enable the corresponding codec, null (default) means no compression. |
 | [getDracoCompression()](#getDracoCompression--) | Gets whether to enable draco compression |
 | [getEmbedAssets()](#getEmbedAssets--) | Embed all external assets as base64 into single file in ASCII mode, default value is false. |
 | [getEncoding()](#getEncoding--) | Gets the default encoding for text-based files. |
@@ -50,6 +51,7 @@ Save options for glTF format.
 | [notifyAll()](#notifyAll--) |  |
 | [setApplyUnitScale(boolean value)](#setApplyUnitScale-boolean-) | Apply [AssetInfo.getUnitScaleFactor](../../com.aspose.threed/assetinfo\#getUnitScaleFactor) to the mesh. |
 | [setBufferFile(String value)](#setBufferFile-java.lang.String-) | The file name of the external buffer file used to store binary data. |
+| [setCompression(GltfCompression value)](#setCompression-com.aspose.threed.GltfCompression-) | Sets the compression settings applied to mesh data when exporting a glTF 2.0 file, assign a [DracoCompression](../../com.aspose.threed/dracocompression) or [MeshoptCompression](../../com.aspose.threed/meshoptcompression) instance to enable the corresponding codec, null (default) means no compression. |
 | [setDracoCompression(boolean value)](#setDracoCompression-boolean-) | Sets whether to enable draco compression |
 | [setEmbedAssets(boolean value)](#setEmbedAssets-boolean-) | Embed all external assets as base64 into single file in ASCII mode, default value is false. |
 | [setEncoding(Charset value)](#setEncoding-java.nio.charset.Charset-) | Sets the default encoding for text-based files. |
@@ -141,6 +143,23 @@ public final native Class<?> getClass()
 
 **Returns:**
 java.lang.Class<?>
+### getCompression() {#getCompression--}
+```
+public GltfCompression getCompression()
+```
+
+
+Gets the compression settings applied to mesh data when exporting a glTF 2.0 file, assign a [DracoCompression](../../com.aspose.threed/dracocompression) or [MeshoptCompression](../../com.aspose.threed/meshoptcompression) instance to enable the corresponding codec, null (default) means no compression.
+
+**Returns:**
+[GltfCompression](../../com.aspose.threed/gltfcompression) - the compression settings applied to mesh data when exporting a glTF 2.0 file, assign a [DracoCompression](../../com.aspose.threed/dracocompression) or [MeshoptCompression](../../com.aspose.threed/meshoptcompression) instance to enable the corresponding codec, null (default) means no compression. **Remarks:** This property only works for glTF 2.0 **Example:** The example code to enable meshopt compression:
+
+```
+//export a scene to glb with meshopt compression, the uncompressed data is dropped for minimum file size
+  GltfSaveOptions opt = new GltfSaveOptions(FileContentType.BINARY);
+  opt.setCompression(new MeshoptCompression());
+  scene.save("scene.glb", opt);
+```
 ### getDracoCompression() {#getDracoCompression--}
 ```
 public boolean getDracoCompression()
@@ -413,6 +432,26 @@ The file name of the external buffer file used to store binary data. If this fil
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | java.lang.String | New value |
+
+### setCompression(GltfCompression value) {#setCompression-com.aspose.threed.GltfCompression-}
+```
+public void setCompression(GltfCompression value)
+```
+
+
+Sets the compression settings applied to mesh data when exporting a glTF 2.0 file, assign a [DracoCompression](../../com.aspose.threed/dracocompression) or [MeshoptCompression](../../com.aspose.threed/meshoptcompression) instance to enable the corresponding codec, null (default) means no compression.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [GltfCompression](../../com.aspose.threed/gltfcompression) | New value **Remarks:** This property only works for glTF 2.0 **Example:** The example code to enable meshopt compression:
+
+```
+//export a scene to glb with meshopt compression, the uncompressed data is dropped for minimum file size
+  GltfSaveOptions opt = new GltfSaveOptions(FileContentType.BINARY);
+  opt.setCompression(new MeshoptCompression());
+  scene.save("scene.glb", opt);
+``` |
 
 ### setDracoCompression(boolean value) {#setDracoCompression-boolean-}
 ```
@@ -693,7 +732,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

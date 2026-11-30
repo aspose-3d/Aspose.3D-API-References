@@ -27,6 +27,7 @@ This class allows you to manually abort a load/save task.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) |  |
+| [isCancellationRequested()](#isCancellationRequested--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -82,6 +83,16 @@ public native int hashCode()
 
 **Returns:**
 int
+### isCancellationRequested() {#isCancellationRequested--}
+```
+public boolean isCancellationRequested()
+```
+
+
+
+
+**Returns:**
+boolean
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -118,7 +129,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

@@ -3,7 +3,7 @@ title: Scene
 second_title: Aspose.3D for Java API Reference
 description: 
 type: docs
-weight: 161
+weight: 165
 url: /java/com.aspose.threed/scene/
 ---
 
@@ -86,6 +86,11 @@ public class Scene extends SceneObject
 | [open(String fileName, LoadOptions options, Cancellation cancellationToken)](#open-java.lang.String-com.aspose.threed.LoadOptions-com.aspose.threed.Cancellation-) | Opens the scene from given path using specified file format. |
 | [removeProperty(Property property)](#removeProperty-com.aspose.threed.Property-) | Removes a dynamic property. |
 | [removeProperty(String property)](#removeProperty-java.lang.String-) | Remove the specified property identified by name |
+| [render(Camera camera, AnimationClip clip, double time, TextureData bitmap)](#render-com.aspose.threed.Camera-com.aspose.threed.AnimationClip-double-com.aspose.threed.TextureData-) | Render a frame of the specified animation clip into bitmap from given camera's perspective. |
+| [render(Camera camera, AnimationClip clip, double time, TextureData bitmap, ImageRenderOptions options)](#render-com.aspose.threed.Camera-com.aspose.threed.AnimationClip-double-com.aspose.threed.TextureData-com.aspose.threed.ImageRenderOptions-) | Render a frame of the specified animation clip into bitmap from given camera's perspective. |
+| [render(Camera camera, AnimationClip clip, double time, String fileName)](#render-com.aspose.threed.Camera-com.aspose.threed.AnimationClip-double-java.lang.String-) | Render a frame of the specified animation clip into external file from given camera's perspective. |
+| [render(Camera camera, AnimationClip clip, double time, String fileName, Vector2 size, String format)](#render-com.aspose.threed.Camera-com.aspose.threed.AnimationClip-double-java.lang.String-com.aspose.threed.Vector2-java.lang.String-) | Render a frame of the specified animation clip into external file from given camera's perspective. |
+| [render(Camera camera, AnimationClip clip, double time, String fileName, Vector2 size, String format, ImageRenderOptions options)](#render-com.aspose.threed.Camera-com.aspose.threed.AnimationClip-double-java.lang.String-com.aspose.threed.Vector2-java.lang.String-com.aspose.threed.ImageRenderOptions-) | Render a frame of the specified animation clip into external file from given camera's perspective. |
 | [render(Camera camera, TextureData bitmap)](#render-com.aspose.threed.Camera-com.aspose.threed.TextureData-) | Render the scene into bitmap from given camera's perspective. |
 | [render(Camera camera, TextureData bitmap, ImageRenderOptions options)](#render-com.aspose.threed.Camera-com.aspose.threed.TextureData-com.aspose.threed.ImageRenderOptions-) | Render the scene into bitmap from given camera's perspective. |
 | [render(Camera camera, String fileName)](#render-com.aspose.threed.Camera-java.lang.String-) | Render the scene into external file from given camera's perspective. |
@@ -1056,6 +1061,99 @@ Remove the specified property identified by name
 
 **Returns:**
 boolean - true if the property is successfully removed
+### render(Camera camera, AnimationClip clip, double time, TextureData bitmap) {#render-com.aspose.threed.Camera-com.aspose.threed.AnimationClip-double-com.aspose.threed.TextureData-}
+```
+public void render(Camera camera, AnimationClip clip, double time, TextureData bitmap)
+```
+
+
+Render a frame of the specified animation clip into bitmap from given camera's perspective.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| camera | [Camera](../../com.aspose.threed/camera) | From which camera's perspective to render the scene |
+| clip | [AnimationClip](../../com.aspose.threed/animationclip) | The animation clip to evaluate, null to render without animation |
+| time | double | The absolute time position in seconds to evaluate the clip at |
+| bitmap | [TextureData](../../com.aspose.threed/texturedata) | Target of the rendered result **Remarks:** The clip is evaluated at the specified time position before the frame is rendered, the resulting pose is applied to the scene graph and remains there after the render. **Example:**
+
+```
+Scene scene = Scene.fromFile("animated.fbx");
+  Camera camera = ((Node)scene.getRootNode().selectSingleChildNode("camera")).getEntity(Camera.class);
+  // render the pose at 1.5s into a bitmap
+  scene.render(camera, scene.getAnimationClips().get(0), 1.5, "frame.png", new Vector2(1024, 768), "png");
+``` |
+
+### render(Camera camera, AnimationClip clip, double time, TextureData bitmap, ImageRenderOptions options) {#render-com.aspose.threed.Camera-com.aspose.threed.AnimationClip-double-com.aspose.threed.TextureData-com.aspose.threed.ImageRenderOptions-}
+```
+public void render(Camera camera, AnimationClip clip, double time, TextureData bitmap, ImageRenderOptions options)
+```
+
+
+Render a frame of the specified animation clip into bitmap from given camera's perspective.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| camera | [Camera](../../com.aspose.threed/camera) | From which camera's perspective to render the scene |
+| clip | [AnimationClip](../../com.aspose.threed/animationclip) | The animation clip to evaluate, null to render without animation |
+| time | double | The absolute time position in seconds to evaluate the clip at |
+| bitmap | [TextureData](../../com.aspose.threed/texturedata) | Target of the rendered result |
+| options | [ImageRenderOptions](../../com.aspose.threed/imagerenderoptions) | The option to customize some internal settings. **Remarks:** The clip is evaluated at the specified time position before the frame is rendered, the resulting pose is applied to the scene graph and remains there after the render. |
+
+### render(Camera camera, AnimationClip clip, double time, String fileName) {#render-com.aspose.threed.Camera-com.aspose.threed.AnimationClip-double-java.lang.String-}
+```
+public void render(Camera camera, AnimationClip clip, double time, String fileName)
+```
+
+
+Render a frame of the specified animation clip into external file from given camera's perspective. The default output size is 1024x768 and output format is png
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| camera | [Camera](../../com.aspose.threed/camera) | From which camera's perspective to render the scene |
+| clip | [AnimationClip](../../com.aspose.threed/animationclip) | The animation clip to evaluate, null to render without animation |
+| time | double | The absolute time position in seconds to evaluate the clip at |
+| fileName | java.lang.String | The file name of output file |
+
+### render(Camera camera, AnimationClip clip, double time, String fileName, Vector2 size, String format) {#render-com.aspose.threed.Camera-com.aspose.threed.AnimationClip-double-java.lang.String-com.aspose.threed.Vector2-java.lang.String-}
+```
+public void render(Camera camera, AnimationClip clip, double time, String fileName, Vector2 size, String format)
+```
+
+
+Render a frame of the specified animation clip into external file from given camera's perspective.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| camera | [Camera](../../com.aspose.threed/camera) | From which camera's perspective to render the scene |
+| clip | [AnimationClip](../../com.aspose.threed/animationclip) | The animation clip to evaluate, null to render without animation |
+| time | double | The absolute time position in seconds to evaluate the clip at |
+| fileName | java.lang.String | The file name of output file |
+| size | [Vector2](../../com.aspose.threed/vector2) | The size of final rendered image |
+| format | java.lang.String | The image format of the output file |
+
+### render(Camera camera, AnimationClip clip, double time, String fileName, Vector2 size, String format, ImageRenderOptions options) {#render-com.aspose.threed.Camera-com.aspose.threed.AnimationClip-double-java.lang.String-com.aspose.threed.Vector2-java.lang.String-com.aspose.threed.ImageRenderOptions-}
+```
+public void render(Camera camera, AnimationClip clip, double time, String fileName, Vector2 size, String format, ImageRenderOptions options)
+```
+
+
+Render a frame of the specified animation clip into external file from given camera's perspective.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| camera | [Camera](../../com.aspose.threed/camera) | From which camera's perspective to render the scene |
+| clip | [AnimationClip](../../com.aspose.threed/animationclip) | The animation clip to evaluate, null to render without animation |
+| time | double | The absolute time position in seconds to evaluate the clip at |
+| fileName | java.lang.String | The file name of output file |
+| size | [Vector2](../../com.aspose.threed/vector2) | The size of final rendered image |
+| format | java.lang.String | The image format of the output file |
+| options | [ImageRenderOptions](../../com.aspose.threed/imagerenderoptions) | The option to customize some internal settings. |
+
 ### render(Camera camera, TextureData bitmap) {#render-com.aspose.threed.Camera-com.aspose.threed.TextureData-}
 ```
 public void render(Camera camera, TextureData bitmap)
@@ -1437,7 +1535,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

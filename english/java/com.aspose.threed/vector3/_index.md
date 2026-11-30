@@ -3,7 +3,7 @@ title: Vector3
 second_title: Aspose.3D for Java API Reference
 description: A vector with three components.
 type: docs
-weight: 202
+weight: 209
 url: /java/com.aspose.threed/vector3/
 ---
 
@@ -69,6 +69,7 @@ A vector with three components.
 | [notifyAll()](#notifyAll--) |  |
 | [op_eq(Vector3 lhs, Vector3 rhs)](#op-eq-com.aspose.threed.Vector3-com.aspose.threed.Vector3-) | Equal operator for Vector3 |
 | [op_ne(Vector3 lhs, Vector3 rhs)](#op-ne-com.aspose.threed.Vector3-com.aspose.threed.Vector3-) | Not-equal operator for Vector3 |
+| [parse(String input)](#parse-java.lang.String-) | Parse vector from string representation |
 | [set(double newX, double newY, double newZ)](#set-double-double-double-) | Sets the x/y/z component in one call. |
 | [set(int idx, double value)](#set-int-double-) | Sets vector's component by index. |
 | [sin()](#sin--) | Calculates sine on each component |
@@ -574,6 +575,21 @@ Not-equal operator for Vector3
 
 **Returns:**
 boolean - True if two vectors are not equal.
+### parse(String input) {#parse-java.lang.String-}
+```
+public static Vector3 parse(String input)
+```
+
+
+Parse vector from string representation
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| input | java.lang.String | Vector separated by white spaces |
+
+**Returns:**
+[Vector3](../../com.aspose.threed/vector3) - A vector instance
 ### set(double newX, double newY, double newZ) {#set-double-double-double-}
 ```
 public void set(double newX, double newY, double newZ)
@@ -649,7 +665,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

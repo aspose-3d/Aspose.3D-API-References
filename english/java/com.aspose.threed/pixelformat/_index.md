@@ -3,7 +3,7 @@ title: PixelFormat
 second_title: Aspose.3D for Java API Reference
 description: The pixels format used in texture unit.
 type: docs
-weight: 290
+weight: 300
 url: /java/com.aspose.threed/pixelformat/
 ---
 
@@ -602,7 +602,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

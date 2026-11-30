@@ -3,7 +3,7 @@ title: HollowCircleShape
 second_title: Aspose.3D for Java API Reference
 description: IFC compatible hollow circle profile.
 type: docs
-weight: 78
+weight: 81
 url: /java/com.aspose.threed/hollowcircleshape/
 ---
 
@@ -386,7 +386,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

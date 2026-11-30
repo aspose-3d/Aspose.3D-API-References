@@ -1,9 +1,9 @@
 ---
 title: TriMesh
 second_title: Aspose.3D for Java API Reference
-description: A TriMesh contains raw data that can be used by GPU directly.
+description: 
 type: docs
-weight: 194
+weight: 198
 url: /java/com.aspose.threed/trimesh/
 ---
 
@@ -13,26 +13,7 @@ java.lang.Object, [com.aspose.threed.A3DObject](../../com.aspose.threed/a3dobjec
 **All Implemented Interfaces:**
 java.lang.Iterable
 ```
-public class TriMesh extends Entity implements Iterable<Vertex>
-```
-
-A TriMesh contains raw data that can be used by GPU directly. This class is a utility to help to construct a mesh that only contains per-vertex data. **Example:** The following code shows how to create a TriMesh with custom memory layout, and export it to file.
-
-```
-//Define a vertex declaration as {FVector3 Position; FVector3 Normal; FVector2 UV}
-              VertexDeclaration vd = new VertexDeclaration();
-              vd.addField(VertexFieldDataType.F_VECTOR3, VertexFieldSemantic.POSITION);
-              vd.addField(VertexFieldDataType.F_VECTOR3, VertexFieldSemantic.NORMAL);
-              vd.addField(VertexFieldDataType.F_VECTOR2, VertexFieldSemantic.UV);
-              //convert a mesh to tri-mesh using specified memory layout
-              var mesh = (new Sphere()).toMesh();
-              var triMesh = TriMesh.fromMesh(vd, mesh);
-              //save it to a stream, 115 vertices * 32bytes per vertex
-              try(var s = new FileOutputStream("output.bin")) {
-                  triMesh.writeVerticesTo(s);
-                  //save indices as ushort to stream, 504 indices * 2 bytes per index
-                  triMesh.write16bIndicesTo(s);
-              }
+public class TriMesh extends Entity implements Iterable<Utilities_Vertex>
 ```
 ## Constructors
 
@@ -45,14 +26,14 @@ A TriMesh contains raw data that can be used by GPU directly. This class is a ut
 | --- | --- |
 | [addTriangle(int a, int b, int c)](#addTriangle-int-int-int-) | Add a new triangle |
 | [beginVertex()](#beginVertex--) | Begin adding vertex |
-| [copyFrom(TriMesh input, VertexDeclaration vd)](#copyFrom-com.aspose.threed.TriMesh-com.aspose.threed.VertexDeclaration-) | Copy the [TriMesh](../../com.aspose.threed/trimesh) from input with new vertex layout |
+| [copyFrom(TriMesh input, VertexDeclaration vertexDeclaration)](#copyFrom-com.aspose.threed.TriMesh-com.aspose.threed.VertexDeclaration-) | Copy the [TriMesh](../../com.aspose.threed/trimesh) from input with new vertex layout |
 | [endVertex()](#endVertex--) | End adding vertex |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [findProperty(String propertyName)](#findProperty-java.lang.String-) | Finds the property. |
 | [fromMesh(Mesh mesh)](#fromMesh-com.aspose.threed.Mesh-) | Create a TriMesh from given mesh object, the vertex declaration are based on the input mesh's structure. |
 | [fromMesh(Mesh mesh, boolean useFloat)](#fromMesh-com.aspose.threed.Mesh-boolean-) | Create a TriMesh from given mesh object, the vertex declaration are based on the input mesh's structure. |
 | [fromMesh(VertexDeclaration declaration, Mesh mesh)](#fromMesh-com.aspose.threed.VertexDeclaration-com.aspose.threed.Mesh-) | Create a TriMesh from given mesh object with given vertex layout. |
-| [fromRawData(VertexDeclaration vd, byte[] vertices, int[] indices, boolean generateVertexMapping)](#fromRawData-com.aspose.threed.VertexDeclaration-byte---int---boolean-) | Create TriMesh from raw data |
+| [fromRawData(VertexDeclaration vertexDeclaration, byte[] vertices, int[] indices, boolean generateVertexMapping)](#fromRawData-com.aspose.threed.VertexDeclaration-byte---int---boolean-) | Create TriMesh from raw data |
 | [getBoundingBox()](#getBoundingBox--) | Gets the bounding box of current entity in its object space coordinate system. |
 | [getCapacity()](#getCapacity--) | The capacity of pre-allocated vertices. |
 | [getClass()](#getClass--) |  |
@@ -74,7 +55,7 @@ A TriMesh contains raw data that can be used by GPU directly. This class is a ut
 | [hashCode()](#hashCode--) |  |
 | [indicesToArray(int[][] result)](#indicesToArray-int-----) | Convert the indices to 32bit integer array |
 | [indicesToArray(short[][] result)](#indicesToArray-short-----) | Convert the indices to 16bit integer array |
-| [iterator()](#iterator--) | Get the enumerator to enumerate [Vertex](../../com.aspose.threed/vertex) |
+| [iterator()](#iterator--) | Get the enumerator to enumerate [Utilities\_Vertex](../../com.aspose.threed/utilities\_vertex) |
 | [loadVerticesFromBytes(byte[] verticesInBytes)](#loadVerticesFromBytes-byte---) | Load vertices from bytes, the length of bytes must be an integer multiple of vertex size. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -134,17 +115,17 @@ Add a new triangle
 
 ### beginVertex() {#beginVertex--}
 ```
-public Vertex beginVertex()
+public Utilities_Vertex beginVertex()
 ```
 
 
 Begin adding vertex
 
 **Returns:**
-[Vertex](../../com.aspose.threed/vertex) - The reference of internal vertex object in type [Vertex](../../com.aspose.threed/vertex)
-### copyFrom(TriMesh input, VertexDeclaration vd) {#copyFrom-com.aspose.threed.TriMesh-com.aspose.threed.VertexDeclaration-}
+[Utilities_Vertex](../../com.aspose.threed/utilities_vertex) - The reference of internal vertex object in type [Utilities\_Vertex](../../com.aspose.threed/utilities\_vertex)
+### copyFrom(TriMesh input, VertexDeclaration vertexDeclaration) {#copyFrom-com.aspose.threed.TriMesh-com.aspose.threed.VertexDeclaration-}
 ```
-public static TriMesh copyFrom(TriMesh input, VertexDeclaration vd)
+public static TriMesh copyFrom(TriMesh input, VertexDeclaration vertexDeclaration)
 ```
 
 
@@ -154,7 +135,7 @@ Copy the [TriMesh](../../com.aspose.threed/trimesh) from input with new vertex l
 | Parameter | Type | Description |
 | --- | --- | --- |
 | input | [TriMesh](../../com.aspose.threed/trimesh) | The input TriMesh for copying |
-| vd | [VertexDeclaration](../../com.aspose.threed/vertexdeclaration) | The new vertex declaration of the output TriMesh |
+| vertexDeclaration | [VertexDeclaration](../../com.aspose.threed/vertexdeclaration) | The new vertex declaration of the output TriMesh |
 
 **Returns:**
 [TriMesh](../../com.aspose.threed/trimesh) - A new TriMesh instance with new vertex declaration. **Example:**
@@ -308,9 +289,9 @@ Create a TriMesh from given mesh object with given vertex layout.
                   triMesh.write16bIndicesTo(s);
               }
 ```
-### fromRawData(VertexDeclaration vd, byte[] vertices, int[] indices, boolean generateVertexMapping) {#fromRawData-com.aspose.threed.VertexDeclaration-byte---int---boolean-}
+### fromRawData(VertexDeclaration vertexDeclaration, byte[] vertices, int[] indices, boolean generateVertexMapping) {#fromRawData-com.aspose.threed.VertexDeclaration-byte---int---boolean-}
 ```
-public static TriMesh fromRawData(VertexDeclaration vd, byte[] vertices, int[] indices, boolean generateVertexMapping)
+public static TriMesh fromRawData(VertexDeclaration vertexDeclaration, byte[] vertices, int[] indices, boolean generateVertexMapping)
 ```
 
 
@@ -319,10 +300,10 @@ Create TriMesh from raw data
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| vd | [VertexDeclaration](../../com.aspose.threed/vertexdeclaration) | Vertex declaration, must contains at least one field. |
+| vertexDeclaration | [VertexDeclaration](../../com.aspose.threed/vertexdeclaration) | Vertex declaration, must contains at least one field. |
 | vertices | byte[] | The input vertex data, the minimum length of the vertices must be greater or equal to vertex declaration's size |
 | indices | int[] | The triangle indices |
-| generateVertexMapping | boolean | Generate [Vertex](../../com.aspose.threed/vertex) for each vertex, which is not necessary for just serialization/deserialization. |
+| generateVertexMapping | boolean | Generate [Utilities\_Vertex](../../com.aspose.threed/utilities\_vertex) for each vertex, which is not necessary for just serialization/deserialization. |
 
 **Returns:**
 [TriMesh](../../com.aspose.threed/trimesh) - The [TriMesh](../../com.aspose.threed/trimesh) instance that encapsulated the input byte array. **Remarks:** The returned TriMesh will not copy the input byte array for performance, external changes on the array will be reflected to this instance. **Example:** The following code shows how to construct a TriMesh from raw bytes, this is useful when build your own 3D format
@@ -574,14 +555,14 @@ Convert the indices to 16bit integer array
 
 ### iterator() {#iterator--}
 ```
-public Iterator<Vertex> iterator()
+public Iterator<Utilities_Vertex> iterator()
 ```
 
 
-Get the enumerator to enumerate [Vertex](../../com.aspose.threed/vertex)
+Get the enumerator to enumerate [Utilities\_Vertex](../../com.aspose.threed/utilities\_vertex)
 
 **Returns:**
-java.util.Iterator<com.aspose.threed.Vertex>
+java.util.Iterator<com.aspose.threed.Utilities_Vertex>
 ### loadVerticesFromBytes(byte[] verticesInBytes) {#loadVerticesFromBytes-byte---}
 ```
 public void loadVerticesFromBytes(byte[] verticesInBytes)
@@ -896,7 +877,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

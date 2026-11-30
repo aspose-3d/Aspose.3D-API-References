@@ -3,7 +3,7 @@ title: Sphere
 second_title: Aspose.3D for Java API Reference
 description: Parameterized sphere.
 type: docs
-weight: 174
+weight: 178
 url: /java/com.aspose.threed/sphere/
 ---
 
@@ -614,7 +614,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 

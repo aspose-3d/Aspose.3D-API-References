@@ -3,7 +3,7 @@ title: ObjLoadOptions
 second_title: Aspose.3D for Java API Reference
 description: Load options for wavefront obj
 type: docs
-weight: 115
+weight: 120
 url: /java/com.aspose.threed/objloadoptions/
 ---
 
@@ -449,7 +449,7 @@ public final void wait()
 
 ### wait(long arg0) {#wait-long-}
 ```
-public final void wait(long arg0)
+public final native void wait(long arg0)
 ```
 
 
