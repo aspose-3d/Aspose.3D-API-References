@@ -53,8 +53,10 @@ All geometry and entities are defined in this namespace
 | [TrimmedCurve](./trimmedcurve/) | A bounded curve that trimmed the basis curve at both ends. |
 | [VertexElement](./vertexelement/) | Base class of vertex elements. A vertex element type is identified by VertexElementType. A VertexElement describes how the vertex element is mapped to a geometry surface and how the mapping information is arranged in memory. A VertexElement contains Normals, UVs or other kind of information. |
 | [VertexElementBinormal](./vertexelementbinormal/) | Defines the binormal vectors for specified components. |
+| [VertexElementBoolsTemplate](./vertexelementboolstemplate/) | A helper class for defining concrete [`VertexElement`](../aspose.threed.entities/vertexelement/) implementations. |
 | [VertexElementDoublesTemplate](./vertexelementdoublestemplate/) | A helper class for defining concrete [`VertexElement`](../aspose.threed.entities/vertexelement/) implementations. |
 | [VertexElementEdgeCrease](./vertexelementedgecrease/) | Defines the edge crease for specified components |
+| [VertexElementFVector](./vertexelementfvector/) | A helper class for defining concrete [`VertexElement`](../aspose.threed.entities/vertexelement/) implementations. |
 | [VertexElementHole](./vertexelementhole/) | Defines if specified polygon is hole |
 | [VertexElementIntsTemplate](./vertexelementintstemplate/) | A helper class for defining concrete [`VertexElement`](../aspose.threed.entities/vertexelement/) implementations. |
 | [VertexElementMaterial](./vertexelementmaterial/) | Defines material index for specified components. A node can have multiple materials, the [`VertexElementMaterial`](../aspose.threed.entities/vertexelementmaterial/) is used to render different part of the geometry in different materials. |
@@ -66,7 +68,6 @@ All geometry and entities are defined in this namespace
 | [VertexElementTemplate&lt;T&gt;](./vertexelementtemplate-1/) | A helper class for defining concrete [`VertexElement`](../aspose.threed.entities/vertexelement/) implementations. |
 | [VertexElementUserData](./vertexelementuserdata/) | Defines custom user data for specified components. Usually it's application-specific data for special purpose. |
 | [VertexElementUV](./vertexelementuv/) | Defines the UV coordinates for specified components. A geometry can have multiple [`VertexElementUV`](../aspose.threed.entities/vertexelementuv/) elements, and each one have different [`TextureMapping`](../aspose.threed.entities/texturemapping/)s. |
-| [VertexElementVector4](./vertexelementvector4/) | A helper class for defining concrete [`VertexElement`](../aspose.threed.entities/vertexelement/) implementations. |
 | [VertexElementVertexColor](./vertexelementvertexcolor/) | Defines the vertex color for specified components |
 | [VertexElementVertexCrease](./vertexelementvertexcrease/) | Defines the vertex crease for specified components |
 | [VertexElementVisibility](./vertexelementvisibility/) | Defines if specified components is visible |

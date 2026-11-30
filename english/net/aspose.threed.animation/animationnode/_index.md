@@ -3,7 +3,7 @@ title: Class AnimationNode
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Animation.AnimationNode class. Aspose.3Ds supports animation hierarchy each animation can be composed by several animations and animations keyframe definition. AnimationNode defines the transformation of a property value over time for example animation node can be used to control a nodes transformation or other A3DObject objects numerical properties
 type: docs
-weight: 40
+weight: 2920
 url: /net/aspose.threed.animation/animationnode/
 ---
 ## AnimationNode class

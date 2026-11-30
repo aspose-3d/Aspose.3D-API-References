@@ -3,7 +3,7 @@ title: Class BooleanOperand
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Entities.BooleanOperand class. This class encapsulates the transformed mesh as Boolean operations operand
 type: docs
-weight: 260
+weight: 2010
 url: /net/aspose.threed.entities/booleanoperand/
 ---
 ## BooleanOperand class

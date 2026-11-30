@@ -3,7 +3,7 @@ title: BindPoint.Item
 second_title: Aspose.3D for .NET API Reference
 description: BindPoint property. 
 type: docs
-weight: 30
+weight: 40
 url: /net/aspose.threed.animation/bindpoint/item/
 ---
 ## BindPoint indexer

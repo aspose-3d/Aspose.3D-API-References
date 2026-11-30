@@ -3,7 +3,7 @@ title: Class VertexElementHole
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Entities.VertexElementHole class. Defines if specified polygon is hole
 type: docs
-weight: 860
+weight: 2650
 url: /net/aspose.threed.entities/vertexelementhole/
 ---
 ## VertexElementHole class
@@ -11,7 +11,7 @@ url: /net/aspose.threed.entities/vertexelementhole/
 Defines if specified polygon is hole
 
 ```csharp
-public class VertexElementHole : VertexElementTemplate<bool>
+public class VertexElementHole : VertexElementBoolsTemplate
 ```
 
 ## Constructors
@@ -24,7 +24,7 @@ public class VertexElementHole : VertexElementTemplate<bool>
 
 | Name | Description |
 | --- | --- |
-| [Data](../../aspose.threed.entities/vertexelementtemplate-1/data/) { get; } |  |
+| [Data](../../aspose.threed.entities/vertexelementboolstemplate/data/) { get; } | Gets the vertex data |
 | [Indices](../../aspose.threed.entities/vertexelement/indices/) { get; } | Gets the indices data |
 | [MappingMode](../../aspose.threed.entities/vertexelement/mappingmode/) { get; set; } | Gets or sets how the element is mapped. |
 | [Name](../../aspose.threed.entities/vertexelement/name/) { get; set; } | Gets or sets the name. |
@@ -35,15 +35,15 @@ public class VertexElementHole : VertexElementTemplate<bool>
 
 | Name | Description |
 | --- | --- |
-| override [Clear](../../aspose.threed.entities/vertexelementtemplate-1/clear/)() |  |
-| [CopyTo](../../aspose.threed.entities/vertexelementtemplate-1/copyto/)(VertexElementTemplate&lt;bool&gt;) |  |
-| [SetData](../../aspose.threed.entities/vertexelementtemplate-1/setdata/)(bool[]) |  |
+| override [Clear](../../aspose.threed.entities/vertexelementboolstemplate/clear/)() | Removes all elements from the direct and the index arrays. |
+| [CopyTo](../../aspose.threed.entities/vertexelementboolstemplate/copyto/)(VertexElementBoolsTemplate) | Copies data to specified element |
+| [SetData](../../aspose.threed.entities/vertexelementboolstemplate/setdata/)(bool[]) | Load data |
 | [SetIndices](../../aspose.threed.entities/vertexelement/setindices/)(int[]) | Load indices |
 | override [ToString](../../aspose.threed.entities/vertexelement/tostring/)() | String representation of vertex element. |
 
 ### See Also
 
-* class [VertexElementTemplate&lt;T&gt;](../vertexelementtemplate-1/)
+* class [VertexElementBoolsTemplate](../vertexelementboolstemplate/)
 * namespace [Aspose.ThreeD.Entities](../../aspose.threed.entities/)
 * assembly [Aspose.3D](../../)
 

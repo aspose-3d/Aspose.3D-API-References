@@ -3,7 +3,7 @@ title: Class GltfSaveOptions
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Formats.GltfSaveOptions class. Save options for glTF format
 type: docs
-weight: 1280
+weight: 1490
 url: /net/aspose.threed.formats/gltfsaveoptions/
 ---
 ## GltfSaveOptions class

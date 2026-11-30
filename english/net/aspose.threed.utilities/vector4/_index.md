@@ -3,7 +3,7 @@ title: Struct Vector4
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Utilities.Vector4 struct. A vector with four components
 type: docs
-weight: 2890
+weight: 1230
 url: /net/aspose.threed.utilities/vector4/
 ---
 ## Vector4 structure
@@ -23,6 +23,12 @@ public struct Vector4 : IComparable<Vector4>
 | [Vector4](vector4/#constructor_2)(Vector3, double) | Initializes a new instance of the `Vector4` struct. |
 | [Vector4](vector4/#constructor_3)(double, double, double) | Initializes a new instance of the `Vector4` struct. |
 | [Vector4](vector4/#constructor_4)(double, double, double, double) | Initializes a new instance of the `Vector4` struct. |
+
+## Properties
+
+| Name | Description |
+| --- | --- |
+| [Length](../../aspose.threed.utilities/vector4/length/) { get; } | Gets the length of this vector. |
 
 ## Methods
 

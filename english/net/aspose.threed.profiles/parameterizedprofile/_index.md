@@ -3,7 +3,7 @@ title: Class ParameterizedProfile
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Profiles.ParameterizedProfile class. The base class of all parameterized profiles
 type: docs
-weight: 1780
+weight: 1940
 url: /net/aspose.threed.profiles/parameterizedprofile/
 ---
 ## ParameterizedProfile class

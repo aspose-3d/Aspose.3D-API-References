@@ -3,7 +3,7 @@ title: Struct FMatrix4
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Utilities.FMatrix4 struct. Matrix 4x4 with all component in float type
 type: docs
-weight: 2710
+weight: 1120
 url: /net/aspose.threed.utilities/fmatrix4/
 ---
 ## FMatrix4 structure
@@ -36,7 +36,7 @@ public struct FMatrix4
 | [Concatenate](../../aspose.threed.utilities/fmatrix4/concatenate/#concatenate_1)(Matrix4) | Concatenates the two matrices |
 | [Inverse](../../aspose.threed.utilities/fmatrix4/inverse/)() | Calculate the inverse matrix of current instance. |
 | [Transpose](../../aspose.threed.utilities/fmatrix4/transpose/)() | Transposes this instance. |
-| [operator *](../../aspose.threed.utilities/fmatrix4/op_multiply/#op_multiply) | Concatenate the two matrices (2 operators) |
+| [operator *](../../aspose.threed.utilities/fmatrix4/op_multiply/#op_multiply) | Concatenate the two matrices (3 operators) |
 
 ## Fields
 

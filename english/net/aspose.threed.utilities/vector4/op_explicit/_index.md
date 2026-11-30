@@ -3,7 +3,7 @@ title: Vector4.op_Explicit
 second_title: Aspose.3D for .NET API Reference
 description: Vector4 method. 
 type: docs
-weight: 120
+weight: 130
 url: /net/aspose.threed.utilities/vector4/op_explicit/
 ---
 ## Vector4 Explicit operator

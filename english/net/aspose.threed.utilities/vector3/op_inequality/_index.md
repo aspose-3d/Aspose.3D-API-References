@@ -3,7 +3,7 @@ title: Vector3.op_Inequality
 second_title: Aspose.3D for .NET API Reference
 description: Vector3 method. Notequal operator for Vector3
 type: docs
-weight: 280
+weight: 290
 url: /net/aspose.threed.utilities/vector3/op_inequality/
 ---
 ## Vector3 Inequality operator

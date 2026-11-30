@@ -3,7 +3,7 @@ title: BindPoint.ResetChannels
 second_title: Aspose.3D for .NET API Reference
 description: BindPoint method. Empties the property channels of this animation curve mapping
 type: docs
-weight: 100
+weight: 110
 url: /net/aspose.threed.animation/bindpoint/resetchannels/
 ---
 ## BindPoint.ResetChannels method

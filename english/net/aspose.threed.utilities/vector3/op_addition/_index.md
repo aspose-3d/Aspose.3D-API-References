@@ -3,7 +3,7 @@ title: Vector3.op_Addition
 second_title: Aspose.3D for .NET API Reference
 description: Vector3 method. Operator overloading for 
 type: docs
-weight: 240
+weight: 250
 url: /net/aspose.threed.utilities/vector3/op_addition/
 ---
 ## Vector3 Addition operator

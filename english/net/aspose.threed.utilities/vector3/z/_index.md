@@ -3,7 +3,7 @@ title: Vector3.Z
 second_title: Aspose.3D for .NET API Reference
 description: Vector3 field. The z component
 type: docs
-weight: 120
+weight: 130
 url: /net/aspose.threed.utilities/vector3/z/
 ---
 ## Vector3.Z field

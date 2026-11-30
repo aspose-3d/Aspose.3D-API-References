@@ -3,7 +3,7 @@ title: FVector3.op_Addition
 second_title: Aspose.3D for .NET API Reference
 description: FVector3 method.  Operator overloading
 type: docs
-weight: 100
+weight: 160
 url: /net/aspose.threed.utilities/fvector3/op_addition/
 ---
 ## FVector3 Addition operator

@@ -3,7 +3,7 @@ title: Class Group
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Group class. A Group represents the logical relationships of Node
 type: docs
-weight: 1570
+weight: 210
 url: /net/aspose.threed/group/
 ---
 ## Group class

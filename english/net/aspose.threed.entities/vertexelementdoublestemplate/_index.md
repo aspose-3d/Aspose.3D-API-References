@@ -3,7 +3,7 @@ title: Class VertexElementDoublesTemplate
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Entities.VertexElementDoublesTemplate class. A helper class for defining concrete VertexElement implementations
 type: docs
-weight: 840
+weight: 2630
 url: /net/aspose.threed.entities/vertexelementdoublestemplate/
 ---
 ## VertexElementDoublesTemplate class

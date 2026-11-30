@@ -3,7 +3,7 @@ title: Property.GetExtra
 second_title: Aspose.3D for .NET API Reference
 description: Property method. Gets extra data of the property associated by name
 type: docs
-weight: 50
+weight: 70
 url: /net/aspose.threed/property/getextra/
 ---
 ## Property.GetExtra method

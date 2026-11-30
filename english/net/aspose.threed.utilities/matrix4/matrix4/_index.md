@@ -100,6 +100,26 @@ public Matrix4(FMatrix4 m)
 
 ---
 
+## Matrix4(float[]) {#constructor_4}
+
+Initializes a new instance of the [`Matrix4`](../) struct.
+
+```csharp
+public Matrix4(float[] m)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| m | Single[] | M. |
+
+### See Also
+
+* struct [Matrix4](../)
+* namespace [Aspose.ThreeD.Utilities](../../matrix4/)
+* assembly [Aspose.3D](../../../)
+
+---
+
 ## Matrix4(double[]) {#constructor_3}
 
 Initializes a new instance of the [`Matrix4`](../) struct.

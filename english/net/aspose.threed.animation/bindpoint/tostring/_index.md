@@ -3,7 +3,7 @@ title: BindPoint.ToString
 second_title: Aspose.3D for .NET API Reference
 description: BindPoint method. Formats object to string
 type: docs
-weight: 110
+weight: 120
 url: /net/aspose.threed.animation/bindpoint/tostring/
 ---
 ## BindPoint.ToString method

@@ -3,7 +3,7 @@ title: Class Extrapolation
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Animation.Extrapolation class. Extrapolation defines how to do when sampled value is out of the range which defined by the first and last keyframes
 type: docs
-weight: 60
+weight: 2940
 url: /net/aspose.threed.animation/extrapolation/
 ---
 ## Extrapolation class

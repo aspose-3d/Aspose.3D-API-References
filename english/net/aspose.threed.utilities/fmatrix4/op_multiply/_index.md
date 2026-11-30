@@ -54,4 +54,30 @@ Result matrix
 * namespace [Aspose.ThreeD.Utilities](../../fmatrix4/)
 * assembly [Aspose.3D](../../../)
 
+---
+
+## operator * {#op_multiply_2}
+
+Multiply the matrix and vector3
+
+```csharp
+public static FVector3 operator *(FMatrix4 lhs, FVector3 v)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| lhs | FMatrix4 | Lhs. |
+| v | FVector3 | V. |
+
+### Return Value
+
+Result matrix
+
+### See Also
+
+* struct [FVector3](../../fvector3/)
+* struct [FMatrix4](../)
+* namespace [Aspose.ThreeD.Utilities](../../fmatrix4/)
+* assembly [Aspose.3D](../../../)
+
 

@@ -3,7 +3,7 @@ title: Vector3.Equals
 second_title: Aspose.3D for .NET API Reference
 description: Vector3 method. Check if two vector3 equals
 type: docs
-weight: 180
+weight: 190
 url: /net/aspose.threed.utilities/vector3/equals/
 ---
 ## Vector3.Equals method

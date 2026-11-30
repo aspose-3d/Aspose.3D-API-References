@@ -3,7 +3,7 @@ title: Class BooleanOperator
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Entities.BooleanOperator class. Boolean operator allows you to apply Boolean operation on two IMeshConvertible instances
 type: docs
-weight: 280
+weight: 2020
 url: /net/aspose.threed.entities/booleanoperator/
 ---
 ## BooleanOperator class

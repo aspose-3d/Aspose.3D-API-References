@@ -3,7 +3,7 @@ title: Property.SetExtra
 second_title: Aspose.3D for .NET API Reference
 description: Property method. Sets extra data of the property associated by name
 type: docs
-weight: 70
+weight: 90
 url: /net/aspose.threed/property/setextra/
 ---
 ## Property.SetExtra method

@@ -3,7 +3,7 @@ title: BindPoint.AddChannel
 second_title: Aspose.3D for .NET API Reference
 description: BindPoint method. 
 type: docs
-weight: 50
+weight: 60
 url: /net/aspose.threed.animation/bindpoint/addchannel/
 ---
 ## AddChannel&lt;T&gt;(string, T) {#addchannel_2}

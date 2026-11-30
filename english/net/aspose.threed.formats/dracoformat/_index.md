@@ -3,7 +3,7 @@ title: Class DracoFormat
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Formats.DracoFormat class. Google Draco format
 type: docs
-weight: 1150
+weight: 1410
 url: /net/aspose.threed.formats/dracoformat/
 ---
 ## DracoFormat class

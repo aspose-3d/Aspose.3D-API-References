@@ -3,7 +3,7 @@ title: Class PropertyCollection
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.PropertyCollection class. The collection of properties
 type: docs
-weight: 1870
+weight: 50
 url: /net/aspose.threed/propertycollection/
 ---
 ## PropertyCollection class

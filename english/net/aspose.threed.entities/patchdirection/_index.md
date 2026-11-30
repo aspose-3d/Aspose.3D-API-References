@@ -3,7 +3,7 @@ title: Class PatchDirection
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Entities.PatchDirection class. Patchs U and V direction
 type: docs
-weight: 570
+weight: 2350
 url: /net/aspose.threed.entities/patchdirection/
 ---
 ## PatchDirection class

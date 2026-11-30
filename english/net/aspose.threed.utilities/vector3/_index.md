@@ -3,7 +3,7 @@ title: Struct Vector3
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Utilities.Vector3 struct. A vector with three components
 type: docs
-weight: 2880
+weight: 1220
 url: /net/aspose.threed.utilities/vector3/
 ---
 ## Vector3 structure
@@ -40,6 +40,7 @@ public struct Vector3 : IComparable<Vector3>
 
 | Name | Description |
 | --- | --- |
+| static [Parse](../../aspose.threed.utilities/vector3/parse/)(string) | Parse vector from string representation |
 | [AngleBetween](../../aspose.threed.utilities/vector3/anglebetween/#anglebetween)(Vector3) | Calculate the inner angle between two direction Two direction can be non-normalized vectors |
 | [AngleBetween](../../aspose.threed.utilities/vector3/anglebetween/#anglebetween_1)(Vector3, Vector3) | Calculate the inner angle between two direction Two direction can be non-normalized vectors |
 | [CompareTo](../../aspose.threed.utilities/vector3/compareto/)(Vector3) | Compare current vector to another instance. |

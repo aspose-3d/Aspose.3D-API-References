@@ -3,7 +3,7 @@ title: Class AnimationChannel
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Animation.AnimationChannel class. A channel maps propertys component field to a set of keyframe sequences
 type: docs
-weight: 20
+weight: 2860
 url: /net/aspose.threed.animation/animationchannel/
 ---
 ## AnimationChannel class

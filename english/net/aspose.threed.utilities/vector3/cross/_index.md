@@ -3,7 +3,7 @@ title: Vector3.Cross
 second_title: Aspose.3D for .NET API Reference
 description: Vector3 method. Cross product of two vectors
 type: docs
-weight: 160
+weight: 170
 url: /net/aspose.threed.utilities/vector3/cross/
 ---
 ## Vector3.Cross method

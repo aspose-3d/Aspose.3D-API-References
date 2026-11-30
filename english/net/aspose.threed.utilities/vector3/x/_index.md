@@ -3,7 +3,7 @@ title: Vector3.X
 second_title: Aspose.3D for .NET API Reference
 description: Vector3 field. The x component
 type: docs
-weight: 100
+weight: 110
 url: /net/aspose.threed.utilities/vector3/x/
 ---
 ## Vector3.X field

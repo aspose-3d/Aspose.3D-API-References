@@ -3,7 +3,7 @@ title: Struct Matrix4
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Utilities.Matrix4 struct. 4x4 matrix implementation
 type: docs
-weight: 2790
+weight: 1160
 url: /net/aspose.threed.utilities/matrix4/
 ---
 ## Matrix4 structure
@@ -19,6 +19,7 @@ public struct Matrix4
 | Name | Description |
 | --- | --- |
 | [Matrix4](matrix4/#constructor_3)(double[]) | Initializes a new instance of the `Matrix4` struct. |
+| [Matrix4](matrix4/#constructor_4)(float[]) | Initializes a new instance of the `Matrix4` struct. |
 | [Matrix4](matrix4/#constructor)(FMatrix4) | Construct `Matrix4` from an [`FMatrix4`](../fmatrix4/) instance |
 | [Matrix4](matrix4/#constructor_1)(Vector4, Vector4, Vector4, Vector4) | Constructs matrix from 4 rows. |
 | [Matrix4](matrix4/#constructor_2)(double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double) | Initializes a new instance of the `Matrix4` struct. |
@@ -51,7 +52,7 @@ public struct Matrix4
 | [ToArray](../../aspose.threed.utilities/matrix4/toarray/)() | Converts matrix to array. |
 | override [ToString](../../aspose.threed.utilities/matrix4/tostring/)() | Returns a String that represents the current `Matrix4`. |
 | [Transpose](../../aspose.threed.utilities/matrix4/transpose/)() | Transposes this instance. |
-| [operator *](../../aspose.threed.utilities/matrix4/op_multiply/#op_multiply) | Multiply the two matrices (4 operators) |
+| [operator *](../../aspose.threed.utilities/matrix4/op_multiply/#op_multiply_2) | Multiply the two matrices (6 operators) |
 
 ## Fields
 

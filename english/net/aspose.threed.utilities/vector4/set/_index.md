@@ -3,7 +3,7 @@ title: Vector4.Set
 second_title: Aspose.3D for .NET API Reference
 description: Vector4 method. Sets vectors xyz components at a time w will be set to 1
 type: docs
-weight: 90
+weight: 100
 url: /net/aspose.threed.utilities/vector4/set/
 ---
 ## Set(double, double, double) {#set}

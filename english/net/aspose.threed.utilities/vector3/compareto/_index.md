@@ -3,7 +3,7 @@ title: Vector3.CompareTo
 second_title: Aspose.3D for .NET API Reference
 description: Vector3 method. Compare current vector to another instance
 type: docs
-weight: 140
+weight: 150
 url: /net/aspose.threed.utilities/vector3/compareto/
 ---
 ## Vector3.CompareTo method

@@ -3,7 +3,7 @@ title: Class HalfSpace
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Entities.HalfSpace class. HalfSpace represents a infinity space which is split by a plane this can be used with BooleanOperator
 type: docs
-weight: 420
+weight: 2180
 url: /net/aspose.threed.entities/halfspace/
 ---
 ## HalfSpace class

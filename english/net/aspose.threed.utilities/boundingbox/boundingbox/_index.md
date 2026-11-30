@@ -6,7 +6,7 @@ type: docs
 weight: 10
 url: /net/aspose.threed.utilities/boundingbox/boundingbox/
 ---
-## BoundingBox(Vector3, Vector3) {#constructor}
+## BoundingBox(Vector3, Vector3) {#constructor_1}
 
 Initialize a finite bounding box with given minimum and maximum corner
 
@@ -39,7 +39,40 @@ Console.WriteLine("Bounding box = " + boundingBox);
 
 ---
 
-## BoundingBox(double, double, double, double, double, double) {#constructor_1}
+## BoundingBox(FVector3, FVector3) {#constructor}
+
+Initialize a finite bounding box with given minimum and maximum corner
+
+```csharp
+public BoundingBox(FVector3 minimum, FVector3 maximum)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| minimum | FVector3 | The minimum corner |
+| maximum | FVector3 | The maximum corner |
+
+## Examples
+
+The following code shows how to construct a bounding box from minimum and maximum corners.
+
+```csharp
+var minimum = new Vector3(0, 0, 0);
+var maximum = new Vector3(10, 10, 10);
+var boundingBox = new BoundingBox(minimum, maximum);
+Console.WriteLine("Bounding box = " + boundingBox);
+```
+
+### See Also
+
+* struct [FVector3](../../fvector3/)
+* struct [BoundingBox](../)
+* namespace [Aspose.ThreeD.Utilities](../../boundingbox/)
+* assembly [Aspose.3D](../../../)
+
+---
+
+## BoundingBox(double, double, double, double, double, double) {#constructor_2}
 
 Initialize a finite bounding box with given minimum and maximum corner
 

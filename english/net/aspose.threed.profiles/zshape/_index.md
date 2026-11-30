@@ -3,7 +3,7 @@ title: Class ZShape
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Profiles.ZShape class. IFC compatible Zshape profile defined by parameters
 type: docs
-weight: 1850
+weight: 2000
 url: /net/aspose.threed.profiles/zshape/
 ---
 ## ZShape class

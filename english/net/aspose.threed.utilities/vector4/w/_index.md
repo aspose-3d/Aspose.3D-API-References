@@ -3,7 +3,7 @@ title: Vector4.W
 second_title: Aspose.3D for .NET API Reference
 description: Vector4 field. The w component
 type: docs
-weight: 20
+weight: 30
 url: /net/aspose.threed.utilities/vector4/w/
 ---
 ## Vector4.W field

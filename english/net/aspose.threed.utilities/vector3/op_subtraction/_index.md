@@ -3,7 +3,7 @@ title: Vector3.op_Subtraction
 second_title: Aspose.3D for .NET API Reference
 description: Vector3 method. Operator overloading for 
 type: docs
-weight: 300
+weight: 310
 url: /net/aspose.threed.utilities/vector3/op_subtraction/
 ---
 ## operator -

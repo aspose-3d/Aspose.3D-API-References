@@ -3,7 +3,7 @@ title: Struct Quaternion
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Utilities.Quaternion struct. Quaternion is usually used to perform rotation in computer graphics
 type: docs
-weight: 2810
+weight: 1170
 url: /net/aspose.threed.utilities/quaternion/
 ---
 ## Quaternion structure
@@ -52,7 +52,7 @@ public struct Quaternion
 | [operator /](../../aspose.threed.utilities/quaternion/op_division/) | Operator overloading for / |
 | [operator ==](../../aspose.threed.utilities/quaternion/op_equality/) | Equal operator for quaternion |
 | [operator !=](../../aspose.threed.utilities/quaternion/op_inequality/) | Not-equal operator for quaternion |
-| [operator *](../../aspose.threed.utilities/quaternion/op_multiply/#op_multiply_1) | Operator overloading for * (5 operators) |
+| [operator *](../../aspose.threed.utilities/quaternion/op_multiply/#op_multiply_3) | Operator overloading for * (7 operators) |
 
 ## Fields
 

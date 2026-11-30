@@ -3,7 +3,7 @@ title: Enum PixelMapMode
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Render.PixelMapMode enum. 
 type: docs
-weight: 2220
+weight: 950
 url: /net/aspose.threed.render/pixelmapmode/
 ---
 ## PixelMapMode enumeration

@@ -3,7 +3,7 @@ title: Vector3.Set
 second_title: Aspose.3D for .NET API Reference
 description: Vector3 method. Sets the x/y/z component in one call
 type: docs
-weight: 210
+weight: 220
 url: /net/aspose.threed.utilities/vector3/set/
 ---
 ## Vector3.Set method

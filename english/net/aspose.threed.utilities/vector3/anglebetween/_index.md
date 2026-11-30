@@ -3,7 +3,7 @@ title: Vector3.AngleBetween
 second_title: Aspose.3D for .NET API Reference
 description: Vector3 method. Calculate the inner angle between two direction Two direction can be nonnormalized vectors
 type: docs
-weight: 130
+weight: 140
 url: /net/aspose.threed.utilities/vector3/anglebetween/
 ---
 ## AngleBetween(Vector3, Vector3) {#anglebetween_1}

@@ -3,7 +3,7 @@ title: Class VertexElementSpecular
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Entities.VertexElementSpecular class. Defines specular color for specified components
 type: docs
-weight: 920
+weight: 2780
 url: /net/aspose.threed.entities/vertexelementspecular/
 ---
 ## VertexElementSpecular class
@@ -11,7 +11,7 @@ url: /net/aspose.threed.entities/vertexelementspecular/
 Defines specular color for specified components.
 
 ```csharp
-public class VertexElementSpecular : VertexElementVector4
+public class VertexElementSpecular : VertexElementFVector
 ```
 
 ## Constructors
@@ -24,7 +24,7 @@ public class VertexElementSpecular : VertexElementVector4
 
 | Name | Description |
 | --- | --- |
-| [Data](../../aspose.threed.entities/vertexelementvector4/data/) { get; } | Gets the vertex data |
+| [Data](../../aspose.threed.entities/vertexelementfvector/data/) { get; } | Gets the vertex data |
 | [Indices](../../aspose.threed.entities/vertexelement/indices/) { get; } | Gets the indices data |
 | [MappingMode](../../aspose.threed.entities/vertexelement/mappingmode/) { get; set; } | Gets or sets how the element is mapped. |
 | [Name](../../aspose.threed.entities/vertexelement/name/) { get; set; } | Gets or sets the name. |
@@ -35,15 +35,17 @@ public class VertexElementSpecular : VertexElementVector4
 
 | Name | Description |
 | --- | --- |
-| override [Clear](../../aspose.threed.entities/vertexelementvector4/clear/)() | Removes all elements from the direct and the index arrays. |
-| [CopyTo](../../aspose.threed.entities/vertexelementvector4/copyto/)(VertexElementVector4) | Copies data to specified element |
-| [SetData](../../aspose.threed.entities/vertexelementvector4/setdata/)(Vector4[]) | Load data |
+| override [Clear](../../aspose.threed.entities/vertexelementfvector/clear/)() | Removes all elements from the direct and the index arrays. |
+| [CopyTo](../../aspose.threed.entities/vertexelementfvector/copyto/)(VertexElementFVector) | Copies data to specified element |
+| [SetData](../../aspose.threed.entities/vertexelementfvector/setdata/)(FVector2[]) | Load data |
+| [SetData](../../aspose.threed.entities/vertexelementfvector/setdata/)(FVector3[]) | Load data |
+| [SetData](../../aspose.threed.entities/vertexelementfvector/setdata/)(FVector4[]) | Load data |
 | [SetIndices](../../aspose.threed.entities/vertexelement/setindices/)(int[]) | Load indices |
 | override [ToString](../../aspose.threed.entities/vertexelement/tostring/)() | String representation of vertex element. |
 
 ### See Also
 
-* class [VertexElementVector4](../vertexelementvector4/)
+* class [VertexElementFVector](../vertexelementfvector/)
 * namespace [Aspose.ThreeD.Entities](../../aspose.threed.entities/)
 * assembly [Aspose.3D](../../)
 

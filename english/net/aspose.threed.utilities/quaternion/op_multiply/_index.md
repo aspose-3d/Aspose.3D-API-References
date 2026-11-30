@@ -6,7 +6,7 @@ type: docs
 weight: 280
 url: /net/aspose.threed.utilities/quaternion/op_multiply/
 ---
-## operator * {#op_multiply_1}
+## operator * {#op_multiply_3}
 
 Operator overloading for *
 
@@ -31,7 +31,7 @@ Result quaternion
 
 ---
 
-## operator * {#op_multiply}
+## operator * {#op_multiply_2}
 
 Operator overloading for *
 
@@ -56,7 +56,7 @@ Result quaternion
 
 ---
 
-## operator * {#op_multiply_2}
+## operator * {#op_multiply_4}
 
 Operator overloading for *
 
@@ -82,7 +82,7 @@ Rotated vector
 
 ---
 
-## operator * {#op_multiply_4}
+## operator * {#op_multiply_6}
 
 Operator overloading for *
 
@@ -108,7 +108,59 @@ Rotated vector
 
 ---
 
-## operator * {#op_multiply_3}
+## operator * {#op_multiply}
+
+Operator overloading for *
+
+```csharp
+public static FVector3 operator *(Quaternion q, FVector3 v)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| q | Quaternion | The rotation quaternion |
+| v | FVector3 | Vector to rotate |
+
+### Return Value
+
+Rotated vector
+
+### See Also
+
+* struct [FVector3](../../fvector3/)
+* struct [Quaternion](../)
+* namespace [Aspose.ThreeD.Utilities](../../quaternion/)
+* assembly [Aspose.3D](../../../)
+
+---
+
+## operator * {#op_multiply_1}
+
+Operator overloading for *
+
+```csharp
+public static FVector4 operator *(Quaternion q, FVector4 v)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| q | Quaternion | The rotation quaternion |
+| v | FVector4 | Vector to rotate |
+
+### Return Value
+
+Rotated vector
+
+### See Also
+
+* struct [FVector4](../../fvector4/)
+* struct [Quaternion](../)
+* namespace [Aspose.ThreeD.Utilities](../../quaternion/)
+* assembly [Aspose.3D](../../../)
+
+---
+
+## operator * {#op_multiply_5}
 
 Operator overloading for *
 

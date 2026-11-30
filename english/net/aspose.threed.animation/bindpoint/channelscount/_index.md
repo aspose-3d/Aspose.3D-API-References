@@ -3,7 +3,7 @@ title: BindPoint.ChannelsCount
 second_title: Aspose.3D for .NET API Reference
 description: BindPoint property. Gets the total number of property channels defined in this animation curve mapping
 type: docs
-weight: 20
+weight: 30
 url: /net/aspose.threed.animation/bindpoint/channelscount/
 ---
 ## BindPoint.ChannelsCount property

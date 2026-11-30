@@ -3,7 +3,7 @@ title: Class StructuralMetadata.EnumType
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Formats.GLTF.StructuralMetadataEnumType class. 
 type: docs
-weight: 1220
+weight: 1790
 url: /net/aspose.threed.formats.gltf/structuralmetadata.enumtype/
 ---
 ## StructuralMetadata.EnumType class

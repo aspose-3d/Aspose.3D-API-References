@@ -3,7 +3,7 @@ title: Class RectangleShape
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Profiles.RectangleShape class. IFC compatible rectangular shape with rounding corners
 type: docs
-weight: 1800
+weight: 1950
 url: /net/aspose.threed.profiles/rectangleshape/
 ---
 ## RectangleShape class

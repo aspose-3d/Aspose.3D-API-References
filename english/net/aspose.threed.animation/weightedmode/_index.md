@@ -3,7 +3,7 @@ title: Enum WeightedMode
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Animation.WeightedMode enum. Weighted mode
 type: docs
-weight: 120
+weight: 2890
 url: /net/aspose.threed.animation/weightedmode/
 ---
 ## WeightedMode enumeration

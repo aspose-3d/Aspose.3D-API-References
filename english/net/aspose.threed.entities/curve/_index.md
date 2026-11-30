@@ -3,7 +3,7 @@ title: Class Curve
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Entities.Curve class. The base class of all curve implementations
 type: docs
-weight: 340
+weight: 2060
 url: /net/aspose.threed.entities/curve/
 ---
 ## Curve class

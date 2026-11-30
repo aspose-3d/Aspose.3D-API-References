@@ -6,7 +6,7 @@ type: docs
 weight: 130
 url: /net/aspose.threed.utilities/boundingbox/merge/
 ---
-## Merge(Vector4) {#merge_2}
+## Merge(Vector4) {#merge_3}
 
 Merge current bounding box with given point
 
@@ -37,7 +37,7 @@ Console.WriteLine("Bounding box = " + boundingBox);
 
 ---
 
-## Merge(Vector3) {#merge_1}
+## Merge(Vector3) {#merge_2}
 
 Merge current bounding box with given point
 
@@ -68,7 +68,38 @@ Console.WriteLine("Bounding box = " + boundingBox);
 
 ---
 
-## Merge(double, double, double) {#merge_3}
+## Merge(FVector3) {#merge_1}
+
+Merge current bounding box with given point
+
+```csharp
+public void Merge(FVector3 pt)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| pt | FVector3 | The point to be merged into the bounding box |
+
+## Examples
+
+The following code shows how to merge a point to bounding box.
+
+```csharp
+var boundingBox = BoundingBox.Null;
+boundingBox.Merge(new Vector3(1, 10, -1));
+Console.WriteLine("Bounding box = " + boundingBox);
+```
+
+### See Also
+
+* struct [FVector3](../../fvector3/)
+* struct [BoundingBox](../)
+* namespace [Aspose.ThreeD.Utilities](../../boundingbox/)
+* assembly [Aspose.3D](../../../)
+
+---
+
+## Merge(double, double, double) {#merge_4}
 
 Merge current bounding box with given point
 

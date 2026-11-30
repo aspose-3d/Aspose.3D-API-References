@@ -3,7 +3,7 @@ title: Class WindowHandle
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Render.WindowHandle class. Encapsulated window handle for different platforms
 type: docs
-weight: 2490
+weight: 1040
 url: /net/aspose.threed.render/windowhandle/
 ---
 ## WindowHandle class

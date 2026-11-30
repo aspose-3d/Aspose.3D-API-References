@@ -3,7 +3,7 @@ title: Class BindPoint
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Animation.BindPoint class. A BindPoint is usually created on an objects property some property types contains multiple component fieldslike a Vector3 field BindPoint will generate channel for each component field and connects the field to one or more keyframe sequence instances through the channels
 type: docs
-weight: 50
+weight: 2930
 url: /net/aspose.threed.animation/bindpoint/
 ---
 ## BindPoint class
@@ -24,6 +24,7 @@ public class BindPoint : A3DObject
 
 | Name | Description |
 | --- | --- |
+| [Channels](../../aspose.threed.animation/bindpoint/channels/) { get; } | Gets all internal channels |
 | [ChannelsCount](../../aspose.threed.animation/bindpoint/channelscount/) { get; } | Gets the total number of property channels defined in this animation curve mapping. |
 | [Item](../../aspose.threed.animation/bindpoint/item/) { get; } |  |
 | virtual [Name](../../aspose.threed/a3dobject/name/) { get; set; } | Gets or sets the name. |

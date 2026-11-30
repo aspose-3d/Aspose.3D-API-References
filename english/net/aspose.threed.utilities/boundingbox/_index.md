@@ -3,7 +3,7 @@ title: Struct BoundingBox
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Utilities.BoundingBox struct. The axisaligned bounding box
 type: docs
-weight: 2670
+weight: 1100
 url: /net/aspose.threed.utilities/boundingbox/
 ---
 ## BoundingBox structure
@@ -18,8 +18,9 @@ public struct BoundingBox
 
 | Name | Description |
 | --- | --- |
-| [BoundingBox](boundingbox/#constructor)(Vector3, Vector3) | Initialize a finite bounding box with given minimum and maximum corner |
-| [BoundingBox](boundingbox/#constructor_1)(double, double, double, double, double, double) | Initialize a finite bounding box with given minimum and maximum corner |
+| [BoundingBox](boundingbox/#constructor)(FVector3, FVector3) | Initialize a finite bounding box with given minimum and maximum corner |
+| [BoundingBox](boundingbox/#constructor_1)(Vector3, Vector3) | Initialize a finite bounding box with given minimum and maximum corner |
+| [BoundingBox](boundingbox/#constructor_2)(double, double, double, double, double, double) | Initialize a finite bounding box with given minimum and maximum corner |
 
 ## Properties
 
@@ -43,9 +44,10 @@ public struct BoundingBox
 | override [Equals](../../aspose.threed.utilities/boundingbox/equals/)(object) | Determines if two objects are equal |
 | override [GetHashCode](../../aspose.threed.utilities/boundingbox/gethashcode/)() | Returns the hash code for this instance |
 | [Merge](../../aspose.threed.utilities/boundingbox/merge/#merge)(BoundingBox) | Merges the new box into the current bounding box. |
-| [Merge](../../aspose.threed.utilities/boundingbox/merge/#merge_1)(Vector3) | Merge current bounding box with given point |
-| [Merge](../../aspose.threed.utilities/boundingbox/merge/#merge_2)(Vector4) | Merge current bounding box with given point |
-| [Merge](../../aspose.threed.utilities/boundingbox/merge/#merge_3)(double, double, double) | Merge current bounding box with given point |
+| [Merge](../../aspose.threed.utilities/boundingbox/merge/#merge_1)(FVector3) | Merge current bounding box with given point |
+| [Merge](../../aspose.threed.utilities/boundingbox/merge/#merge_2)(Vector3) | Merge current bounding box with given point |
+| [Merge](../../aspose.threed.utilities/boundingbox/merge/#merge_3)(Vector4) | Merge current bounding box with given point |
+| [Merge](../../aspose.threed.utilities/boundingbox/merge/#merge_4)(double, double, double) | Merge current bounding box with given point |
 | [OverlapsWith](../../aspose.threed.utilities/boundingbox/overlapswith/)(BoundingBox) | Check if current bounding box overlaps with specified bounding box. |
 | [Scale](../../aspose.threed.utilities/boundingbox/scale/)() | Calculates the absolute largest coordinate value of any contained point. |
 | override [ToString](../../aspose.threed.utilities/boundingbox/tostring/)() | Gets the string representation of the bounding box. |

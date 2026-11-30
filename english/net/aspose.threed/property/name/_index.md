@@ -3,7 +3,7 @@ title: Property.Name
 second_title: Aspose.3D for .NET API Reference
 description: Property property. Gets the name of the property
 type: docs
-weight: 10
+weight: 20
 url: /net/aspose.threed/property/name/
 ---
 ## Property.Name property

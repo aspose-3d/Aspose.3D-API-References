@@ -3,7 +3,7 @@ title: Class StructuralMetadata.Property
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Formats.GLTF.StructuralMetadataProperty class. 
 type: docs
-weight: 1240
+weight: 1780
 url: /net/aspose.threed.formats.gltf/structuralmetadata.property/
 ---
 ## StructuralMetadata.Property class

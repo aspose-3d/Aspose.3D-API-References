@@ -3,10 +3,10 @@ title: Property.GetBindPoint
 second_title: Aspose.3D for .NET API Reference
 description: Property method. Gets the property bind point on specified animation instance
 type: docs
-weight: 40
+weight: 60
 url: /net/aspose.threed/property/getbindpoint/
 ---
-## Property.GetBindPoint method
+## GetBindPoint(AnimationNode, bool) {#getbindpoint}
 
 Gets the property bind point on specified animation instance.
 
@@ -27,6 +27,31 @@ The property bind point on specified animation instance
 
 * class [BindPoint](../../../aspose.threed.animation/bindpoint/)
 * class [AnimationNode](../../../aspose.threed.animation/animationnode/)
+* class [Property](../)
+* namespace [Aspose.ThreeD](../../property/)
+* assembly [Aspose.3D](../../../)
+
+---
+
+## GetBindPoint(string) {#getbindpoint_1}
+
+Gets the property bind point on with specified channel
+
+```csharp
+public BindPoint GetBindPoint(string channel)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| channel | String | The channel name of the bind point. |
+
+### Return Value
+
+The property bind point with specified channel name
+
+### See Also
+
+* class [BindPoint](../../../aspose.threed.animation/bindpoint/)
 * class [Property](../)
 * namespace [Aspose.ThreeD](../../property/)
 * assembly [Aspose.3D](../../../)

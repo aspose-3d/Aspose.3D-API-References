@@ -3,7 +3,7 @@ title: Interface IOrientable
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Entities.IOrientable interface. Orientable entities shall implement this interface
 type: docs
-weight: 450
+weight: 2200
 url: /net/aspose.threed.entities/iorientable/
 ---
 ## IOrientable interface

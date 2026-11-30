@@ -3,7 +3,7 @@ title: Class VertexElementIntsTemplate
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Entities.VertexElementIntsTemplate class. A helper class for defining concrete VertexElement implementations
 type: docs
-weight: 870
+weight: 2620
 url: /net/aspose.threed.entities/vertexelementintstemplate/
 ---
 ## VertexElementIntsTemplate class

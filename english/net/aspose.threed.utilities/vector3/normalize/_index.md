@@ -3,7 +3,7 @@ title: Vector3.Normalize
 second_title: Aspose.3D for .NET API Reference
 description: Vector3 method. Normalizes this instance
 type: docs
-weight: 200
+weight: 210
 url: /net/aspose.threed.utilities/vector3/normalize/
 ---
 ## Vector3.Normalize method

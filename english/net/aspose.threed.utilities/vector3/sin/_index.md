@@ -3,7 +3,7 @@ title: Vector3.Sin
 second_title: Aspose.3D for .NET API Reference
 description: Vector3 method. Calculates sine on each component
 type: docs
-weight: 220
+weight: 230
 url: /net/aspose.threed.utilities/vector3/sin/
 ---
 ## Vector3.Sin method

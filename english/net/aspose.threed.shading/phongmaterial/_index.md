@@ -3,7 +3,7 @@ title: Class PhongMaterial
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Shading.PhongMaterial class. Material for blinnphong shading model
 type: docs
-weight: 2570
+weight: 360
 url: /net/aspose.threed.shading/phongmaterial/
 ---
 ## PhongMaterial class

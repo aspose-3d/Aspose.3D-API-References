@@ -6,7 +6,7 @@ type: docs
 weight: 10
 url: /net/aspose.threed.utilities/fvector3/fvector3/
 ---
-## FVector3(float, float, float) {#constructor_2}
+## FVector3(float, float, float) {#constructor_4}
 
 Initializes a new instance of the [`FVector3`](../).
 
@@ -28,7 +28,29 @@ public FVector3(float x, float y, float z)
 
 ---
 
-## FVector3(Vector3) {#constructor}
+## FVector3(FVector2, float) {#constructor}
+
+Initializes a new instance of the [`FVector3`](../).
+
+```csharp
+public FVector3(FVector2 xy, float z)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| xy | FVector2 | XY component of the vector |
+| z | Single | Z component of the vector |
+
+### See Also
+
+* struct [FVector2](../../fvector2/)
+* struct [FVector3](../)
+* namespace [Aspose.ThreeD.Utilities](../../fvector3/)
+* assembly [Aspose.3D](../../../)
+
+---
+
+## FVector3(Vector3) {#constructor_2}
 
 Initializes a new instance of the [`FVector3`](../).
 
@@ -49,7 +71,7 @@ public FVector3(Vector3 vec)
 
 ---
 
-## FVector3(Vector4) {#constructor_1}
+## FVector3(Vector4) {#constructor_3}
 
 Initializes a new instance of the [`FVector4`](../../fvector4/).
 
@@ -64,6 +86,27 @@ public FVector3(Vector4 vec)
 ### See Also
 
 * struct [Vector4](../../vector4/)
+* struct [FVector3](../)
+* namespace [Aspose.ThreeD.Utilities](../../fvector3/)
+* assembly [Aspose.3D](../../../)
+
+---
+
+## FVector3(FVector4) {#constructor_1}
+
+Initializes a new instance of the [`FVector4`](../../fvector4/).
+
+```csharp
+public FVector3(FVector4 vec)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| vec | FVector4 | Vector4 in double type |
+
+### See Also
+
+* struct [FVector4](../../fvector4/)
 * struct [FVector3](../)
 * namespace [Aspose.ThreeD.Utilities](../../fvector3/)
 * assembly [Aspose.3D](../../../)

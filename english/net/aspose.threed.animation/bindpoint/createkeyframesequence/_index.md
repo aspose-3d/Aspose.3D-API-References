@@ -3,7 +3,7 @@ title: BindPoint.CreateKeyframeSequence
 second_title: Aspose.3D for .NET API Reference
 description: BindPoint method. Creates a new curve and connects it to the first channel of the curve mapping
 type: docs
-weight: 70
+weight: 80
 url: /net/aspose.threed.animation/bindpoint/createkeyframesequence/
 ---
 ## BindPoint.CreateKeyframeSequence method

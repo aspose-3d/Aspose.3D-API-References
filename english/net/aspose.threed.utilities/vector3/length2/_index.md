@@ -3,7 +3,7 @@ title: Vector3.Length2
 second_title: Aspose.3D for .NET API Reference
 description: Vector3 property. Gets the square of the length
 type: docs
-weight: 90
+weight: 100
 url: /net/aspose.threed.utilities/vector3/length2/
 ---
 ## Vector3.Length2 property

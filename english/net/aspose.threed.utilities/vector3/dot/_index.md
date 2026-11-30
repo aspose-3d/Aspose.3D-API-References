@@ -3,7 +3,7 @@ title: Vector3.Dot
 second_title: Aspose.3D for .NET API Reference
 description: Vector3 method. Gets the dot product of two vectors
 type: docs
-weight: 170
+weight: 180
 url: /net/aspose.threed.utilities/vector3/dot/
 ---
 ## Vector3.Dot method

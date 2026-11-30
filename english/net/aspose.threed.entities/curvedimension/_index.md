@@ -3,7 +3,7 @@ title: Enum CurveDimension
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Entities.CurveDimension enum. The dimension of the curves
 type: docs
-weight: 350
+weight: 2290
 url: /net/aspose.threed.entities/curvedimension/
 ---
 ## CurveDimension enumeration

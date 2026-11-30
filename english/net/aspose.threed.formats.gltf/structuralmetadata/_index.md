@@ -3,7 +3,7 @@ title: Class StructuralMetadata
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Formats.GLTF.StructuralMetadata class. This class provides support for EXT_structural_metadata only used in glTF
 type: docs
-weight: 1200
+weight: 1760
 url: /net/aspose.threed.formats.gltf/structuralmetadata/
 ---
 ## StructuralMetadata class

@@ -3,7 +3,7 @@ title: BindPoint.GetChannel
 second_title: Aspose.3D for .NET API Reference
 description: BindPoint method. Gets channel by given name
 type: docs
-weight: 80
+weight: 90
 url: /net/aspose.threed.animation/bindpoint/getchannel/
 ---
 ## BindPoint.GetChannel method

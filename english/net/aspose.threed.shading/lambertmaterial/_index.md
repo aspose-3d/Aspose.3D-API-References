@@ -3,7 +3,7 @@ title: Class LambertMaterial
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Shading.LambertMaterial class. Material for lambert shading model
 type: docs
-weight: 2530
+weight: 310
 url: /net/aspose.threed.shading/lambertmaterial/
 ---
 ## LambertMaterial class

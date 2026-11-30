@@ -3,7 +3,7 @@ title: Vector4.Equals
 second_title: Aspose.3D for .NET API Reference
 description: Vector4 method. Check if two vectors are equal
 type: docs
-weight: 70
+weight: 80
 url: /net/aspose.threed.utilities/vector4/equals/
 ---
 ## Vector4.Equals method

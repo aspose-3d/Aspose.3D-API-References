@@ -6,7 +6,7 @@ type: docs
 weight: 320
 url: /net/aspose.threed.utilities/matrix4/op_multiply/
 ---
-## operator * {#op_multiply}
+## operator * {#op_multiply_2}
 
 Multiply the two matrices
 
@@ -31,7 +31,7 @@ Result matrix
 
 ---
 
-## operator * {#op_multiply_2}
+## operator * {#op_multiply_4}
 
 Multiply the matrix and vector3
 
@@ -57,7 +57,59 @@ Result matrix
 
 ---
 
-## operator * {#op_multiply_3}
+## operator * {#op_multiply}
+
+Multiply the matrix and vector3
+
+```csharp
+public static FVector3 operator *(Matrix4 lhs, FVector3 v)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| lhs | Matrix4 | Lhs. |
+| v | FVector3 | V. |
+
+### Return Value
+
+Result matrix
+
+### See Also
+
+* struct [FVector3](../../fvector3/)
+* struct [Matrix4](../)
+* namespace [Aspose.ThreeD.Utilities](../../matrix4/)
+* assembly [Aspose.3D](../../../)
+
+---
+
+## operator * {#op_multiply_1}
+
+Multiply the matrix and vector4
+
+```csharp
+public static FVector4 operator *(Matrix4 lhs, FVector4 v)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| lhs | Matrix4 | Lhs. |
+| v | FVector4 | V. |
+
+### Return Value
+
+Result matrix
+
+### See Also
+
+* struct [FVector4](../../fvector4/)
+* struct [Matrix4](../)
+* namespace [Aspose.ThreeD.Utilities](../../matrix4/)
+* assembly [Aspose.3D](../../../)
+
+---
+
+## operator * {#op_multiply_5}
 
 Multiply the matrix and vector4
 
@@ -83,7 +135,7 @@ Result matrix
 
 ---
 
-## operator * {#op_multiply_1}
+## operator * {#op_multiply_3}
 
 Multiply the matrix and double value
 

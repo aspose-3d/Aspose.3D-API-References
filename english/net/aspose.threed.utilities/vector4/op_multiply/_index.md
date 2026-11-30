@@ -3,7 +3,7 @@ title: Vector4.op_Multiply
 second_title: Aspose.3D for .NET API Reference
 description: Vector4 method. Operator overloading for 
 type: docs
-weight: 130
+weight: 140
 url: /net/aspose.threed.utilities/vector4/op_multiply/
 ---
 ## operator * {#op_multiply}

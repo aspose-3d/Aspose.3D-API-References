@@ -3,7 +3,7 @@ title: FVector3.X
 second_title: Aspose.3D for .NET API Reference
 description: FVector3 field. The x component
 type: docs
-weight: 40
+weight: 90
 url: /net/aspose.threed.utilities/fvector3/x/
 ---
 ## FVector3.X field

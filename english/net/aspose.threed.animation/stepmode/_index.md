@@ -3,7 +3,7 @@ title: Enum StepMode
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Animation.StepMode enum. Interpolation step mode
 type: docs
-weight: 110
+weight: 2900
 url: /net/aspose.threed.animation/stepmode/
 ---
 ## StepMode enumeration

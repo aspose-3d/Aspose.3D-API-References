@@ -3,7 +3,7 @@ title: Class Mesh
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Entities.Mesh class. A mesh is made of many nsided polygons
 type: docs
-weight: 510
+weight: 2250
 url: /net/aspose.threed.entities/mesh/
 ---
 ## Mesh class

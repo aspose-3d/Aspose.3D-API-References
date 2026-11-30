@@ -3,7 +3,7 @@ title: Class ColladaSaveOptions
 second_title: Aspose.3D for .NET API Reference
 description: Aspose.ThreeD.Formats.ColladaSaveOptions class. Save options for collada
 type: docs
-weight: 1100
+weight: 1400
 url: /net/aspose.threed.formats/colladasaveoptions/
 ---
 ## ColladaSaveOptions class
