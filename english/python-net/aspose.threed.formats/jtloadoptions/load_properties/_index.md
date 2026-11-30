@@ -11,7 +11,7 @@ is_root: false
 ## load_properties property
 
 
-Load properties from JT's property table as Aspose.3D properties. 
+Load properties from JT's property table as Aspose.3D properties.
 Default value is false.
 ### Definition:
 ```python

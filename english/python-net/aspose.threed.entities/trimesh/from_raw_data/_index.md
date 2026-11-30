@@ -29,7 +29,7 @@ def from_raw_data(vd, vertices, indices, generate_vertex_mapping):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| vd | aspose.threed.utilities.VertexDeclaration | Vertex declaration, must contains at least one field. |
+| vd | aspose.threed.utilities.VertexDeclaration |  |
 | vertices | bytes | The input vertex data, the minimum length of the vertices must be greater or equal to vertex declaration's size |
 | indices | list | The triangle indices |
 | generate_vertex_mapping | bool | Generate [`Vertex`](/3d/python-net/aspose.threed.utilities/vertex) for each vertex, which is not necessary for just serialization/deserialization. |

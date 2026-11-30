@@ -11,7 +11,7 @@ is_root: false
 ## up property
 
 
-Gets or sets the up direction of the camera
+Gets or sets the up direction of the camera, in world space
 ### Definition:
 ```python
 @property

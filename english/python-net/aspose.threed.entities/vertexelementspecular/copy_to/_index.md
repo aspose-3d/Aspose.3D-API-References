@@ -8,7 +8,7 @@ url: /python-net/aspose.threed.entities/vertexelementspecular/copy_to/
 is_root: false
 ---
 
-## copy_to(self, target) {#aspose.threed.entities.VertexElementVector4}
+## copy_to(self, target) {#aspose.threed.entities.VertexElementFVector}
 
 Copies data to specified element
 
@@ -23,7 +23,7 @@ def copy_to(self, target):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| target | aspose.threed.entities.VertexElementVector4 | Target. |
+| target | aspose.threed.entities.VertexElementFVector | Target. |
 
 
 

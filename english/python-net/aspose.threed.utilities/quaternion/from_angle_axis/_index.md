@@ -10,7 +10,7 @@ is_root: false
 
 ## from_angle_axis(, a, axis) {#float-aspose.threed.utilities.Vector3}
 
-Creates a quaternion around given axis and rotate in clockwise
+Creates a quaternion that rotates around the given axis
 
 
 ### Returns 
@@ -29,8 +29,8 @@ def from_angle_axis(a, axis):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| a | float | Clockwise rotation in radian |
-| axis | aspose.threed.utilities.Vector3 | Axis |
+| a | float | Rotation angle in radian, counter-clockwise around the axis following the right-hand rule |
+| axis | aspose.threed.utilities.Vector3 | The rotation axis |
 
 
 

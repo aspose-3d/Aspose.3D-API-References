@@ -26,6 +26,42 @@ def set_data(self, data):
 | data | list |  |
 
 
+## set_data(self, data) {#list}
+
+Load data
+
+
+
+```python
+
+def set_data(self, data):
+    ...
+```
+
+
+| Parameter | Type | Description |
+| :- | :- | :- |
+| data | list |  |
+
+
+## set_data(self, data) {#list}
+
+Load data
+
+
+
+```python
+
+def set_data(self, data):
+    ...
+```
+
+
+| Parameter | Type | Description |
+| :- | :- | :- |
+| data | list |  |
+
+
 
 ### See Also
 * module [`aspose.threed.entities`](../../)

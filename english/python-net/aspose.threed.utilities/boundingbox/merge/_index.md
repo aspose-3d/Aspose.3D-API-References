@@ -72,6 +72,38 @@ print("Bounding box = "  + str(boundingBox))
 ```
 
 
+## merge(self, pt) {#aspose.threed.utilities.FVector3}
+
+Merge current bounding box with given point
+
+
+
+```python
+
+def merge(self, pt):
+    ...
+```
+
+
+| Parameter | Type | Description |
+| :- | :- | :- |
+| pt | aspose.threed.utilities.FVector3 | The point to be merged into the bounding box |
+
+### Example 
+
+
+The following code shows how to merge a point to bounding box.
+
+```python
+from aspose.threed.utilities import BoundingBox, Vector3
+
+boundingBox = BoundingBox.null
+boundingBox.merge(Vector3(1, 10, -1))
+print("Bounding box = "  + str(boundingBox))
+
+```
+
+
 ## merge(self, bb) {#aspose.threed.utilities.BoundingBox}
 
 Merges the new box into the current bounding box.

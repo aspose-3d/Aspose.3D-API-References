@@ -10,13 +10,13 @@ is_root: false
 
 ## concat(self, rhs) {#aspose.threed.utilities.Quaternion}
 
-Concatenate two quaternions
+Compose this rotation with another rotation, the rotation of `rhs` is applied first, then this rotation
 
 
 ### Returns 
 
 
-
+The composed rotation, identical to applying the operator * between two quaternions
 
 
 ```python
@@ -28,7 +28,7 @@ def concat(self, rhs):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rhs | aspose.threed.utilities.Quaternion |  |
+| rhs | aspose.threed.utilities.Quaternion | The rotation that will be applied first |
 
 
 

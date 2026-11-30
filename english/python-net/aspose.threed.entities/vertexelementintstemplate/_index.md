@@ -3,7 +3,7 @@ title: VertexElementIntsTemplate class
 second_title: Aspose.3D for Python via .NET API References
 description: 
 type: docs
-weight: 480
+weight: 490
 url: /python-net/aspose.threed.entities/vertexelementintstemplate/
 is_root: false
 ---

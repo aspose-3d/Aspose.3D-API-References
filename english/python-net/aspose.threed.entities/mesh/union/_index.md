@@ -10,8 +10,13 @@ is_root: false
 
 ## union(, a, b) {#aspose.threed.entities.Mesh-aspose.threed.entities.Mesh}
 
+Calculate the union of two meshes
 
 
+### Returns 
+
+
+Result mesh
 
 
 ```python
@@ -24,8 +29,8 @@ def union(a, b):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| a | aspose.threed.entities.Mesh |  |
-| b | aspose.threed.entities.Mesh |  |
+| a | aspose.threed.entities.Mesh | First mesh |
+| b | aspose.threed.entities.Mesh | Second mesh |
 
 
 

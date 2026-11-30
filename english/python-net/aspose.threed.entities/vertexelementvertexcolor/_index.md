@@ -3,7 +3,7 @@ title: VertexElementVertexColor class
 second_title: Aspose.3D for Python via .NET API References
 description: 
 type: docs
-weight: 580
+weight: 590
 url: /python-net/aspose.threed.entities/vertexelementvertexcolor/
 is_root: false
 ---
@@ -15,7 +15,7 @@ Defines the vertex color for specified components
 
 
 **Inheritance:** [`VertexElementVertexColor`](/3d/python-net/aspose.threed.entities/vertexelementvertexcolor) → 
-[`VertexElementVector4`](/3d/python-net/aspose.threed.entities/vertexelementvector4) → 
+[`VertexElementFVector`](/3d/python-net/aspose.threed.entities/vertexelementfvector) → 
 [`VertexElement`](/3d/python-net/aspose.threed.entities/vertexelement)
 
 
@@ -42,15 +42,17 @@ The VertexElementVertexColor type exposes the following members:
 ### Methods
 | Method | Description |
 | :- | :- |
+| [`set_data(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementvertexcolor/set_data/#list) | Load data |
+| [`set_data(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementvertexcolor/set_data/#list) | Load data |
+| [`set_data(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementvertexcolor/set_data/#list) | Load data |
 | [`set_indices(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementvertexcolor/set_indices/#list) | Load indices |
 | [`clear(self)`](/3d/python-net/aspose.threed.entities/vertexelementvertexcolor/clear/#) | Removes all elements from the direct and the index arrays. |
-| [`copy_to(self, target)`](/3d/python-net/aspose.threed.entities/vertexelementvertexcolor/copy_to/#aspose.threed.entities.vertexelementvector4) | Copies data to specified element |
-| [`set_data(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementvertexcolor/set_data/#list) | Load data |
+| [`copy_to(self, target)`](/3d/python-net/aspose.threed.entities/vertexelementvertexcolor/copy_to/#aspose.threed.entities.vertexelementfvector) | Copies data to specified element |
 
 
 
 ### See Also
 * module [`aspose.threed.entities`](..)
 * class [`VertexElement`](/3d/python-net/aspose.threed.entities/vertexelement)
-* class [`VertexElementVector4`](/3d/python-net/aspose.threed.entities/vertexelementvector4)
+* class [`VertexElementFVector`](/3d/python-net/aspose.threed.entities/vertexelementfvector)
 * class [`VertexElementVertexColor`](/3d/python-net/aspose.threed.entities/vertexelementvertexcolor)

@@ -15,7 +15,7 @@ Defines the binormal vectors for specified components.
 
 
 **Inheritance:** [`VertexElementBinormal`](/3d/python-net/aspose.threed.entities/vertexelementbinormal) → 
-[`VertexElementVector4`](/3d/python-net/aspose.threed.entities/vertexelementvector4) → 
+[`VertexElementFVector`](/3d/python-net/aspose.threed.entities/vertexelementfvector) → 
 [`VertexElement`](/3d/python-net/aspose.threed.entities/vertexelement)
 
 
@@ -42,10 +42,12 @@ The VertexElementBinormal type exposes the following members:
 ### Methods
 | Method | Description |
 | :- | :- |
+| [`set_data(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementbinormal/set_data/#list) | Load data |
+| [`set_data(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementbinormal/set_data/#list) | Load data |
+| [`set_data(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementbinormal/set_data/#list) | Load data |
 | [`set_indices(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementbinormal/set_indices/#list) | Load indices |
 | [`clear(self)`](/3d/python-net/aspose.threed.entities/vertexelementbinormal/clear/#) | Removes all elements from the direct and the index arrays. |
-| [`copy_to(self, target)`](/3d/python-net/aspose.threed.entities/vertexelementbinormal/copy_to/#aspose.threed.entities.vertexelementvector4) | Copies data to specified element |
-| [`set_data(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementbinormal/set_data/#list) | Load data |
+| [`copy_to(self, target)`](/3d/python-net/aspose.threed.entities/vertexelementbinormal/copy_to/#aspose.threed.entities.vertexelementfvector) | Copies data to specified element |
 
 
 
@@ -53,4 +55,4 @@ The VertexElementBinormal type exposes the following members:
 * module [`aspose.threed.entities`](..)
 * class [`VertexElement`](/3d/python-net/aspose.threed.entities/vertexelement)
 * class [`VertexElementBinormal`](/3d/python-net/aspose.threed.entities/vertexelementbinormal)
-* class [`VertexElementVector4`](/3d/python-net/aspose.threed.entities/vertexelementvector4)
+* class [`VertexElementFVector`](/3d/python-net/aspose.threed.entities/vertexelementfvector)

@@ -10,7 +10,7 @@ is_root: false
 
 ## set_data(self, data) {#list}
 
-Load data
+
 
 
 

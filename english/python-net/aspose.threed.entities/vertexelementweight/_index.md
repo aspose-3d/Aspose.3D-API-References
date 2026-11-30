@@ -3,7 +3,7 @@ title: VertexElementWeight class
 second_title: Aspose.3D for Python via .NET API References
 description: 
 type: docs
-weight: 610
+weight: 620
 url: /python-net/aspose.threed.entities/vertexelementweight/
 is_root: false
 ---

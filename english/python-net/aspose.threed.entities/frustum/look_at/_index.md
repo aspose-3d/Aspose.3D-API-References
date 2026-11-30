@@ -11,7 +11,11 @@ is_root: false
 ## look_at property
 
 
-Gets or sets the the interested position that the camera is looking at.
+Gets or sets the the interested position that the camera is looking at, in world space.
+In [`RotationMode.FIXED_TARGET`](/3d/python-net/aspose.threed.entities/rotationmode#FIXED_TARGET) mode this returns the actual look-at target, and setting it
+recalculates the [`Frustum.direction`](/3d/python-net/aspose.threed.entities/frustum#direction) to look at this point.
+In [`RotationMode.FIXED_DIRECTION`](/3d/python-net/aspose.threed.entities/rotationmode#FIXED_DIRECTION) mode the getter returns a point one unit ahead of
+the camera along the current [`Frustum.direction`](/3d/python-net/aspose.threed.entities/frustum#direction), and setting it recalculates the [`Frustum.direction`](/3d/python-net/aspose.threed.entities/frustum#direction).
 ### Definition:
 ```python
 @property

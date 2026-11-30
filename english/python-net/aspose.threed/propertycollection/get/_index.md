@@ -10,8 +10,13 @@ is_root: false
 
 ## get(self, property) {#System.String}
 
+Gets the value of the property by property name.
 
 
+### Returns 
+
+
+The property's value
 
 
 ```python
@@ -23,7 +28,7 @@ def get(self, property):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| property | System.String |  |
+| property | System.String | The name of the property |
 
 
 

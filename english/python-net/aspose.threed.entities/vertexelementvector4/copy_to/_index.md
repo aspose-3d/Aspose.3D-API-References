@@ -10,7 +10,7 @@ is_root: false
 
 ## copy_to(self, target) {#aspose.threed.entities.VertexElementVector4}
 
-Copies data to specified element
+Copies the entire array list to a compatible one-dimensional array list, starting at the beginning of the target array list.
 
 
 
@@ -23,7 +23,7 @@ def copy_to(self, target):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| target | aspose.threed.entities.VertexElementVector4 | Target. |
+| target | aspose.threed.entities.VertexElementVector4 |  |
 
 
 

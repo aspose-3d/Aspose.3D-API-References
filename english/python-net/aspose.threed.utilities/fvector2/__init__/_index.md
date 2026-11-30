@@ -23,6 +23,24 @@ def __init__(self):
 
 
 
+## \_\_init\_\_(self, vec) {#aspose.threed.utilities.FVector3}
+
+Initializes a new instance of the [`FVector2`](/3d/python-net/aspose.threed.utilities/fvector2).
+
+
+
+```python
+
+def __init__(self, vec):
+    ...
+```
+
+
+| Parameter | Type | Description |
+| :- | :- | :- |
+| vec | aspose.threed.utilities.FVector3 | Vector2 in double type |
+
+
 ## \_\_init\_\_(self, vec) {#aspose.threed.utilities.Vector2}
 
 Initializes a new instance of the [`FVector2`](/3d/python-net/aspose.threed.utilities/fvector2).

@@ -59,6 +59,25 @@ def __init__(self, vec):
 | vec | aspose.threed.utilities.Vector3 |  |
 
 
+## \_\_init\_\_(self, xyz, w) {#aspose.threed.utilities.FVector3-float}
+
+Initializes a new instance of the [`FVector4`](/3d/python-net/aspose.threed.utilities/fvector4).
+
+
+
+```python
+
+def __init__(self, xyz, w):
+    ...
+```
+
+
+| Parameter | Type | Description |
+| :- | :- | :- |
+| xyz | aspose.threed.utilities.FVector3 | XYZ component |
+| w | float | W component |
+
+
 ## \_\_init\_\_(self, vec, w) {#aspose.threed.utilities.Vector3-float}
 
 Initializes a new instance of the [`FVector4`](/3d/python-net/aspose.threed.utilities/fvector4).

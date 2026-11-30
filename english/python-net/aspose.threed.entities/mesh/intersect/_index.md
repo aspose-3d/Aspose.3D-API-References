@@ -10,8 +10,13 @@ is_root: false
 
 ## intersect(, a, b) {#aspose.threed.entities.Mesh-aspose.threed.entities.Mesh}
 
+Calculate the intersection of two meshes
 
 
+### Returns 
+
+
+Result mesh
 
 
 ```python
@@ -24,8 +29,22 @@ def intersect(a, b):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| a | aspose.threed.entities.Mesh |  |
-| b | aspose.threed.entities.Mesh |  |
+| a | aspose.threed.entities.Mesh | First mesh |
+| b | aspose.threed.entities.Mesh | Second mesh |
+
+### Example 
+
+
+The following code shows how to calculate the difference of two meshes:
+
+```python
+from aspose.threed.entities import Box
+
+box1 = Box(10, 10, 1).to_mesh()
+box2 = Box(1, 1, 10).to_mesh()
+merged = box1 & box2
+
+```
 
 
 

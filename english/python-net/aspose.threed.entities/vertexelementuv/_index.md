@@ -3,7 +3,7 @@ title: VertexElementUV class
 second_title: Aspose.3D for Python via .NET API References
 description: 
 type: docs
-weight: 550
+weight: 560
 url: /python-net/aspose.threed.entities/vertexelementuv/
 is_root: false
 ---
@@ -16,7 +16,7 @@ A geometry can have multiple [`VertexElementUV`](/3d/python-net/aspose.threed.en
 
 
 **Inheritance:** [`VertexElementUV`](/3d/python-net/aspose.threed.entities/vertexelementuv) → 
-[`VertexElementVector4`](/3d/python-net/aspose.threed.entities/vertexelementvector4) → 
+[`VertexElementFVector`](/3d/python-net/aspose.threed.entities/vertexelementfvector) → 
 [`VertexElement`](/3d/python-net/aspose.threed.entities/vertexelement)
 
 
@@ -44,12 +44,14 @@ The VertexElementUV type exposes the following members:
 ### Methods
 | Method | Description |
 | :- | :- |
+| [`set_data(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementuv/set_data/#list) | Load data |
+| [`set_data(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementuv/set_data/#list) | Load data |
+| [`set_data(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementuv/set_data/#list) | Load data |
 | [`add_data(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementuv/add_data/#list) |  |
 | [`add_data(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementuv/add_data/#list) |  |
 | [`set_indices(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementuv/set_indices/#list) | Load indices |
 | [`clear(self)`](/3d/python-net/aspose.threed.entities/vertexelementuv/clear/#) | Removes all elements from the direct and the index arrays. |
-| [`copy_to(self, target)`](/3d/python-net/aspose.threed.entities/vertexelementuv/copy_to/#aspose.threed.entities.vertexelementvector4) | Copies data to specified element |
-| [`set_data(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementuv/set_data/#list) | Load data |
+| [`copy_to(self, target)`](/3d/python-net/aspose.threed.entities/vertexelementuv/copy_to/#aspose.threed.entities.vertexelementfvector) | Copies data to specified element |
 
 
 
@@ -57,5 +59,5 @@ The VertexElementUV type exposes the following members:
 * module [`aspose.threed.entities`](..)
 * class [`TextureMapping`](/3d/python-net/aspose.threed.entities/texturemapping)
 * class [`VertexElement`](/3d/python-net/aspose.threed.entities/vertexelement)
+* class [`VertexElementFVector`](/3d/python-net/aspose.threed.entities/vertexelementfvector)
 * class [`VertexElementUV`](/3d/python-net/aspose.threed.entities/vertexelementuv)
-* class [`VertexElementVector4`](/3d/python-net/aspose.threed.entities/vertexelementvector4)

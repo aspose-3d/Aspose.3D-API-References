@@ -3,7 +3,7 @@ title: Vector3 indexer
 second_title: Aspose.3D for Python via .NET API References
 description: 
 type: docs
-weight: 100
+weight: 110
 url: /python-net/aspose.threed.utilities/vector3/__getitem__/
 is_root: false
 ---

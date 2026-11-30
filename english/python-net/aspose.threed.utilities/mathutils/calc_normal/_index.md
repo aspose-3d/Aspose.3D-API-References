@@ -10,6 +10,11 @@ is_root: false
 
 ## calc_normal(, points) {#list}
 
+Calculate the normal of polygon defined by given points
+
+
+### Returns 
+
 
 
 

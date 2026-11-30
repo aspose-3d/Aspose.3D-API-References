@@ -20,6 +20,7 @@ The FVector4 type exposes the following members:
 | Constructor | Description |
 | :- | :- |
 | [`__init__(self, x, y, z, w)`](/3d/python-net/aspose.threed.utilities/fvector4/__init__/#float-float-float-float) | Initializes a new instance of the [`FVector4`](/3d/python-net/aspose.threed.utilities/fvector4). |
+| [`__init__(self, xyz, w)`](/3d/python-net/aspose.threed.utilities/fvector4/__init__/#aspose.threed.utilities.fvector3-float) | Initializes a new instance of the [`FVector4`](/3d/python-net/aspose.threed.utilities/fvector4). |
 | [`__init__(self, x, y, z)`](/3d/python-net/aspose.threed.utilities/fvector4/__init__/#float-float-float) | Initializes a new instance of the [`FVector4`](/3d/python-net/aspose.threed.utilities/fvector4). |
 | [`__init__(self, vec)`](/3d/python-net/aspose.threed.utilities/fvector4/__init__/#aspose.threed.utilities.vector4) | Initializes a new instance of the [`FVector4`](/3d/python-net/aspose.threed.utilities/fvector4). |
 | [`__init__(self, vec)`](/3d/python-net/aspose.threed.utilities/fvector4/__init__/#aspose.threed.utilities.vector3) | Initializes a new instance of the [`FVector4`](/3d/python-net/aspose.threed.utilities/fvector4). |
@@ -34,6 +35,12 @@ The FVector4 type exposes the following members:
 | [y](/3d/python-net/aspose.threed.utilities/fvector4/y) | The y component. |
 | [z](/3d/python-net/aspose.threed.utilities/fvector4/z) | The z component. |
 | [w](/3d/python-net/aspose.threed.utilities/fvector4/w) | The w component. |
+
+
+### Methods
+| Method | Description |
+| :- | :- |
+| [`compare_to(self, other)`](/3d/python-net/aspose.threed.utilities/fvector4/compare_to/#aspose.threed.utilities.fvector4) | Compare current vector to another instance. |
 
 
 

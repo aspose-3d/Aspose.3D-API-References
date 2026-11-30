@@ -3,7 +3,7 @@ title: VertexElementMaterial class
 second_title: Aspose.3D for Python via .NET API References
 description: 
 type: docs
-weight: 490
+weight: 500
 url: /python-net/aspose.threed.entities/vertexelementmaterial/
 is_root: false
 ---

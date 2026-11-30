@@ -10,7 +10,7 @@ is_root: false
 
 ## clear(self) {#}
 
-Removes all elements from the direct and the index arrays.
+Clears all the data from this vertex element.
 
 
 

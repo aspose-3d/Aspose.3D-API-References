@@ -52,6 +52,7 @@ The Vector3 type exposes the following members:
 | :- | :- |
 | [`angle_between(self, dir, up)`](/3d/python-net/aspose.threed.utilities/vector3/angle_between/#aspose.threed.utilities.vector3-aspose.threed.utilities.vector3) | Calculate the inner angle between two direction<br/>Two direction can be non-normalized vectors |
 | [`angle_between(self, dir)`](/3d/python-net/aspose.threed.utilities/vector3/angle_between/#aspose.threed.utilities.vector3) | Calculate the inner angle between two direction<br/>Two direction can be non-normalized vectors |
+| [`parse(, input)`](/3d/python-net/aspose.threed.utilities/vector3/parse/#system.string) | Parse vector from string representation |
 | [`dot(self, rhs)`](/3d/python-net/aspose.threed.utilities/vector3/dot/#aspose.threed.utilities.vector3) | Gets the dot product of two vectors |
 | [`normalize(self)`](/3d/python-net/aspose.threed.utilities/vector3/normalize/#) | Normalizes this instance. |
 | [`sin(self)`](/3d/python-net/aspose.threed.utilities/vector3/sin/#) | Calculates sine on each component |

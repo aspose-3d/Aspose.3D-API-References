@@ -59,6 +59,7 @@ All geometry and entities are defined in this namespace
 | [`VertexElementBinormal`](/3d/python-net/aspose.threed.entities/vertexelementbinormal) | Defines the binormal vectors for specified components. |
 | [`VertexElementDoublesTemplate`](/3d/python-net/aspose.threed.entities/vertexelementdoublestemplate) | A helper class for defining concrete [`VertexElement`](/3d/python-net/aspose.threed.entities/vertexelement) implementations. |
 | [`VertexElementEdgeCrease`](/3d/python-net/aspose.threed.entities/vertexelementedgecrease) | Defines the edge crease for specified components |
+| [`VertexElementFVector`](/3d/python-net/aspose.threed.entities/vertexelementfvector) | A helper class for defining concrete [`VertexElement`](/3d/python-net/aspose.threed.entities/vertexelement) implementations. |
 | [`VertexElementHole`](/3d/python-net/aspose.threed.entities/vertexelementhole) | Defines if specified polygon is hole |
 | [`VertexElementIntsTemplate`](/3d/python-net/aspose.threed.entities/vertexelementintstemplate) | A helper class for defining concrete [`VertexElement`](/3d/python-net/aspose.threed.entities/vertexelement) implementations. |
 | [`VertexElementMaterial`](/3d/python-net/aspose.threed.entities/vertexelementmaterial) | Defines material index for specified components.<br/><br/>A node can have multiple materials, the [`VertexElementMaterial`](/3d/python-net/aspose.threed.entities/vertexelementmaterial) is used to render different part of the geometry in different materials. |
@@ -69,7 +70,7 @@ All geometry and entities are defined in this namespace
 | [`VertexElementTangent`](/3d/python-net/aspose.threed.entities/vertexelementtangent) | Defines tangent vectors for specified components. |
 | [`VertexElementUV`](/3d/python-net/aspose.threed.entities/vertexelementuv) | Defines the UV coordinates for specified components.<br/>A geometry can have multiple [`VertexElementUV`](/3d/python-net/aspose.threed.entities/vertexelementuv) elements, and each one have different [`TextureMapping`](/3d/python-net/aspose.threed.entities/texturemapping)s. |
 | [`VertexElementUserData`](/3d/python-net/aspose.threed.entities/vertexelementuserdata) | Defines custom user data for specified components.<br/>Usually it's application-specific data for special purpose. |
-| [`VertexElementVector4`](/3d/python-net/aspose.threed.entities/vertexelementvector4) | A helper class for defining concrete [`VertexElement`](/3d/python-net/aspose.threed.entities/vertexelement) implementations. |
+| [`VertexElementVector4`](/3d/python-net/aspose.threed.entities/vertexelementvector4) |  |
 | [`VertexElementVertexColor`](/3d/python-net/aspose.threed.entities/vertexelementvertexcolor) | Defines the vertex color for specified components |
 | [`VertexElementVertexCrease`](/3d/python-net/aspose.threed.entities/vertexelementvertexcrease) | Defines the vertex crease for specified components |
 | [`VertexElementVisibility`](/3d/python-net/aspose.threed.entities/vertexelementvisibility) | Defines if specified components is visible |

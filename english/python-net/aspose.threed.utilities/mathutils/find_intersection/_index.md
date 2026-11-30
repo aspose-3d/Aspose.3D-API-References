@@ -10,8 +10,13 @@ is_root: false
 
 ## find_intersection(, p0, d0, p1, d1, results) {#aspose.threed.utilities.Vector2-aspose.threed.utilities.Vector2-aspose.threed.utilities.Vector2-aspose.threed.utilities.Vector2-list}
 
+Find intersection point of two line
 
 
+### Returns 
+
+
+0 no intersection, 1 have intersection, 2 overlapped lines
 
 
 ```python
@@ -24,11 +29,11 @@ def find_intersection(p0, d0, p1, d1, results):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| p0 | aspose.threed.utilities.Vector2 |  |
-| d0 | aspose.threed.utilities.Vector2 |  |
-| p1 | aspose.threed.utilities.Vector2 |  |
-| d1 | aspose.threed.utilities.Vector2 |  |
-| results | list |  |
+| p0 | aspose.threed.utilities.Vector2 | Origin point of first line |
+| d0 | aspose.threed.utilities.Vector2 | Direction of first line |
+| p1 | aspose.threed.utilities.Vector2 | Origin point of second line |
+| d1 | aspose.threed.utilities.Vector2 | Direction of second line |
+| results | list | Array with length 2 to store the intersection points |
 
 
 

@@ -81,9 +81,9 @@ The Mesh type exposes the following members:
 | [`to_mesh(self)`](/3d/python-net/aspose.threed.entities/mesh/to_mesh/#) | Gets the Mesh instance from current entity. |
 | [`do_boolean(, op, a, transform_a, b, transform_b)`](/3d/python-net/aspose.threed.entities/mesh/do_boolean/#aspose.threed.entities.booleanoperation-aspose.threed.entities.mesh-system.nullable`1[[aspose.threed.utilities.matrix4]]-aspose.threed.entities.mesh-system.nullable`1[[aspose.threed.utilities.matrix4]]) |  |
 | [`is_manifold(self)`](/3d/python-net/aspose.threed.entities/mesh/is_manifold/#) | Check if current mesh is a manifold mesh.<br/>This function will not cache the manifold calculation result. |
-| [`union(, a, b)`](/3d/python-net/aspose.threed.entities/mesh/union/#aspose.threed.entities.mesh-aspose.threed.entities.mesh) |  |
-| [`difference(, a, b)`](/3d/python-net/aspose.threed.entities/mesh/difference/#aspose.threed.entities.mesh-aspose.threed.entities.mesh) |  |
-| [`intersect(, a, b)`](/3d/python-net/aspose.threed.entities/mesh/intersect/#aspose.threed.entities.mesh-aspose.threed.entities.mesh) |  |
+| [`union(, a, b)`](/3d/python-net/aspose.threed.entities/mesh/union/#aspose.threed.entities.mesh-aspose.threed.entities.mesh) | Calculate the union of two meshes |
+| [`difference(, a, b)`](/3d/python-net/aspose.threed.entities/mesh/difference/#aspose.threed.entities.mesh-aspose.threed.entities.mesh) | Calculate the difference of two meshes |
+| [`intersect(, a, b)`](/3d/python-net/aspose.threed.entities/mesh/intersect/#aspose.threed.entities.mesh-aspose.threed.entities.mesh) | Calculate the intersection of two meshes |
 | [`triangulate(self)`](/3d/python-net/aspose.threed.entities/mesh/triangulate/#) | Return triangulated mesh |
 
 

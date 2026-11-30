@@ -20,6 +20,7 @@ The BoundingBox type exposes the following members:
 | Constructor | Description |
 | :- | :- |
 | [`__init__(self, minimum, maximum)`](/3d/python-net/aspose.threed.utilities/boundingbox/__init__/#aspose.threed.utilities.vector3-aspose.threed.utilities.vector3) | Initialize a finite bounding box with given minimum and maximum corner |
+| [`__init__(self, minimum, maximum)`](/3d/python-net/aspose.threed.utilities/boundingbox/__init__/#aspose.threed.utilities.fvector3-aspose.threed.utilities.fvector3) | Initialize a finite bounding box with given minimum and maximum corner |
 | [`__init__(self, min_x, min_y, min_z, max_x, max_y, max_z)`](/3d/python-net/aspose.threed.utilities/boundingbox/__init__/#float-float-float-float-float-float) | Initialize a finite bounding box with given minimum and maximum corner |
 | [`__init__(self)`](/3d/python-net/aspose.threed.utilities/boundingbox/__init__/#) | Constructs a new instance of BoundingBox |
 
@@ -41,6 +42,7 @@ The BoundingBox type exposes the following members:
 | :- | :- |
 | [`merge(self, pt)`](/3d/python-net/aspose.threed.utilities/boundingbox/merge/#aspose.threed.utilities.vector4) | Merge current bounding box with given point |
 | [`merge(self, pt)`](/3d/python-net/aspose.threed.utilities/boundingbox/merge/#aspose.threed.utilities.vector3) | Merge current bounding box with given point |
+| [`merge(self, pt)`](/3d/python-net/aspose.threed.utilities/boundingbox/merge/#aspose.threed.utilities.fvector3) | Merge current bounding box with given point |
 | [`merge(self, x, y, z)`](/3d/python-net/aspose.threed.utilities/boundingbox/merge/#float-float-float) | Merge current bounding box with given point |
 | [`merge(self, bb)`](/3d/python-net/aspose.threed.utilities/boundingbox/merge/#aspose.threed.utilities.boundingbox) | Merges the new box into the current bounding box. |
 | [`contains(self, p)`](/3d/python-net/aspose.threed.utilities/boundingbox/contains/#aspose.threed.utilities.vector3) | Check if the point p is inside the bounding box |

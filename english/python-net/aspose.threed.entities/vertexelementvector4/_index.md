@@ -3,14 +3,12 @@ title: VertexElementVector4 class
 second_title: Aspose.3D for Python via .NET API References
 description: 
 type: docs
-weight: 570
+weight: 580
 url: /python-net/aspose.threed.entities/vertexelementvector4/
 is_root: false
 ---
 
 ## VertexElementVector4 class
-
-A helper class for defining concrete [`VertexElement`](/3d/python-net/aspose.threed.entities/vertexelement) implementations.
 
 
 
@@ -29,16 +27,16 @@ The VertexElementVector4 type exposes the following members:
 | [mapping_mode](/3d/python-net/aspose.threed.entities/vertexelementvector4/mapping_mode) | Gets or sets how the element is mapped. |
 | [reference_mode](/3d/python-net/aspose.threed.entities/vertexelementvector4/reference_mode) | Gets or sets how the element is referenced. |
 | [indices](/3d/python-net/aspose.threed.entities/vertexelementvector4/indices) | Gets the indices data |
-| [data](/3d/python-net/aspose.threed.entities/vertexelementvector4/data) | Gets the vertex data |
+| [data](/3d/python-net/aspose.threed.entities/vertexelementvector4/data) |  |
 
 
 ### Methods
 | Method | Description |
 | :- | :- |
 | [`set_indices(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementvector4/set_indices/#list) | Load indices |
-| [`clear(self)`](/3d/python-net/aspose.threed.entities/vertexelementvector4/clear/#) | Removes all elements from the direct and the index arrays. |
-| [`copy_to(self, target)`](/3d/python-net/aspose.threed.entities/vertexelementvector4/copy_to/#aspose.threed.entities.vertexelementvector4) | Copies data to specified element |
-| [`set_data(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementvector4/set_data/#list) | Load data |
+| [`clear(self)`](/3d/python-net/aspose.threed.entities/vertexelementvector4/clear/#) | Clears all the data from this vertex element. |
+| [`copy_to(self, target)`](/3d/python-net/aspose.threed.entities/vertexelementvector4/copy_to/#aspose.threed.entities.vertexelementvector4) | Copies the entire array list to a compatible one-dimensional array list, starting at the beginning of the target array list. |
+| [`set_data(self, data)`](/3d/python-net/aspose.threed.entities/vertexelementvector4/set_data/#list) |  |
 
 
 

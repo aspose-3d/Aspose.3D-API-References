@@ -30,7 +30,7 @@ def copy_from(input, vd):
 | Parameter | Type | Description |
 | :- | :- | :- |
 | input | aspose.threed.entities.TriMesh | The input TriMesh for copying |
-| vd | aspose.threed.utilities.VertexDeclaration | The new vertex declaration of the output TriMesh |
+| vd | aspose.threed.utilities.VertexDeclaration |  |
 
 
 

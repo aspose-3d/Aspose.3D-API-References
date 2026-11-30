@@ -47,8 +47,8 @@ The Quaternion type exposes the following members:
 | [`euler_angles(self)`](/3d/python-net/aspose.threed.utilities/quaternion/euler_angles/#) | Converts quaternion to rotation represented by Euler angles<br/>All components are in radian |
 | [`normalize(self)`](/3d/python-net/aspose.threed.utilities/quaternion/normalize/#) | Normalize the quaternion |
 | [`to_angle_axis(self, angle, axis)`](/3d/python-net/aspose.threed.utilities/quaternion/to_angle_axis/#any-any) |  |
-| [`concat(self, rhs)`](/3d/python-net/aspose.threed.utilities/quaternion/concat/#aspose.threed.utilities.quaternion) | Concatenate two quaternions |
-| [`from_angle_axis(, a, axis)`](/3d/python-net/aspose.threed.utilities/quaternion/from_angle_axis/#float-aspose.threed.utilities.vector3) | Creates a quaternion around given axis and rotate in clockwise |
+| [`concat(self, rhs)`](/3d/python-net/aspose.threed.utilities/quaternion/concat/#aspose.threed.utilities.quaternion) | Compose this rotation with another rotation, the rotation of `rhs` is applied first, then this rotation |
+| [`from_angle_axis(, a, axis)`](/3d/python-net/aspose.threed.utilities/quaternion/from_angle_axis/#float-aspose.threed.utilities.vector3) | Creates a quaternion that rotates around the given axis |
 | [`from_rotation(, orig, dest)`](/3d/python-net/aspose.threed.utilities/quaternion/from_rotation/#aspose.threed.utilities.vector3-aspose.threed.utilities.vector3) | Creates a quaternion that rotate from original to destination direction |
 | [`interpolate(, t, from_address, to)`](/3d/python-net/aspose.threed.utilities/quaternion/interpolate/#float-aspose.threed.utilities.quaternion-aspose.threed.utilities.quaternion) | Populates this quaternion with the interpolated value between the given quaternion arguments for a t between from and to. |
 | [`slerp(, t, v1, v2)`](/3d/python-net/aspose.threed.utilities/quaternion/slerp/#float-aspose.threed.utilities.quaternion-aspose.threed.utilities.quaternion) | Perform spherical linear interpolation between two values |

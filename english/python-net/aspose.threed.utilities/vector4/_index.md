@@ -30,6 +30,7 @@ The Vector4 type exposes the following members:
 ### Properties
 | Property | Description |
 | :- | :- |
+| [length](/3d/python-net/aspose.threed.utilities/vector4/length) | Gets the length of this vector. |
 | [x](/3d/python-net/aspose.threed.utilities/vector4/x) | The x component. |
 | [y](/3d/python-net/aspose.threed.utilities/vector4/y) | The y component. |
 | [z](/3d/python-net/aspose.threed.utilities/vector4/z) | The z component. |
