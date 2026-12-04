@@ -2,6 +2,9 @@
 title: Aspose.3D-productfamilie
 additionalTitle: Aspose API-referenties
 type: docs
+layout: family
+family: 3d
+family_translated: [net, java, nodejs-java]
 description: Met Aspose.3D API's kunnen programmeurs hun apps automatisch verbinden met 3D-formaten zonder dat er software voor 3D-modellering en -rendering op de server hoeft te worden geïnstalleerd. De Aspose.3D API's vergemakkelijken het lezen, converteren, bouwen, wijzigen en controleren van de inhoud van de 3D-documentformaten door ingenieurs.
 weight: 10
 url: /nl/

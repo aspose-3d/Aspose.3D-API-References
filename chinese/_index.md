@@ -2,6 +2,9 @@
 title: Aspose.3D 产品系列
 additionalTitle: Aspose API 参考
 type: docs
+layout: family
+family: 3d
+family_translated: [net, java, nodejs-java]
 description: Aspose.3D API 允许程序员自动将他们的应用程序与 3D 格式连接起来，而无需在服务器上安装 3D 建模和渲染软件。 Aspose.3D API 便于工程师阅读、转换、构建、更改和控制 3D 文档格式的内容。
 weight: 10
 url: /zh/

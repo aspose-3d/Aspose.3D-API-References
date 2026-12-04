@@ -2,6 +2,9 @@
 title: Aspose.3D उत्पाद परिवार
 additionalTitle: Aspose एपीआई संदर्भ
 type: docs
+layout: family
+family: 3d
+family_translated: [net, java, nodejs-java]
 description: Aspose.3D API प्रोग्रामर्स को सर्वर पर स्थापित किए जा रहे 3D मॉडलिंग और रेंडरिंग सॉफ़्टवेयर के बिना स्वचालित रूप से अपने ऐप्स को 3D स्वरूपों से कनेक्ट करने की अनुमति देता है। Aspose.3D API इंजीनियरों को 3D दस्तावेज़ स्वरूपों के पदार्थ को पढ़ने, परिवर्तित करने, बनाने, बदलने और नियंत्रित करने की सुविधा प्रदान करता है।
 weight: 10
 url: /hi/
