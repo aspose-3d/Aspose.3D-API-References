@@ -2,6 +2,9 @@
 title: Семейство продуктов Aspose.3D
 additionalTitle: Ссылки на API Aspose
 type: docs
+layout: family
+family: 3d
+family_translated: [net, python-net, java, nodejs-java]
 description: API-интерфейсы Aspose.3D позволяют программистам автоматически подключать свои приложения к 3D-форматам без установки программного обеспечения для 3D-моделирования и рендеринга на сервере. API-интерфейсы Aspose.3D облегчают инженерам чтение, преобразование, создание, изменение и управление сущностью форматов 3D-документов.
 weight: 10
 url: /ru/

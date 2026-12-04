@@ -2,6 +2,9 @@
 title: عائلة المنتج Aspose3D
 additionalTitle: مراجع Aspose API
 type: docs
+layout: family
+family: 3d
+family_translated: [net, python-net, java, nodejs-java]
 description: تسمح واجهات برمجة التطبيقات Aspose.3D للمبرمجين بتوصيل تطبيقاتهم بتنسيقات ثلاثية الأبعاد تلقائيًا دون تثبيت برامج النمذجة ثلاثية الأبعاد والعرض على الخادم. تعمل واجهات برمجة التطبيقات Aspose.3D على تسهيل قراءة وتحويل وبناء وتعديل مادة تنسيقات المستندات ثلاثية الأبعاد والتحكم فيها.
 weight: 10
 url: /ar/

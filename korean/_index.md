@@ -2,6 +2,9 @@
 title: Aspose.3D 제품군
 additionalTitle: Aspose API 참조
 type: docs
+layout: family
+family: 3d
+family_translated: [net, python-net, java, nodejs-java]
 description: Aspose.3D API를 사용하면 프로그래머가 3D 모델링 및 렌더링 소프트웨어를 서버에 설치하지 않고도 자동으로 앱을 3D 형식으로 연결할 수 있습니다. Aspose.3D API는 엔지니어가 3D 문서 형식의 내용을 읽고, 변환하고, 구축하고, 변경하고, 제어할 수 있도록 도와줍니다.
 weight: 10
 url: /ko/
